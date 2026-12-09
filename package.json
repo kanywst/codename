@@ -13,7 +13,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "validate": "node scripts/validate.mjs",
-    "logos": "node scripts/logos.mjs"
+    "logos": "node scripts/logos.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "@fontsource-variable/martian-mono": "^5.3.1",
