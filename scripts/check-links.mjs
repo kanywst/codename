@@ -9,7 +9,7 @@ for (const f of ["data/names.json", "data/rules.json"]) {
   for (const e of JSON.parse(readFileSync(join(root, f), "utf8"))) for (const s of e.sources) urls.add(s.url);
 }
 
-const UA = "Mozilla/5.0 (compatible; codename-link-check; +https://github.com/0-draft/codename)";
+const UA = "Mozilla/5.0 (compatible; codename-link-check; +https://github.com/kanywst/codename)";
 async function check(url) {
   for (const method of ["HEAD", "GET"]) {
     try {

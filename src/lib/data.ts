@@ -96,7 +96,7 @@ export function related(entry: Entry, limit = 6): Entry[] {
     .map(([e]) => e);
 }
 
-export const REPO = "https://github.com/0-draft/codename";
+export const REPO = "https://github.com/kanywst/codename";
 export function reportUrl(kind: "names" | "rules", slug: string, title: string): string {
   const body = `Page: ${title}\nData: data/${kind}.json (slug: ${slug})\n\nWhat is wrong:\n\nSource that shows it:\n`;
   return `${REPO}/issues/new?title=${encodeURIComponent(`Fix: ${title}`)}&body=${encodeURIComponent(body)}`;

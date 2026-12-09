@@ -2,7 +2,7 @@
 
 Where the names of famous companies, services, products and open-source projects come from, and the naming rules behind release codenames. English by default, with a Japanese version at `/ja/`.
 
-Site: <https://0-draft.github.io/codename/>
+Site: <https://kanywst.github.io/codename/>
 
 ## What is in it
 
