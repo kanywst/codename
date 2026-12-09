@@ -1,5 +1,7 @@
 name: Source links
 
+# Weekly: every source URL in data/ must still answer. A failure opens (or
+# updates) one issue instead of leaving a red run nobody looks at.
 on:
   schedule:
     - cron: "17 3 * * 1"
@@ -11,9 +13,38 @@ permissions:
 jobs:
   links:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: "22"
-      - run: node scripts/check-links.mjs
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      - id: check
+        run: |
+          set -o pipefail
+          node scripts/check-links.mjs 2>&1 | tee links.log
+      - name: Open or update the link-rot issue
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          {
+            echo "The weekly source link check failed: $RUN_URL"
+            echo
+            echo '```text'
+            tail -n 80 links.log
+            echo '```'
+          } > body.md
+          n=$(gh issue list --repo "$REPO" --state open --search 'in:title "Broken source links"' --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --repo "$REPO" --body-file body.md
+          else
+            gh issue create --repo "$REPO" --title "Broken source links" --body-file body.md
+          fi
