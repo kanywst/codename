@@ -1,6 +1,6 @@
 /* Codename: cool file-room grey, carbon ink, one signal orange.
-   Names and headings are set in Source Serif 4, whose optical-size axis turns into a
-   sharp display cut at large sizes; Schibsted Grotesk carries the interface. */
+   Names and headings are Inter Tight set heavy and tight, the free cousin of the
+   Swiss grotesks on today's studio sites; Inter reads the body, Geist Mono counts. */
 
 :root {
   --bg: #ecece6;
@@ -13,9 +13,9 @@
   --accent: #ff4719;
   --accent-ink: #0f100d;
   --redact: #0f100d;
-  --sans: "Schibsted Grotesk Variable", "Helvetica Neue", Arial, system-ui, sans-serif;
-  --serif: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
-  --mono: var(--sans);
+  --sans: "Inter Variable", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --display: "Inter Tight Variable", "Inter Variable", "Helvetica Neue", Arial, sans-serif;
+  --mono: "Geist Mono Variable", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --measure: 66ch;
   --gutter: clamp(1rem, 3vw, 2rem);
   color-scheme: light;
@@ -34,8 +34,8 @@
   color-scheme: dark;
 }
 :lang(ja) {
-  --sans: "Schibsted Grotesk Variable", "Noto Sans JP Variable", "Hiragino Sans", system-ui, sans-serif;
-  --serif: "Source Serif 4 Variable", "Noto Serif JP Variable", "Hiragino Mincho ProN", serif;
+  --sans: "Inter Variable", "LINE Seed JP", "Hiragino Sans", system-ui, sans-serif;
+  --display: "Inter Tight Variable", "LINE Seed JP", "Hiragino Sans", sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -57,9 +57,9 @@ a:hover { text-decoration-color: currentColor; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
 img, svg { display: block; }
 button, input, select { font: inherit; color: inherit; letter-spacing: inherit; }
-h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-optical-sizing: auto; }
+h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 650; letter-spacing: -0.03em; }
 :lang(ja) :is(h1, h2, h3) { font-feature-settings: "palt"; letter-spacing: 0; }
-.num { font: 450 0.74rem/1 var(--mono); letter-spacing: 0; color: var(--ink-3); font-feature-settings: "tnum"; }
+.num { font: 450 0.72rem/1 var(--mono); letter-spacing: 0; color: var(--ink-3); font-feature-settings: "tnum"; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 kbd {
   font: 400 0.7rem/1 var(--mono);
@@ -71,23 +71,22 @@ kbd {
 }
 .wrap { width: min(100% - 2 * var(--gutter), 90rem); margin-inline: auto; }
 
-/* Stamped name: one serif weight; the fit script sizes it to its slot. */
+/* Stamped name: one weight, tight tracking; the fit script sizes it to its slot. */
 .stamp {
-  font-family: var(--serif);
-  font-optical-sizing: auto;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 0.95;
+  font-family: var(--display);
+  font-weight: 640;
+  letter-spacing: -0.045em;
+  line-height: 0.9;
   white-space: nowrap;
 }
-.etymon { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+.etymon { font-family: var(--display); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
 :lang(ja) .etymon { font-style: normal; }
 .etymon .arrow { font-style: normal; font-family: var(--sans); color: var(--accent); margin-right: 0.35em; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; align-items: center; gap: 2rem; min-height: 3.75rem; }
-.wordmark { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font: 650 1.3rem/1 var(--serif); letter-spacing: -0.02em; view-transition-name: wordmark; }
+.wordmark { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font: 700 1.2rem/1 var(--display); letter-spacing: -0.035em; letter-spacing: -0.02em; view-transition-name: wordmark; }
 .wordmark .bar { width: 1.6rem; height: 0.62em; background: var(--ink); display: inline-block; transition: width 0.25s ease, background-color 0.25s ease; }
 .wordmark:hover .bar { width: 0.5rem; background: var(--accent); }
 .nav { display: flex; gap: 1.5rem; font-size: 0.9rem; }
@@ -141,7 +140,7 @@ kbd {
 }
 .logo img { width: 70%; height: 70%; object-fit: contain; transition: filter 0.25s ease; }
 .logo.mono img { filter: grayscale(1) contrast(1.1); }
-.logo .monogram { font: 600 calc(var(--size) * 0.5)/1 var(--serif); color: #5c5e56; }
+.logo .monogram { font: 600 calc(var(--size) * 0.5)/1 var(--display); color: #5c5e56; }
 .logo.is-brand .glyph, a:hover .logo .glyph { background: var(--brand, #0f100d); }
 .logo.is-brand img, a:hover .logo.mono img { filter: none; }
 

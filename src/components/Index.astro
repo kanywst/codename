@@ -364,7 +364,7 @@ const counts = lang === "ja" ? `${entries.length} の名前と ${rules.length} �
 
   .results.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); gap: 2.25rem 1.25rem; }
   .letter-head { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; margin-top: 1rem; scroll-margin-top: 5rem; }
-  .letter-head span { font: 600 2.4rem/1 var(--serif); letter-spacing: -0.03em; }
+  .letter-head span { font: 600 2.4rem/1 var(--display); letter-spacing: -0.03em; }
   .letter-head::after { content: ""; flex: 1; height: 1px; background: var(--ink); }
   .tile a { display: grid; gap: 0.8rem; text-decoration: none; }
   .plate {
@@ -416,6 +416,6 @@ const counts = lang === "ja" ? `${entries.length} の名前と ${rules.length} �
   .rule-strip :global(.logo) { grid-row: span 2; }
   .rs-title { font-weight: 650; font-size: 1.02rem; line-height: 1.3; }
   .rule-strip a:hover .rs-title { color: var(--accent); }
-  .rs-series { display: flex; flex-wrap: wrap; gap: 0.15rem 0.5rem; font: italic 400 0.9rem/1.4 var(--serif); color: var(--ink-2); }
+  .rs-series { display: flex; flex-wrap: wrap; gap: 0.15rem 0.5rem; font: italic 400 0.9rem/1.4 var(--display); color: var(--ink-2); }
   .rs-series span + span::before { content: "›"; font-style: normal; color: var(--ink-3); margin-right: 0.5rem; }
 </style>
