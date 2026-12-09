@@ -1,0 +1,4582 @@
+[
+  {
+    "slug": "ada",
+    "name": "Ada",
+    "kind": "language",
+    "year": 1980,
+    "country": "US",
+    "patterns": [
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Ada Lovelace, credited as the first computer programmer",
+      "origin": "The US Department of Defense commissioned a single language to replace hundreds in use; the winning design came from a team led by Jean Ichbiah at CII Honeywell Bull. It was named after Ada Lovelace (1815-1852), often credited as the first computer programmer. The military standard number MIL-STD-1815 refers to her birth year."
+    },
+    "ja": {
+      "meaning": "最初のプログラマーとされる Ada Lovelace",
+      "origin": "米国防総省は乱立する数百の言語を置き換える言語を公募し、Jean Ichbiah 率いる CII Honeywell Bull のチームの設計が採用された。名前は最初のプログラマーとされる Ada Lovelace(1815〜1852)にちなむ。軍規格番号 MIL-STD-1815 も彼女の生年である。"
+    },
+    "sources": [
+      {
+        "title": "Ada (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ada_(programming_language)"
+      }
+    ]
+  },
+  {
+    "slug": "adidas",
+    "name": "adidas",
+    "kind": "company",
+    "year": 1949,
+    "country": "DE",
+    "patterns": [
+      "person",
+      "blend"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Adi (Adolf's nickname) + Das from Dassler",
+      "origin": "Adolf 'Adi' Dassler and his brother Rudolf registered Gebrüder Dassler Schuhfabrik in 1924. After the brothers split, Adi registered 'Adolf Dassler adidas Sportschuhfabrik' in Herzogenaurach on August 18, 1949; the name is formed from Adi Dassler. 'All Day I Dream About Sports' is a later backronym and urban myth, not the origin."
+    },
+    "ja": {
+      "meaning": "Adi（Adolf の愛称）＋ Dassler の Das",
+      "origin": "Adolf \"Adi\" Dassler は兄 Rudolf と1924年に Gebrüder Dassler Schuhfabrik を登記した。兄弟が決裂した後の1949年8月18日、Adi は Herzogenaurach で「Adolf Dassler adidas Sportschuhfabrik」を登記した。名前は Adi Dassler から作られている。「All Day I Dream About Sports」の略という説は後から作られた俗説だ。"
+    },
+    "sources": [
+      {
+        "title": "History - adidas Group",
+        "url": "https://company.adidas.com/en/about/history"
+      },
+      {
+        "title": "Adidas - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adidas"
+      }
+    ]
+  },
+  {
+    "slug": "adobe",
+    "name": "Adobe",
+    "kind": "company",
+    "year": 1982,
+    "country": "US",
+    "patterns": [
+      "place",
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Adobe Creek, which ran behind John Warnock's house",
+      "origin": "John Warnock and Charles Geschke left Xerox PARC and founded Adobe in December 1982. They named it after Adobe Creek, a stream in Los Altos, California, that ran behind Warnock's house. The creek itself was named for its adobe clay."
+    },
+    "ja": {
+      "meaning": "Warnock 宅の裏を流れる小川 Adobe Creek",
+      "origin": "John Warnock と Charles Geschke は Xerox PARC を離れ、1982年12月に Adobe を設立した。社名は California 州 Los Altos で Warnock の家の裏を流れていた小川 Adobe Creek から取った。小川の名は、そこで採れる日干しれんが用の粘土（アドベ）に由来する。"
+    },
+    "sources": [
+      {
+        "title": "Adobe Inc. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adobe_Inc."
+      }
+    ]
+  },
+  {
+    "slug": "airbnb",
+    "name": "Airbnb",
+    "kind": "service",
+    "year": 2008,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "AirBed & Breakfast",
+    "disputed": false,
+    "en": {
+      "meaning": "Short for AirBed & Breakfast.",
+      "origin": "Brian Chesky and Joe Gebbia, joined by Nathan Blecharczyk in February 2008, named their venture AirBed & Breakfast after renting air mattresses in their apartment. Airbedandbreakfast.com went live on August 11, 2008. In March 2009 the name was shortened to Airbnb to stop confusion over air mattresses."
+    },
+    "ja": {
+      "meaning": "AirBed & Breakfast(エアベッドと朝食)の略",
+      "origin": "Brian Chesky と Joe Gebbia が自宅のエアマットレスを貸したのが始まりで、2008年2月に Nathan Blecharczyk が加わり「AirBed & Breakfast」と名付けた。Airbedandbreakfast.com は2008年8月11日に公開された。エアマットレスの貸し借りだと誤解されないよう、2009年3月に Airbnb へ縮めた。"
+    },
+    "sources": [
+      {
+        "title": "Airbnb - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airbnb"
+      }
+    ]
+  },
+  {
+    "slug": "alphabet",
+    "name": "Alphabet",
+    "kind": "company",
+    "year": 2015,
+    "country": "US",
+    "patterns": [
+      "pun",
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "A set of letters, and a pun on alpha-bet (beating the benchmark)",
+      "origin": "Google restructured in August 2015 and put itself under a new holding company, Alphabet. In his founders' letter Larry Page gave two reasons: an alphabet is a collection of letters that represent language, central to how Google search works, and 'alpha-bet' plays on alpha, an investment return above benchmark."
+    },
+    "ja": {
+      "meaning": "文字の集まり＋「アルファ(超過収益)に賭ける」の洒落",
+      "origin": "2015年8月、Google は組織を再編し、新たな持株会社 Alphabet の傘下に入った。Larry Page は創業者レターで理由を二つ挙げている。アルファベットは言語を表す文字の集まりで、検索の中核であること。そして alpha-bet は、ベンチマークを上回る投資収益を意味する「アルファ」に掛けた洒落であること。"
+    },
+    "sources": [
+      {
+        "title": "Alphabet 2015 Founders' Letter",
+        "url": "https://abc.xyz/investor/founders-letters/2015/"
+      }
+    ]
+  },
+  {
+    "slug": "amazon",
+    "name": "Amazon",
+    "kind": "company",
+    "year": 1994,
+    "country": "US",
+    "patterns": [
+      "place",
+      "nature",
+      "renamed"
+    ],
+    "formerly": "Cadabra",
+    "disputed": false,
+    "en": {
+      "meaning": "The Amazon, the world's biggest river, for the biggest bookstore",
+      "origin": "Jeff Bezos incorporated the company in Washington state on July 5, 1994 as Cadabra, Inc. A few months later he renamed it after a lawyer misheard the name as 'cadaver'. He picked 'Amazon' from the dictionary: it sounded exotic, the river was the biggest in the world as he planned the biggest bookstore, and a name starting with A would sit at the top of alphabetical lists."
+    },
+    "ja": {
+      "meaning": "世界最大の川 Amazon。最大の書店を目指して",
+      "origin": "Jeff Bezos は1994年7月5日、Washington 州で Cadabra, Inc. として会社を登記した。数か月後、弁護士が社名を cadaver（死体）と聞き間違えたことから改名を決めた。辞書から選んだ Amazon は、響きがエキゾチックで、世界最大の川が「最大の書店」という構想に重なり、頭文字 A でアルファベット順の一覧の先頭に来るという理由だった。"
+    },
+    "sources": [
+      {
+        "title": "History of Amazon - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Amazon"
+      }
+    ]
+  },
+  {
+    "slug": "amd",
+    "name": "AMD",
+    "kind": "company",
+    "year": 1969,
+    "country": "US",
+    "patterns": [
+      "acronym",
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Initials of Advanced Micro Devices",
+      "origin": "Jerry Sanders and seven colleagues from Fairchild Semiconductor incorporated Advanced Micro Devices in Sunnyvale, California, on May 1, 1969. The name plainly describes the business of making microelectronic devices; AMD is its initialism. No more detailed naming story is documented in the sources checked."
+    },
+    "ja": {
+      "meaning": "Advanced Micro Devices の頭字語",
+      "origin": "Jerry Sanders と Fairchild Semiconductor の同僚7人が、1969年5月1日に California 州 Sunnyvale で Advanced Micro Devices を設立した。名前は「先進的な超小型電子デバイス」という事業内容をそのまま表し、AMD はその頭文字である。確認した資料には、これ以上詳しい命名の経緯は見当たらない。"
+    },
+    "sources": [
+      {
+        "title": "AMD - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AMD"
+      }
+    ]
+  },
+  {
+    "slug": "android",
+    "name": "Android",
+    "kind": "oss",
+    "year": 2008,
+    "country": "US",
+    "patterns": [
+      "person",
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Andy Rubin's robot-fan nickname from Apple, also his domain",
+      "origin": "Andy Rubin co-founded Android Inc. in Palo Alto in October 2003; the company was renamed Android because Rubin already owned the domain android.com. His love of robotics had earned him the nickname \"Android\" from co-workers at Apple in the late 1980s. Google bought the company in 2005 and shipped the first Android phone in 2008."
+    },
+    "ja": {
+      "meaning": "創業者 Andy Rubin の Apple 時代のあだ名",
+      "origin": "Andy Rubin らが2003年10月に Palo Alto で Android Inc. を創業した。社名を Android にしたのは、Rubin が android.com のドメインを既に持っていたからである。ロボット好きの彼は1980年代後半、Apple の同僚から「Android」というあだ名で呼ばれていた。Google が2005年に同社を買収し、2008年に最初の端末が出た。"
+    },
+    "sources": [
+      {
+        "title": "Android (operating system) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
+      },
+      {
+        "title": "Andy Rubin and Robert Full will be speaking at TC Sessions: Robotics | TechCrunch",
+        "url": "https://techcrunch.com/2018/03/20/andy-rubin-and-robert-full-will-be-speaking-at-tc-sessions-robotics-may-11-at-uc-berkeley/"
+      }
+    ]
+  },
+  {
+    "slug": "ansible",
+    "name": "Ansible",
+    "kind": "oss",
+    "year": 2012,
+    "country": "US",
+    "patterns": [
+      "fiction"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Faster-than-light communicator from science fiction (Ender's Game)",
+      "origin": "Michael DeHaan released Ansible in February 2012. The ansible was coined by Ursula K. Le Guin in Rocannon's World (1966) as an instantaneous communication device and later used in Orson Scott Card's Ender's Game. DeHaan wrote in 2014 that he named the tool for the Ender's Game ansible, specifically the part about controlling all the ships at once, and had not yet read Le Guin's book."
+    },
+    "ja": {
+      "meaning": "SF の超光速通信機。『Ender's Game』から",
+      "origin": "Michael DeHaan が2012年2月に公開した。ansible は Ursula K. Le Guin が『Rocannon's World』(1966年)で考えた即時通信装置で、後に Orson Scott Card の『Ender's Game』にも登場する。DeHaan は2014年、名前は『Ender's Game』、それも全艦隊を一度に操る場面から取ったもので、Le Guin の本はまだ読んでいないと書いている。"
+    },
+    "sources": [
+      {
+        "title": "AnsibleWorks is now just Ansible! - Google Groups (ansible-project)",
+        "url": "https://groups.google.com/g/ansible-project/c/djZklLE2wIE/m/XCEOIq0RbN4J"
+      },
+      {
+        "title": "What's in an open source name? | Opensource.com",
+        "url": "https://opensource.com/article/19/10/open-source-name-origins"
+      }
+    ]
+  },
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "kind": "company",
+    "year": 2021,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "\"Relating to humans\"; keeping people at the center of AI.",
+      "origin": "Anthropic was founded in January 2021 by seven former OpenAI employees, including siblings Dario and Daniela Amodei. Asked in a July 2023 interview what was behind the name, Daniela Amodei said \"anthropic\" means relating to humans, and that the company wants humans to stay at the center of the story as AI tools grow more powerful."
+    },
+    "ja": {
+      "meaning": "「人間に関する」。AI の中心に人間を置く",
+      "origin": "2021年1月、Dario と Daniela の Amodei 兄妹ら OpenAI の元社員7人が創業した。2023年7月のインタビューで社名の由来を聞かれた Daniela Amodei は、anthropic は「人間に関わる」という意味だと答えた。AI がより強力になっても、人間が物語の中心にいることを大事にしたいという。"
+    },
+    "sources": [
+      {
+        "title": "Daniela Amodei of Anthropic on how she keeps her head (and her principles) amid an AI media frenzy (Stripe)",
+        "url": "https://stripe.com/newsroom/stories/anthropic-interview"
+      }
+    ]
+  },
+  {
+    "slug": "apache-cassandra",
+    "name": "Apache Cassandra",
+    "kind": "oss",
+    "year": 2008,
+    "country": "US",
+    "patterns": [
+      "myth"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Trojan prophetess Cassandra, whose prophecies were never believed",
+      "origin": "Avinash Lakshman and Prashant Malik built Cassandra at Facebook for inbox search and released it as open source in July 2008. The developers named it after Cassandra, the prophetess of Troy in Greek mythology who was cursed so that her prophecies were never believed."
+    },
+    "ja": {
+      "meaning": "予言を信じてもらえない Troy の予言者 Cassandra",
+      "origin": "Avinash Lakshman と Prashant Malik が Facebook の受信箱検索のために作り、2008年7月に公開した。開発者たちは、予言が誰にも信じてもらえない呪いを受けたギリシャ神話の Troy の王女 Cassandra にちなんで名づけた。"
+    },
+    "sources": [
+      {
+        "title": "Apache Cassandra - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apache_Cassandra"
+      }
+    ]
+  },
+  {
+    "slug": "apache-hadoop",
+    "name": "Apache Hadoop",
+    "kind": "oss",
+    "year": 2006,
+    "country": "US",
+    "patterns": [
+      "person",
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Doug Cutting's son's toy elephant",
+      "origin": "Doug Cutting, then at Yahoo!, split the distributed file system and MapReduce code out of the Apache Nutch project into a new subproject in January 2006. He named it Hadoop after his son's toy elephant."
+    },
+    "ja": {
+      "meaning": "Doug Cutting の息子のゾウのぬいぐるみ",
+      "origin": "当時 Yahoo! にいた Doug Cutting が2006年1月、Apache Nutch から分散ファイルシステムと MapReduce のコードを切り出して新しいサブプロジェクトにした。名前は息子が持っていたゾウのぬいぐるみの呼び名である。"
+    },
+    "sources": [
+      {
+        "title": "Apache Hadoop - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apache_Hadoop"
+      }
+    ]
+  },
+  {
+    "slug": "apache-http-server",
+    "name": "Apache HTTP Server",
+    "kind": "oss",
+    "year": 1995,
+    "country": "US",
+    "patterns": [
+      "arbitrary",
+      "pun"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Brian Behlendorf's pick; \"a patchy server\" pun came later",
+      "origin": "Brian Behlendorf proposed the name in 1995 for a server built from patches to NCSA httpd. The ASF has said it was chosen out of respect for the Apache nations; the 1995 project documentation instead called it \"a cute name which stuck\" and a pun on \"A PAtCHy\" server. In a 2000 interview Behlendorf said the name came \"out of the blue\" to sound aggressive, and that he only learned of the patchy pun from someone else."
+    },
+    "ja": {
+      "meaning": "Behlendorf の命名。「a patchy server」は後づけ",
+      "origin": "1995年、NCSA httpd へのパッチ集から作られたサーバーに Brian Behlendorf が名づけた。ASF は Apache 族への敬意から選んだと説明してきたが、1995年の公式文書は「定着したかわいい名前」で「A PAtCHy server」の駄洒落だと書いていた。Behlendorf 本人は2000年のインタビューで、攻撃的な響きでなんとなく思いついた名で、パッチの駄洒落は他人に言われて初めて知ったと語っている。"
+    },
+    "sources": [
+      {
+        "title": "Apache HTTP Server - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apache_HTTP_Server"
+      }
+    ]
+  },
+  {
+    "slug": "apache-kafka",
+    "name": "Apache Kafka",
+    "kind": "oss",
+    "year": 2011,
+    "country": "US",
+    "patterns": [
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Writer Franz Kafka, for \"a system optimized for writing\"",
+      "origin": "Kafka was developed at LinkedIn by Jay Kreps, Neha Narkhede and Jun Rao and open-sourced in early 2011. Kreps named it after the author Franz Kafka because it is \"a system optimized for writing\" and he liked Kafka's work."
+    },
+    "ja": {
+      "meaning": "作家 Franz Kafka。「書き込みに最適化」に掛けた",
+      "origin": "Jay Kreps、Neha Narkhede、Jun Rao が LinkedIn で開発し、2011年初めに公開した。Kreps は「書くことに最適化したシステム」であり、自分も Kafka の作品が好きだったことから、作家 Franz Kafka にちなんで名づけた。"
+    },
+    "sources": [
+      {
+        "title": "Apache Kafka - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apache_Kafka"
+      }
+    ]
+  },
+  {
+    "slug": "apple",
+    "name": "Apple",
+    "kind": "company",
+    "year": 1976,
+    "country": "US",
+    "patterns": [
+      "nature",
+      "arbitrary"
+    ],
+    "formerly": "Apple Computer Company",
+    "disputed": false,
+    "en": {
+      "meaning": "The fruit; chosen as friendly and first in the phone book",
+      "origin": "Steve Jobs, Steve Wozniak and Ronald Wayne founded Apple Computer Company on April 1, 1976. Wozniak recalled that Jobs proposed the name after returning from Robert Friedland's All-One Farm in Oregon. Jobs told biographer Walter Isaacson he was 'on one of my fruitarian diets' and thought the name 'sounded fun, spirited and not intimidating', and that it would put them ahead of Atari in the phone book."
+    },
+    "ja": {
+      "meaning": "果物のリンゴ。親しみやすく電話帳で先に載る名前",
+      "origin": "Steve Jobs、Steve Wozniak、Ronald Wayne が1976年4月1日に Apple Computer Company を設立した。Wozniak によれば、Jobs は Oregon にある Robert Friedland の農場 All-One Farm から戻った直後にこの名を提案した。Jobs は伝記作家 Walter Isaacson に、当時は果物だけを食べる食事法の最中で、楽しげで威圧感がない響きが気に入り、電話帳で Atari より前に載るのも利点だったと語っている。"
+    },
+    "sources": [
+      {
+        "title": "History of Apple Inc. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Apple_Inc."
+      }
+    ]
+  },
+  {
+    "slug": "argo",
+    "name": "Argo",
+    "kind": "oss",
+    "year": 2017,
+    "country": "US",
+    "patterns": [
+      "myth"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Jason's ship in Greek myth, to fit Kubernetes' Greek theme",
+      "origin": "Argo started at Applatix, which released Argo Workflows in 2017; Intuit acquired the company in 2018 and the family grew to Argo CD and others. Co-creator Jesse Suen credits colleague Rahul and CEO Pratik with the name and says they wanted to stick with the Kubernetes Greek theme: Argo was the ship that carried Jason and the Argonauts. The octopus mascot comes from the argonaut octopus."
+    },
+    "ja": {
+      "meaning": "ギリシャ神話で Jason が乗った船 Argo",
+      "origin": "Argo は Applatix 社で生まれ、2017年に Argo Workflows が公開された。2018年に同社を Intuit が買収し、その後 Argo CD などが加わった。共同作者の Jesse Suen によると、名づけたのは同僚の Rahul と CEO の Pratik で、Kubernetes のギリシャ路線に合わせ、Jason と Argonauts を運んだ船 Argo から取った。マスコットのタコはタコブネ(argonaut)にちなむ。"
+    },
+    "sources": [
+      {
+        "title": "Kubernetes Podcast from Google: Episode 172 - Argo, with Jesse Suen",
+        "url": "https://kubernetespodcast.com/episode/172-argo/"
+      }
+    ]
+  },
+  {
+    "slug": "asics",
+    "name": "ASICS",
+    "kind": "company",
+    "year": 1977,
+    "country": "JP",
+    "patterns": [
+      "acronym",
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Onitsuka",
+    "disputed": false,
+    "en": {
+      "meaning": "Initials of Latin 'Anima Sana In Corpore Sano'.",
+      "origin": "ASICS was formed in 1977 when Onitsuka Co., founded by Kihachiro Onitsuka in Kobe in 1949, merged as equals with GTO and JELENK. The name is the initials of 'Anima Sana In Corpore Sano', 'a sound mind in a sound body', a line from the Roman satirist Juvenal. Onitsuka had been given the phrase by a wartime friend, Kohei Hori, and adopted it as his founding philosophy."
+    },
+    "ja": {
+      "meaning": "ラテン語「健全な身体に健全な精神を」の頭文字",
+      "origin": "1949年に鬼塚喜八郎が神戸で創業したオニツカは、1977年にジィティオ、ジェレンクと対等合併してアシックスとなった。社名は古代ローマの詩人 Juvenal の言葉 \"Anima Sana In Corpore Sano\"(健全な身体に健全な精神があれかし)の頭文字である。鬼塚は戦友の堀公平からこの言葉を教わり、創業の理念とした。"
+    },
+    "sources": [
+      {
+        "title": "ASICS History",
+        "url": "https://corp.asics.com/en/about_asics/history"
+      }
+    ]
+  },
+  {
+    "slug": "atari",
+    "name": "Atari",
+    "kind": "company",
+    "year": 1972,
+    "country": "US",
+    "patterns": [
+      "foreign"
+    ],
+    "formerly": "Syzygy (intended name)",
+    "disputed": false,
+    "en": {
+      "meaning": "A Go term for stones about to be captured",
+      "origin": "Nolan Bushnell and Ted Dabney tried to incorporate as Syzygy, but a California company already had that name. Bushnell played the Japanese board game Go and took 'atari', the term for a stone or group about to be captured, roughly like 'check' in chess. Atari was incorporated in California on June 27, 1972."
+    },
+    "ja": {
+      "meaning": "囲碁の「アタリ」（石が取られる寸前の状態）",
+      "origin": "Nolan Bushnell と Ted Dabney は Syzygy という名で法人登記しようとしたが、California に同名の会社がすでにあった。囲碁を好んだ Bushnell は、石があと一手で取られる状態を指す「アタリ」を選んだ。チェスの「チェック」に近い言葉だ。Atari は1972年6月27日に California で設立された。"
+    },
+    "sources": [
+      {
+        "title": "Atari, Inc. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Atari,_Inc."
+      }
+    ]
+  },
+  {
+    "slug": "audi",
+    "name": "Audi",
+    "kind": "company",
+    "year": 1910,
+    "country": "DE",
+    "patterns": [
+      "foreign",
+      "person",
+      "renamed"
+    ],
+    "formerly": "August Horch Automobilwerke",
+    "disputed": false,
+    "en": {
+      "meaning": "Latin 'listen!', a translation of the founder's surname Horch",
+      "origin": "August Horch left his first company and in 1909 founded a new one in Zwickau, but a court ruled he could no longer use the Horch name. At a meeting at the home of his partner Franz Fikentscher, Fikentscher's son, who was studying Latin, suggested 'audi', the imperative of audire, 'listen' — the Latin for the German 'horch'. Audi Automobilwerke was registered in 1910."
+    },
+    "ja": {
+      "meaning": "ラテン語で「聞け」。創業者の姓 Horch の訳",
+      "origin": "August Horch は最初の会社を去り、1909年に Zwickau で新会社を作ったが、裁判で Horch の名を使えなくなった。協力者 Franz Fikentscher の家での相談中、ラテン語を勉強していた息子が「horch の代わりに audi にしては」と提案した。ドイツ語の horch（聞け）をラテン語の命令形 audi に置き換えたものだ。1910年に Audi Automobilwerke として登記された。"
+    },
+    "sources": [
+      {
+        "title": "Audi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Audi"
+      }
+    ]
+  },
+  {
+    "slug": "bandai",
+    "name": "Bandai",
+    "kind": "company",
+    "year": 1961,
+    "country": "JP",
+    "patterns": [
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Bandai-ya (萬代屋)",
+    "disputed": false,
+    "en": {
+      "meaning": "萬代 from 萬代不易, 'unchanging for ten thousand generations'.",
+      "origin": "Naoji Yamashina took over the toy division of his brother-in-law's textile firm and founded the toy wholesaler Bandai-ya in Asakusa, Tokyo, on 5 July 1950. The name comes from 萬代不易 ('eternal and unchanging'), a phrase in the Chinese military classic Liutao; Yamashina said it meant making things that satisfy people in every age and a business that never ends. In 1961 the company changed its name to Bandai, in katakana."
+    },
+    "ja": {
+      "meaning": "兵法書『六韜』の「萬代不易」(永久に変わらない)から",
+      "origin": "山科直治は義兄が経営する繊維会社の玩具部門を譲り受け、1950年7月5日に玩具問屋「萬代屋」を東京・浅草で創業した。社名は中国の兵法書『六韜』にある「萬代不易」(永久不変)に由来し、いつの世も人の心を満たす物を作り、絶えず発展する企業を願ったという。1961年に社名をカタカナのバンダイに改めた。"
+    },
+    "sources": [
+      {
+        "title": "バンダイとは (Weblio辞書)",
+        "url": "https://www.weblio.jp/content/%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4"
+      }
+    ]
+  },
+  {
+    "slug": "bash",
+    "name": "Bash",
+    "kind": "oss",
+    "year": 1989,
+    "country": "US",
+    "patterns": [
+      "acronym",
+      "pun",
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Bourne-Again SHell, a pun on \"born again\"",
+      "origin": "Brian Fox wrote Bash for the GNU Project in 1989 as a free replacement for the Bourne shell (sh), which was named after its author Stephen Bourne. \"Bourne-Again SHell\" puns on \"born again\": a new life for the Bourne shell."
+    },
+    "ja": {
+      "meaning": "Bourne-Again SHell。「生まれ変わり」の駄洒落",
+      "origin": "Brian Fox が1989年、GNU プロジェクトのために作者 Stephen Bourne の名を冠した Bourne シェル(sh)の自由な代替として書いた。「Bourne-Again SHell」は born again(生まれ変わった)に掛けた駄洒落で、Bourne シェルの再生を意味する。"
+    },
+    "sources": [
+      {
+        "title": "Bash (Unix shell) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)"
+      },
+      {
+        "title": "What's in an open source name? | Opensource.com",
+        "url": "https://opensource.com/article/19/10/open-source-name-origins"
+      }
+    ]
+  },
+  {
+    "slug": "bluetooth",
+    "name": "Bluetooth",
+    "kind": "standard",
+    "year": 1998,
+    "country": "SE",
+    "patterns": [
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Danish king Harald 'Bluetooth', who united Denmark and Norway",
+      "origin": "When Intel, Ericsson and Nokia met to plan a short-range radio standard, Intel's Jim Kardach suggested 'Bluetooth' as a temporary code name in 1997, after the 10th-century Danish king Harald Bluetooth Gormsson, whom he had read about in Frans G. Bengtsson's novel The Long Ships. Kardach said the king united Scandinavia just as they intended to unite the PC and cellular industries. The alternatives, PAN and RadioWire, fell through, and the code name stuck when the Bluetooth SIG launched in 1998. The logo is a bind rune of Harald's initials."
+    },
+    "ja": {
+      "meaning": "デンマークとノルウェーを統一した「青歯王」Harald",
+      "origin": "Intel、Ericsson、Nokia が近距離無線規格を話し合う中、Intel の Jim Kardach が1997年に仮のコード名として Bluetooth を提案した。由来は10世紀のデンマーク王 Harald Bluetooth Gormsson（青歯王）で、Frans G. Bengtsson の小説『長い船』で読んだ人物だ。Kardach は、王がスカンジナビアを統一したように PC と携帯電話の業界を一つにしたいと語っている。本命の PAN と RadioWire が商標などの事情で使えず、1998年に Bluetooth SIG が発足する際にそのまま正式名になった。ロゴは Harald の頭文字のルーン文字を組み合わせたもの。"
+    },
+    "sources": [
+      {
+        "title": "The Origin of the Bluetooth Name | Bluetooth",
+        "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+      },
+      {
+        "title": "Bluetooth - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bluetooth"
+      }
+    ]
+  },
+  {
+    "slug": "bridgestone",
+    "name": "Bridgestone",
+    "kind": "company",
+    "year": 1931,
+    "country": "JP",
+    "patterns": [
+      "person",
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Founder's surname Ishibashi ('stone bridge') translated and reversed.",
+      "origin": "Shojiro Ishibashi founded Bridgestone Tire Co. in 1931. In his own words, he wanted an English name that would travel well for exports, so he translated his surname Ishibashi ('stone bridge') into English; 'Stone Bridge' sounded awkward, so he reversed it to Bridgestone. The company notes that the name also suggests the keystone of a stone bridge, and its early trademark showed the initials BS inside a keystone."
+    },
+    "ja": {
+      "meaning": "創業者の姓「石橋」を英訳し、前後を逆にした",
+      "origin": "石橋正二郎は1931年にブリッヂストンタイヤを設立した。本人の著書によれば、輸出を考えて英語の名前がよいと考え、自分の姓「石橋」を英訳して STONE BRIDGE としたが、語呂が悪いので逆にして BRIDGESTONE と決めた。石橋を築くときの要石(キーストーン)の意味もあり、創業時の商標はキーストーンの中に BS を描いたものだった。"
+    },
+    "sources": [
+      {
+        "title": "ブリヂストンの社名の由来って？ 3月1日はブリヂストン創立の日！",
+        "url": "https://www.bridgestone.co.jp/blog/2018030101.html"
+      }
+    ]
+  },
+  {
+    "slug": "bun",
+    "name": "Bun",
+    "kind": "oss",
+    "year": 2021,
+    "country": "US",
+    "patterns": [
+      "nature",
+      "pun"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "A friend's bunny named Bun; also \"bundle\"",
+      "origin": "Jarred Sumner released Bun in 2021. He says a friend suggested the name because she had a bunny named Bun; he first refused to name it after her bunny, then decided it made sense, since Bun bundles the JavaScript ecosystem and is a bundler. The bao-bun logo came later, and his company was named Oven."
+    },
+    "ja": {
+      "meaning": "友人のウサギの名前 Bun。bundle とも掛ける",
+      "origin": "Jarred Sumner が2021年に公開した。友人が飼っているウサギの名前が Bun で、その友人がこの名を勧めたという。最初は「君のウサギの名前はつけない」と断ったが、JavaScript のエコシステムを束ねる(bundle)バンドラーでもあるので理にかなうと考え直した。蒸しパン(バオ)のロゴは後からで、会社名は Oven になった。"
+    },
+    "sources": [
+      {
+        "title": "Interview with Jarred Sumner: Bun's creator talks tech, funding, and startups | InfoWorld",
+        "url": "https://www.infoworld.com/article/2338698/interview-with-jarred-sumner-buns-creator-talks-tech-funding-and-startups.html"
+      },
+      {
+        "title": "Bun (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bun_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "calpis",
+    "name": "Calpis",
+    "kind": "product",
+    "year": 1919,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Cal from calcium plus pis from Sanskrit sarpis.",
+      "origin": "Kaiun Mishima launched the cultured milk drink on 7 July 1919. The name joins 'cal' from calcium with 'pis' from sarpis, the Sanskrit word for the second of Buddhism's five flavours (熟酥, a ripened dairy product). The top flavour, sarpir-manda (醍醐), would have given the awkward 'Calpir', so Mishima chose sarpis; he settled the name after consulting composer Kosaku Yamada on its sound and Sanskrit scholar Kaigyoku Watanabe."
+    },
+    "ja": {
+      "meaning": "カルシウムの「カル」とサンスクリット語サルピスの「ピス」",
+      "origin": "三島海雲は1919年7月7日に乳酸菌飲料「カルピス」を発売した。名前はカルシウムの「カル」と、仏教の五味の第二位「熟酥」を意味するサンスクリット語サルピスの「ピス」を合わせた造語である。最上の醍醐(サルピルマンダ)では「カルピル」となり語呂が悪いため、サルピスを選んだ。命名にあたり、音声学の権威として山田耕筰に、サンスクリット語の権威として渡辺海旭に相談したという。"
+    },
+    "sources": [
+      {
+        "title": "カルピスって何故カルピス (レファレンス協同データベース)",
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000347123&page=ref_view"
+      },
+      {
+        "title": "七月七日はカルピスの誕生日 (同志社女子大学)",
+        "url": "https://www.dwc.doshisha.ac.jp/research/faculty_column/11520"
+      }
+    ]
+  },
+  {
+    "slug": "canon",
+    "name": "Canon",
+    "kind": "company",
+    "year": 1935,
+    "country": "JP",
+    "patterns": [
+      "myth",
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "KWANON (prototype); Seiki Kogaku Kogyo",
+    "disputed": false,
+    "en": {
+      "meaning": "From Kwanon (the Buddhist Kannon), recast as English 'canon'.",
+      "origin": "Canon's first camera prototype, built in 1934, was named KWANON after Kannon, the Buddhist bodhisattva of mercy, in the hope of building the world's best camera. Needing a brand that would work worldwide before full sales, the company registered 'Canon' as a trademark in 1935; the English word means scripture, rule or standard, and sounds close to Kwanon. The company itself was Seiki Kogaku Kogyo until it became Canon Camera Co. in 1947 and Canon Inc. in 1969."
+    },
+    "ja": {
+      "meaning": "試作機名「KWANON(観音)」を英語の canon(規範)に置き換えたもの",
+      "origin": "1934年に作った最初のカメラ試作機は、観音の慈悲にあやかって世界一のカメラを作りたいという願いから「KWANON(カンノン)」と名づけられた。本格発売を前に世界で通じる名前が必要となり、翌1935年に「キヤノン(Canon)」を商標登録した。Canon は聖典・規範・標準を意味し、音もカンノンに近い。会社は精機光学工業を経て1947年にキヤノンカメラ、1969年にキヤノンとなった。"
+    },
+    "sources": [
+      {
+        "title": "キヤノン知財の歴史｜知的財産｜キヤノングローバル",
+        "url": "https://global.canon/ja/intellectual-property/history/"
+      }
+    ]
+  },
+  {
+    "slug": "capcom",
+    "name": "Capcom",
+    "kind": "company",
+    "year": 1983,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "foreign"
+    ],
+    "formerly": "I.R.M.; Sanbi",
+    "disputed": false,
+    "en": {
+      "meaning": "Short for Capsule Computer(s).",
+      "origin": "Kenzo Tsujimoto started I.R.M. in 1979 and in 1981 set up a subsidiary, Japan Capsule Computers; the parent was renamed Sanbi that September. On 11 June 1983 a sales company was founded as Capcom, from CAPsule COMputer, and in January 1989 Sanbi absorbed it to form today's Capcom."
+    },
+    "ja": {
+      "meaning": "「カプセル・コンピュータ」の略",
+      "origin": "辻本憲三は1979年にアイ・アール・エムを始め、1981年に子会社の日本カプセルコンピュータを設立し、同年9月に本社の商号をサンビに変えた。1983年6月11日、販売部門を担う会社として、日本「カプ」セル「コン」ピュータから名を取った株式会社カプコンを設立した。1989年1月にサンビがカプコンを吸収合併し、現在のカプコンとなった。"
+    },
+    "sources": [
+      {
+        "title": "カプコンが創業した日。今年で40周年！ (ファミ通)",
+        "url": "https://www.famitsu.com/news/202306/11305750.html"
+      }
+    ]
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "kind": "product",
+    "year": 2022,
+    "country": "US",
+    "patterns": [
+      "acronym",
+      "blend"
+    ],
+    "formerly": "Chat with GPT-3.5 (planned name)",
+    "disputed": false,
+    "en": {
+      "meaning": "Chat plus GPT, Generative Pre-trained Transformer.",
+      "origin": "OpenAI released ChatGPT on November 30, 2022. Head of ChatGPT Nick Turley said on the OpenAI Podcast that it was going to be called \"Chat with GPT-3.5\", and the team decided roughly the night before launch to simplify it because the long name was hard to say. GPT stands for \"generative pre-trained transformer\"."
+    },
+    "ja": {
+      "meaning": "Chat+GPT(生成的事前学習済みトランスフォーマー)",
+      "origin": "OpenAI が2022年11月30日に公開した。ChatGPT 責任者の Nick Turley は OpenAI Podcast で、本来は「Chat with GPT-3.5」になる予定だったと語った。言いにくいため、公開のほぼ前夜に短くすると決めたという。GPT は「generative pre-trained transformer」の略である。"
+    },
+    "sources": [
+      {
+        "title": "Inside ChatGPT, AI assistants, and building at OpenAI — the OpenAI Podcast Ep. 2 (Chipstrat transcript)",
+        "url": "https://newsletter.chipstrat.com/p/inside-chatgpt-ai-assistants-and"
+      }
+    ]
+  },
+  {
+    "slug": "chromium",
+    "name": "Chromium",
+    "kind": "oss",
+    "year": 2008,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "The element behind \"chrome\"; Chrome itself means browser UI chrome",
+      "origin": "Google released most of Chrome's source as the open-source Chromium project in September 2008. \"Chrome\" was the development code name, kept as an ironic final name: Sundar Pichai said it was named Chrome because the team wanted to minimize the chrome (the frame and toolbars) of the browser. Chromium is the chemical element that chrome plating is made of; Google has not published a separate explanation for that name."
+    },
+    "ja": {
+      "meaning": "Chrome の元素クロム。Chrome はブラウザ枠の呼称",
+      "origin": "Google は2008年9月、Chrome のソースの大半を Chromium として公開した。Chrome は開発時のコード名がそのまま残ったもので、Sundar Pichai は、ブラウザの chrome(枠やツールバー)を最小にしたかったのでこの名にしたと述べている。Chromium はクロムめっきの元素名だが、この名前について Google 自身の説明は見当たらない。"
+    },
+    "sources": [
+      {
+        "title": "Chromium (web browser) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+      },
+      {
+        "title": "Why Is Google's Chrome Web Browser Called Chrome? | How-To Geek",
+        "url": "https://www.howtogeek.com/829697/why-is-googles-chrome-web-browser-called-chrome/"
+      },
+      {
+        "title": "Google Chrome - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Google_Chrome"
+      }
+    ]
+  },
+  {
+    "slug": "cisco",
+    "name": "Cisco",
+    "kind": "company",
+    "year": 1984,
+    "country": "US",
+    "patterns": [
+      "place"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Taken from San Francisco",
+      "origin": "Leonard Bosack and Sandy Lerner, a married couple running computer systems at Stanford, founded the company in December 1984. The name is derived from San Francisco, and early engineers insisted on writing it in lowercase as 'cisco'. The logo shows the two towers of the Golden Gate Bridge."
+    },
+    "ja": {
+      "meaning": "San Francisco の語尾から",
+      "origin": "Stanford 大学で計算機システムを管理していた Leonard Bosack と Sandy Lerner の夫婦が、1984年12月に設立した。社名は San Francisco から取ったもので、初期のエンジニアは小文字の「cisco」表記にこだわった。ロゴは Golden Gate Bridge の2本の塔を図案化している。"
+    },
+    "sources": [
+      {
+        "title": "Cisco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cisco"
+      }
+    ]
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "kind": "product",
+    "year": 2023,
+    "country": "US",
+    "patterns": [
+      "person"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Often linked to Claude Shannon; Anthropic has not confirmed it.",
+      "origin": "Anthropic introduced its assistant Claude on March 14, 2023; the announcement does not explain the name. The New York Times reported in 2023 that some employees believe it refers to Claude Shannon, the founder of information theory. Anthropic has not officially stated who or what the name honors, so the Shannon link remains unconfirmed."
+    },
+    "ja": {
+      "meaning": "Claude Shannon 由来説が有力だが公式には未確認",
+      "origin": "Anthropic は2023年3月14日にアシスタント Claude を発表したが、発表文に名前の由来は書かれていない。2023年の The New York Times は、情報理論の父 Claude Shannon にちなむと考える社員がいると報じた。Anthropic は誰にちなんだ名前かを公式に述べておらず、Shannon 説は確認されていない。"
+    },
+    "sources": [
+      {
+        "title": "Introducing Claude (Anthropic)",
+        "url": "https://www.anthropic.com/news/introducing-claude"
+      },
+      {
+        "title": "Anthropic - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthropic"
+      }
+    ]
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "kind": "company",
+    "year": 2009,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "descriptive"
+    ],
+    "formerly": "Project Web Wall (working name)",
+    "disputed": false,
+    "en": {
+      "meaning": "A \"firewall in the cloud\".",
+      "origin": "Matthew Prince, Michelle Zatlyn and Lee Holloway founded Cloudflare in 2009. Their first business plan was titled \"Project Web Wall\", which did not resonate. A friend of Prince's said they were building a \"firewall in the cloud\" and should call it Cloudflare, and the name stuck."
+    },
+    "ja": {
+      "meaning": "「クラウドの中のファイアウォール」",
+      "origin": "Matthew Prince、Michelle Zatlyn、Lee Holloway が2009年に創業した。最初の事業計画書の題は「Project Web Wall」だったが、しっくりこなかった。Prince の友人が「クラウドの中のファイアウォールを作っているのだから Cloudflare だ」と言い、その名前が定着した。"
+    },
+    "sources": [
+      {
+        "title": "Our Story | Cloudflare",
+        "url": "https://www.cloudflare.com/our-story/"
+      }
+    ]
+  },
+  {
+    "slug": "cookpad",
+    "name": "Cookpad",
+    "kind": "service",
+    "year": 1999,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "kitchen@coin",
+    "disputed": false,
+    "en": {
+      "meaning": "Cook + pad: a cooking notepad.",
+      "origin": "Akimitsu Sano founded Coin Ltd. in Fujisawa in 1997 and launched the recipe site kitchen@coin in 1998. In 1999, after long debate over clarity, memorability and pronunciation, the service was renamed Cookpad, 'cook' plus 'pad', meaning a personal cooking notepad people would open again and again. The company itself became Cookpad Inc. in 2004."
+    },
+    "ja": {
+      "meaning": "cook と pad で「料理のメモ帳」",
+      "origin": "佐野陽光は1997年に藤沢市で有限会社コインを設立し、1998年にレシピサービス「kitchen@coin」を始めた。1999年、わかりやすさや覚えやすさ、発音しやすさを何度も議論したうえで「クックパッド」に改めた。cook と pad、つまり料理したいときに何度でも開く自分だけのメモ帳という意味である。会社は2004年にクックパッド株式会社となった。"
+    },
+    "sources": [
+      {
+        "title": "クックパッドの豆知識｜名前の由来を知っていますか？ (Wantedly)",
+        "url": "https://sg.wantedly.com/companies/cookpad/post_articles/38392"
+      }
+    ]
+  },
+  {
+    "slug": "curl",
+    "name": "curl",
+    "kind": "oss",
+    "year": 1998,
+    "country": "SE",
+    "patterns": [
+      "acronym",
+      "pun",
+      "renamed"
+    ],
+    "formerly": "HttpGet; urlget",
+    "disputed": false,
+    "en": {
+      "meaning": "Client for URLs, readable as \"see URL\"",
+      "origin": "The tool descends from HttpGet, released by Brazilian developer Rafael Sagula in November 1996; Daniel Stenberg took it over and renamed it urlget in 1997 when FTP support arrived. In March 1998 it became curl. The FAQ says the name is a play on \"Client for URLs\", with URL originally uppercase, and that it also reads as \"see URL\"."
+    },
+    "ja": {
+      "meaning": "Client for URLs。「see URL」とも読める",
+      "origin": "ブラジルの Rafael Sagula が1996年11月に公開した HttpGet が前身で、Daniel Stenberg が引き継ぎ、1997年に FTP 対応とともに urlget と改名した。1998年3月に curl となった。公式 FAQ は、名前は Client for URLs のもじりで、当初は URL を大文字で書き、「see URL」とも読めると説明している。"
+    },
+    "sources": [
+      {
+        "title": "curl - Frequently Asked Questions",
+        "url": "https://curl.se/docs/faq.html"
+      },
+      {
+        "title": "curl - History",
+        "url": "https://curl.se/docs/history.html"
+      }
+    ]
+  },
+  {
+    "slug": "debian",
+    "name": "Debian",
+    "kind": "oss",
+    "year": 1993,
+    "country": "US",
+    "patterns": [
+      "person",
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Debra + Ian: founder Ian Murdock and his then-wife",
+      "origin": "Ian Murdock announced the Debian project on 16 August 1993. He formed the name from his then-wife Debra (Deborah Lynn) and his own first name, Ian. The project's official pronunciation is \"deb ee n\"."
+    },
+    "ja": {
+      "meaning": "創設者 Ian と当時の妻 Debra の名を合成",
+      "origin": "Ian Murdock が1993年8月16日に Debian プロジェクトを発表した。名前は当時の妻 Debra(Deborah Lynn)と自分の名 Ian を組み合わせたものである。公式の発音は「デビアン」(deb ee n)だ。"
+    },
+    "sources": [
+      {
+        "title": "Chapter 1. Introduction -- What is the Debian Project?",
+        "url": "https://www.debian.org/doc/manuals/project-history/intro.en.html"
+      },
+      {
+        "title": "Debian - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Debian"
+      }
+    ]
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "kind": "service",
+    "year": 2017,
+    "country": "DE",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Linguee GmbH (company)",
+    "disputed": false,
+    "en": {
+      "meaning": "From \"deep learning\", the method behind the translator.",
+      "origin": "DeepL came out of Linguee, the Cologne bilingual-dictionary company founded by Gereon Frahling. Its team built a translator based on deep-learning methods and launched it as DeepL Translator on August 28, 2017, and the company renamed itself from Linguee GmbH to DeepL GmbH. The link to \"deep learning\" is clear from that history, though no official spelled-out etymology was found."
+    },
+    "ja": {
+      "meaning": "翻訳を支える「ディープラーニング」から",
+      "origin": "Gereon Frahling が Cologne で創業した対訳辞書サービス Linguee から生まれた。チームはディープラーニングを使う翻訳ツールを作り、2017年8月28日に DeepL Translator として公開し、社名も Linguee GmbH から DeepL GmbH に変えた。経緯から deep learning との結びつきは明らかだが、公式に語源を説明した文章は見つからなかった。"
+    },
+    "sources": [
+      {
+        "title": "DeepL Translator - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/DeepL_Translator"
+      },
+      {
+        "title": "Practical examples: DeepL (Plattform Lernende Systeme)",
+        "url": "https://www.plattform-lernende-systeme.de/practical-exampels.html?AID=357"
+      }
+    ]
+  },
+  {
+    "slug": "deno",
+    "name": "Deno",
+    "kind": "oss",
+    "year": 2018,
+    "country": "US",
+    "patterns": [
+      "pun"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Anagram of \"Node\"",
+      "origin": "Ryan Dahl, creator of Node.js, announced Deno at JSConf EU in June 2018 in his talk \"10 Things I Regret About Node.js\", and co-created it with Bert Belder. The name is an anagram of Node, signalling a redo of what he felt he got wrong in Node."
+    },
+    "ja": {
+      "meaning": "「Node」の文字を並べ替えたアナグラム",
+      "origin": "Node.js の作者 Ryan Dahl が2018年6月の JSConf EU の講演「Node.js について後悔している10のこと」で発表し、Bert Belder と共同で作った。名前は Node のアナグラムで、Node で失敗したと感じた点のやり直しを示している。"
+    },
+    "sources": [
+      {
+        "title": "Deno (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deno_(software)"
+      },
+      {
+        "title": "Node.js creator ditches Deno to work on open source Cloudflare Workers - The Register",
+        "url": "https://www.theregister.com/devops/2026/10/16/nodejs-creator-ditches-deno-to-work-on-open-source-cloudflare-workers/5303662"
+      }
+    ]
+  },
+  {
+    "slug": "discord",
+    "name": "Discord",
+    "kind": "service",
+    "year": 2015,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Sounds cool and has to do with talking.",
+      "origin": "Jason Citron and Stanislav Vishnevskiy released the voice and text chat app in May 2015 at discordapp.com. In a 2015 AMA the team said it picked the name because it \"sounds cool and has to do with talking\", and was easy to say, spell and remember and available as a trademark and website. They also tied it to the discord in gaming communities they wanted to fix."
+    },
+    "ja": {
+      "meaning": "響きが良く、話すことに関係する言葉",
+      "origin": "Jason Citron と Stanislav Vishnevskiy が、2015年5月に discordapp.com で公開した。2015年の AMA で、響きが良く話すことに関係していること、言いやすく綴りやすく覚えやすいこと、商標とドメインが取れることを理由に挙げた。ゲームコミュニティの不和(discord)を解消したいという狙いとも結びつけている。"
+    },
+    "sources": [
+      {
+        "title": "Discord - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Discord"
+      }
+    ]
+  },
+  {
+    "slug": "docker",
+    "name": "Docker",
+    "kind": "oss",
+    "year": 2013,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Dock worker who loads shipping containers (unconfirmed)",
+      "origin": "Solomon Hykes started Docker as an internal project at the PaaS company dotCloud and presented it at PyCon in March 2013; dotCloud renamed itself Docker that October. The name is widely taken to mean a dock worker (a \"docker\" in British English) who loads and unloads shipping containers, matching the container metaphor, but no direct statement from Hykes on the choice has been found."
+    },
+    "ja": {
+      "meaning": "コンテナを積み下ろしする港湾労働者(未確認)",
+      "origin": "Solomon Hykes が PaaS 企業 dotCloud の社内プロジェクトとして始め、2013年3月の PyCon で発表した。同年10月には会社名も Docker に変わった。名前は輸送コンテナを積み下ろしする港湾労働者(英国で docker)を指すと一般に解釈されているが、Hykes 本人の説明は確認できていない。"
+    },
+    "sources": [
+      {
+        "title": "Docker (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Docker_(software)"
+      },
+      {
+        "title": "Report: Docker Business Breakdown & Founding Story | Contrary Research",
+        "url": "https://research.contrary.com/company/docker"
+      }
+    ]
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "kind": "service",
+    "year": 2007,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "renamed"
+    ],
+    "formerly": "Evenflow, Inc. (company)",
+    "disputed": false,
+    "en": {
+      "meaning": "A box you drop files into.",
+      "origin": "Drew Houston founded Evenflow, Inc. in May 2007 to build Dropbox, with Arash Ferdowsi. He first considered \"Folder Anywhere\" but dropped it because a company called FilesAnywhere existed. Dropbox.com was taken, so the service ran at getdropbox.com until October 2009, when the company bought dropbox.com and renamed itself Dropbox, Inc."
+    },
+    "ja": {
+      "meaning": "ファイルを放り込む箱",
+      "origin": "Drew Houston が2007年5月に Evenflow, Inc. を設立し、Arash Ferdowsi と Dropbox を作った。最初は「Folder Anywhere」を考えたが、FilesAnywhere という会社があったためやめた。dropbox.com は他人が持っていたので getdropbox.com で運営し、2009年10月にドメインを買い取ると同時に社名も Dropbox, Inc. に変えた。"
+    },
+    "sources": [
+      {
+        "title": "Dropbox - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dropbox"
+      },
+      {
+        "title": "Dropbox is Serious About What They Do with Dropbox.com (Smart Branding)",
+        "url": "https://smartbranding.com/dropbox-is-serious-about-what-they-do-with-dropbox-com/"
+      }
+    ]
+  },
+  {
+    "slug": "duolingo",
+    "name": "Duolingo",
+    "kind": "service",
+    "year": 2011,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Latin duo (two) plus lingo (language).",
+      "origin": "Carnegie Mellon professor Luis von Ahn and his student Severin Hacker founded Duolingo in 2011. The name combines Latin \"duo\" (two) with \"lingo\" (language). The original model was two-sided: learners studied for free while translating real web content that paying clients such as CNN and BuzzFeed bought; press accounts tie the \"duo\" to that double purpose, but no founder quote confirming it was found."
+    },
+    "ja": {
+      "meaning": "ラテン語 duo(二)+ lingo(言葉)",
+      "origin": "Carnegie Mellon 大学教授 Luis von Ahn と教え子の Severin Hacker が2011年に創業した。名前はラテン語の「duo(二)」と「lingo(言葉)」を組み合わせたものである。当初は、学習者が無料で学びながら実際のウェブ記事を翻訳し、その翻訳を CNN や BuzzFeed などに売る二面のモデルだった。「duo」をこの二つの役割と結びつける報道もあるが、創業者本人の発言は確認できなかった。"
+    },
+    "sources": [
+      {
+        "title": "Duolingo's origin story (TechCrunch, 2021)",
+        "url": "https://techcrunch.com/2021/05/03/duolingo-ec1-origin/"
+      },
+      {
+        "title": "Duolingo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Duolingo"
+      }
+    ]
+  },
+  {
+    "slug": "ebay",
+    "name": "eBay",
+    "kind": "company",
+    "year": 1997,
+    "country": "US",
+    "patterns": [
+      "renamed",
+      "blend"
+    ],
+    "formerly": "AuctionWeb",
+    "disputed": false,
+    "en": {
+      "meaning": "Shortened from Echo Bay, Omidyar's consulting firm",
+      "origin": "Pierre Omidyar launched AuctionWeb in California in September 1995. He wanted the domain echobay.com after his consulting firm, Echo Bay Technology Group, but a gold mining company already held it, so he used the shorter ebay.com. In September 1997 the service was renamed eBay."
+    },
+    "ja": {
+      "meaning": "Omidyar の会社名 Echo Bay を縮めたもの",
+      "origin": "Pierre Omidyar は1995年9月、California で AuctionWeb を始めた。自分のコンサルティング会社 Echo Bay Technology Group にちなむ echobay.com を取ろうとしたが金鉱会社がすでに持っていたため、短い ebay.com を使った。1997年9月にサービス名を eBay に改めた。"
+    },
+    "sources": [
+      {
+        "title": "eBay - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/EBay"
+      }
+    ]
+  },
+  {
+    "slug": "emacs",
+    "name": "Emacs",
+    "kind": "oss",
+    "year": 1976,
+    "country": "US",
+    "patterns": [
+      "acronym"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Editor MACroS for the TECO editor",
+      "origin": "EMACS began in 1976 at the MIT AI Lab as a unified set of Editor MACroS for the TECO editor. Guy L. Steele Jr. started it by merging the TECO macro packages TECMAC and TMACS, and Richard Stallman, who completed it, is credited with the name. Joke expansions such as \"Eight Megabytes And Constantly Swapping\" are later backronyms."
+    },
+    "ja": {
+      "meaning": "TECO エディタ用の Editor MACroS",
+      "origin": "1976年に MIT AI 研究所で、TECO エディタ用のマクロ集 Editor MACroS として生まれた。Guy L. Steele Jr. が TECMAC と TMACS を統合して始め、完成させた Richard Stallman が名づけたとされる。「Eight Megabytes And Constantly Swapping」などは後のジョークである。"
+    },
+    "sources": [
+      {
+        "title": "Emacs - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emacs"
+      },
+      {
+        "title": "What's in an open source name? | Opensource.com",
+        "url": "https://opensource.com/article/19/10/open-source-name-origins"
+      }
+    ]
+  },
+  {
+    "slug": "envoy",
+    "name": "Envoy",
+    "kind": "oss",
+    "year": 2016,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "formerly": "Lyft proxy",
+    "disputed": false,
+    "en": {
+      "meaning": "Thesaurus synonym for \"proxy\"",
+      "origin": "Matt Klein built Envoy at Lyft, where it was first called \"Lyft proxy\". When co-worker Ryan Lane said they had to pick something better, Klein looked up \"proxy\" in a thesaurus and settled on Envoy. It was open-sourced in September 2016."
+    },
+    "ja": {
+      "meaning": "類語辞典で引いた「proxy」の同義語",
+      "origin": "Matt Klein が Lyft で開発し、最初は「Lyft proxy」と呼ばれていた。同僚の Ryan Lane にもっといい名前が要ると言われ、Klein は類語辞典で proxy を引いて Envoy(使節、代理人)に決めた。2016年9月に公開された。"
+    },
+    "sources": [
+      {
+        "title": "5 years of Envoy OSS - Matt Klein",
+        "url": "https://mattklein123.dev/2021/09/14/5-years-envoy-oss/"
+      }
+    ]
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "kind": "service",
+    "year": 2012,
+    "country": "US",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "No official explanation; \"figment\" story is unconfirmed.",
+      "origin": "Dylan Field and Evan Wallace founded Figma in 2012 while studying at Brown University; the browser-based design tool was first publicly released on September 27, 2016. Neither the company nor the founders appear to have explained the name on the record. Popular claims that it comes from \"figment of the imagination\" or from a Japanese action-figure brand are unsourced."
+    },
+    "ja": {
+      "meaning": "公式な説明なし。「figment」説は未確認",
+      "origin": "2012年、Brown 大学の学生だった Dylan Field と Evan Wallace が創業し、ブラウザで動くデザインツールとして2016年9月27日に一般公開した。会社も創業者も、名前の由来を公に説明した記録は見当たらない。「figment of the imagination(想像の産物)」由来説や日本のフィギュアブランド由来説が出回っているが、いずれも出典がない。"
+    },
+    "sources": [
+      {
+        "title": "Figma - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Figma"
+      }
+    ]
+  },
+  {
+    "slug": "firefox",
+    "name": "Firefox",
+    "kind": "oss",
+    "year": 2004,
+    "country": "US",
+    "patterns": [
+      "nature",
+      "renamed"
+    ],
+    "formerly": "Phoenix; Firebird",
+    "disputed": false,
+    "en": {
+      "meaning": "Another name for the red panda",
+      "origin": "The browser began in 2002 as Phoenix, after the bird rising from Netscape's ashes, but was renamed over a trademark claim by Phoenix Technologies. Its replacement, Firebird, drew objections from the Firebird database project, so on 9 February 2004 Mozilla chose Firefox, which its name FAQ says is another name for the red panda and was similar to Firebird, easy to remember and unique. Version 1.0 shipped in November 2004."
+    },
+    "ja": {
+      "meaning": "レッサーパンダの別名",
+      "origin": "2002年に Netscape の灰からよみがえる不死鳥にちなむ Phoenix として始まったが、Phoenix Technologies の商標問題で改名した。次の Firebird はデータベースの Firebird プロジェクトから反発を受け、2004年2月9日に Firefox に決まった。Mozilla の名称 FAQ は、Firefox はレッサーパンダの別名で、Firebird に似ていて覚えやすく独自だと説明している。1.0 は2004年11月に出た。"
+    },
+    "sources": [
+      {
+        "title": "Mozilla Firefox - Brand Name Frequently Asked Questions (archived)",
+        "url": "https://www-archive.mozilla.org/projects/firefox/firefox-name-faq"
+      },
+      {
+        "title": "Firefox - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firefox"
+      }
+    ]
+  },
+  {
+    "slug": "fujitsu",
+    "name": "Fujitsu",
+    "kind": "company",
+    "year": 1967,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Fuji Tsushinki Seizo",
+    "disputed": false,
+    "en": {
+      "meaning": "Short for Fuji Tsushinki (Fuji Communications Equipment); Fuji = Furukawa + Siemens.",
+      "origin": "Fuji Electric was founded in 1923 as a joint venture of Furukawa Electric and Germany's Siemens; its 'Fuji' takes 'fu' from Furukawa and 'ji' from the German pronunciation of Siemens. On 20 June 1935 Fuji Electric spun off its telephone division as Fuji Tsushinki Seizo (Fuji Communications Equipment Manufacturing). The company became financially independent in 1965 and made its short form, Fujitsu, the official name in 1967."
+    },
+    "ja": {
+      "meaning": "「富士通信機製造」の略。富士は古河とジーメンスの頭文字",
+      "origin": "1923年、古河電気工業と独 Siemens(ジーメンス)の提携で富士電機製造が設立された。社名の「富士」は古河の「ふ」とジーメンスの「じ」に由来する。1935年6月20日、富士電機の電話部門を分離して富士通信機製造が設立された。1965年に資本面でも独立し、1967年に略称の「富士通」を正式社名とした。"
+    },
+    "sources": [
+      {
+        "title": "富士通 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E9%80%9A"
+      }
+    ]
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini (Google)",
+    "kind": "product",
+    "year": 2023,
+    "country": "US",
+    "patterns": [
+      "foreign",
+      "myth"
+    ],
+    "formerly": "Bard (chatbot, until Feb 2024); Titan (placeholder)",
+    "disputed": false,
+    "en": {
+      "meaning": "Latin \"twins\": Google Brain and DeepMind, plus NASA's Project Gemini.",
+      "origin": "The model project's placeholder name was Titan, which co-technical lead Jeff Dean disliked. Dean proposed \"Gemini\" in a comment in a team document: the Latin word for twins fit the merged Google Brain and DeepMind teams, and it echoed NASA's two-person Project Gemini (1965-68), whose spacecraft flew on Titan rockets. Gemini 1.0 launched in December 2023, and Google renamed its Bard chatbot to Gemini on February 8, 2024."
+    },
+    "ja": {
+      "meaning": "ラテン語で「双子」。Brain と DeepMind、NASA の計画",
+      "origin": "モデル開発の仮名は「Titan」だったが、共同技術リードの Jeff Dean は気に入らなかった。Dean はチームの文書のコメントで「Gemini」を提案した。ラテン語で双子を意味し、統合された Google Brain と DeepMind の二チームに合う。Titan ロケットで打ち上げた NASA の2人乗り宇宙計画 Gemini(1965〜68年)にも通じる。Gemini 1.0 は2023年12月に公開され、2024年2月8日にはチャットボット Bard も Gemini に改名された。"
+    },
+    "sources": [
+      {
+        "title": "How Google's Gemini AI model got its name (Google blog)",
+        "url": "https://blog.google/innovation-and-ai/products/google-gemini-ai-name-meaning/"
+      },
+      {
+        "title": "Bard becomes Gemini: Try Ultra 1.0 and a new mobile app today (Google blog)",
+        "url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/"
+      }
+    ]
+  },
+  {
+    "slug": "git",
+    "name": "Git",
+    "kind": "oss",
+    "year": 2005,
+    "country": "US",
+    "patterns": [
+      "pun",
+      "person",
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "British slang for an unpleasant person; Torvalds' self-mocking joke",
+      "origin": "Linus Torvalds wrote Git in April 2005 after the Linux kernel lost free use of BitKeeper. \"Git\" is British slang for a silly or unpleasant person, and Torvalds joked: \"I'm an egotistical bastard, and I name all my projects after myself. First 'Linux', now 'git'.\" The first README called it \"the stupid content tracker\" and offered several readings, from a random pronounceable three-letter word to \"global information tracker\"."
+    },
+    "ja": {
+      "meaning": "英俗語で「嫌なやつ」。Torvalds の自虐ネタ",
+      "origin": "2005年4月、Linux カーネルが BitKeeper を無償で使えなくなったため、Linus Torvalds が Git を書いた。git はイギリス英語の俗語で「ばか、嫌なやつ」の意味で、本人は「自分はうぬぼれ屋なので全プロジェクトに自分の名をつける。最初は Linux、今度は git だ」と冗談を言った。最初の README は「the stupid content tracker」と名乗り、発音できる適当な3文字、global information tracker など複数の解釈を並べている。"
+    },
+    "sources": [
+      {
+        "title": "GitFaq - Git SCM Wiki",
+        "url": "https://git.wiki.kernel.org/index.php/GitFaq"
+      },
+      {
+        "title": "git/README at initial commit e83c516",
+        "url": "https://raw.githubusercontent.com/git/git/e83c5163316f89bfbde7d9ab23ca2e25604af290/README"
+      },
+      {
+        "title": "Git - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Git"
+      }
+    ]
+  },
+  {
+    "slug": "gnome",
+    "name": "GNOME",
+    "kind": "oss",
+    "year": 1999,
+    "country": "MX",
+    "patterns": [
+      "acronym"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "GNU Network Object Model Environment (acronym since dropped)",
+      "origin": "Miguel de Icaza and Federico Mena started GNOME in 1997 as part of the GNU Project, and 1.0 shipped in 1999. The name was an acronym for \"GNU Network Object Model Environment\", reflecting a plan for a distributed object framework like Microsoft's OLE. The project later dropped the expansion because it no longer matched its goals, and in 2021 it left the GNU list altogether."
+    },
+    "ja": {
+      "meaning": "GNU Network Object Model Environment の略",
+      "origin": "Miguel de Icaza と Federico Mena が1997年に GNU プロジェクトの一部として始め、1999年に 1.0 が出た。名前は Microsoft の OLE のような分散オブジェクト基盤を目指したことから「GNU Network Object Model Environment」の略だった。後に目的と合わなくなったため略語としての意味は捨てられ、2021年には GNU のパッケージ一覧からも外れた。"
+    },
+    "sources": [
+      {
+        "title": "GNOME - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GNOME"
+      },
+      {
+        "title": "What's in an open source name? | Opensource.com",
+        "url": "https://opensource.com/article/19/10/open-source-name-origins"
+      }
+    ]
+  },
+  {
+    "slug": "gnu",
+    "name": "GNU",
+    "kind": "oss",
+    "year": 1983,
+    "country": "US",
+    "patterns": [
+      "recursive",
+      "acronym",
+      "pun"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Recursive acronym: \"GNU's Not Unix\"",
+      "origin": "Richard Stallman announced the GNU Project in September 1983. Following a hacker tradition, he chose a recursive acronym, \"GNU's Not Unix\": the system is Unix-like but contains no Unix code. The word is also the name of an animal, the gnu (wildebeest), and Stallman has cited the comic song \"The Gnu\" among the wordplay behind it. It is pronounced with a hard g, as one syllable."
+    },
+    "ja": {
+      "meaning": "「GNU's Not Unix」の再帰的頭字語",
+      "origin": "Richard Stallman が1983年9月に GNU プロジェクトを発表した。ハッカーの伝統にならい、「GNU's Not Unix(GNU は Unix ではない)」という再帰的頭字語を選んだ。Unix 互換だが Unix のコードを含まないという意味である。動物のヌー(gnu)にも掛けており、発音は g を発音する1音節である。"
+    },
+    "sources": [
+      {
+        "title": "The GNU Project - GNU Project - Free Software Foundation",
+        "url": "https://www.gnu.org/gnu/the-gnu-project.html"
+      },
+      {
+        "title": "GNU - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GNU"
+      }
+    ]
+  },
+  {
+    "slug": "go",
+    "name": "Go",
+    "kind": "language",
+    "year": 2009,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Short word; \"golang\" comes from the old golang.org domain",
+      "origin": "Robert Griesemer, Rob Pike and Ken Thompson designed Go at Google from 2007, and it was announced in November 2009. The official name is just \"Go\". The Go FAQ says the \"golang\" moniker arose because the website was originally golang.org, before the .dev domain existed; it survives in tags like #golang because it is easier to search."
+    },
+    "ja": {
+      "meaning": "短い Go。golang は旧ドメイン golang.org 由来",
+      "origin": "Robert Griesemer、Rob Pike、Ken Thompson が2007年から Google で設計し、2009年11月に発表した。正式名は Go だけである。公式 FAQ によれば、golang という呼び名は .dev ドメインがなかった頃にサイトが golang.org だったことに由来し、検索しやすいので #golang などで残っている。"
+    },
+    "sources": [
+      {
+        "title": "Frequently Asked Questions (FAQ) - The Go Programming Language",
+        "url": "https://go.dev/doc/faq"
+      },
+      {
+        "title": "Go (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+      }
+    ]
+  },
+  {
+    "slug": "google",
+    "name": "Google",
+    "kind": "company",
+    "year": 1998,
+    "country": "US",
+    "patterns": [
+      "misspelling",
+      "number",
+      "renamed"
+    ],
+    "formerly": "BackRub",
+    "disputed": false,
+    "en": {
+      "meaning": "A misspelling of googol, the number 1 followed by 100 zeros",
+      "origin": "Larry Page and Sergey Brin's Stanford search project began in 1996 as BackRub. According to Stanford's David Koller, fellow student Sean Anderson suggested 'googolplex', Page shortened it to 'googol', and Anderson misspelled it as google.com when checking the domain. Page liked it and registered google.com on September 15, 1997; the company was incorporated in 1998. The huge number was meant to signal the scale of information the engine would index."
+    },
+    "ja": {
+      "meaning": "10の100乗を表す googol の綴り間違い",
+      "origin": "Larry Page と Sergey Brin の Stanford での検索研究は、1996年に BackRub という名で始まった。同大の David Koller によれば、学生仲間の Sean Anderson が「googolplex」を提案し、Page が「googol」に縮めたが、Anderson がドメインを調べる際に google.com と綴りを間違えた。Page はこの綴りを気に入り、1997年9月15日に google.com を登録し、1998年に会社を設立した。巨大な数で、扱う情報量の大きさを表そうとした。"
+    },
+    "sources": [
+      {
+        "title": "Origin of the name \"Google\" (David Koller, Stanford)",
+        "url": "https://graphics.stanford.edu/~dk/google_name_origin.html"
+      },
+      {
+        "title": "History of Google - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Google"
+      }
+    ]
+  },
+  {
+    "slug": "haribo",
+    "name": "Haribo",
+    "kind": "company",
+    "year": 1920,
+    "country": "DE",
+    "patterns": [
+      "acronym",
+      "person",
+      "place"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "HAns RIegel BOnn",
+      "origin": "Hans Riegel founded the company in Bonn, Germany, on December 13, 1920, starting production in a home kitchen. The name takes the first two letters of his first name, surname and city: HAns RIegel BOnn."
+    },
+    "ja": {
+      "meaning": "HAns RIegel BOnn（創業者名＋町名）",
+      "origin": "Hans Riegel が1920年12月13日、ドイツの Bonn で自宅の台所を工房に創業した。社名は名・姓・町の頭2文字ずつを並べた HAns RIegel BOnn である。"
+    },
+    "sources": [
+      {
+        "title": "HARIBO history",
+        "url": "https://www.haribo.com/en-us/about-us/history"
+      }
+    ]
+  },
+  {
+    "slug": "haskell",
+    "name": "Haskell",
+    "kind": "language",
+    "year": 1990,
+    "country": "US",
+    "patterns": [
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Logician Haskell B. Curry; \"Curry\" was rejected over puns",
+      "origin": "A committee formed in 1987 to design an open lazy functional language picked the name at a meeting at Yale in January 1988 by crossing names off a blackboard. The first winner was \"Curry\", after logician Haskell B. Curry, but that night they feared endless puns (including Tim Curry) and switched to his first name. Curry's widow Virginia agreed, remarking that \"Haskell actually never liked the name Haskell.\" The first Haskell Report appeared in April 1990."
+    },
+    "ja": {
+      "meaning": "論理学者 Haskell Curry の名。姓 Curry は駄洒落回避で却下",
+      "origin": "1987年に発足した委員会が、1988年1月の Yale 大学での会合で、黒板の候補を消していく方式で名前を決めた。最初に残ったのは論理学者 Haskell B. Curry にちなむ Curry だったが、その夜に駄洒落(俳優 Tim Curry など)が尽きないと気づき、名の Haskell に変えた。未亡人の Virginia は承諾し、「Haskell は自分の名前が好きではなかった」と言ったという。最初の言語報告は1990年4月に出た。"
+    },
+    "sources": [
+      {
+        "title": "A History of Haskell: Being Lazy With Class (Hudak, Hughes, Peyton Jones, Wadler)",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/history.pdf"
+      },
+      {
+        "title": "Haskell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haskell"
+      }
+    ]
+  },
+  {
+    "slug": "helm",
+    "name": "Helm",
+    "kind": "oss",
+    "year": 2015,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "formerly": "K8s Place",
+    "disputed": false,
+    "en": {
+      "meaning": "Ship's helm, picked from a nautical dictionary to fit Kubernetes",
+      "origin": "Helm began at a Deis company hackathon in October 2015 under a coffee-shop-themed name, \"K8s Place\". Matt Butcher and Jack Francis then read through a nautical dictionary to find a name matching Kubernetes (helmsman) and chose \"helm\"; Butcher credits Francis, who recalls them saying it at the same time. Packages were called charts to fit the theme."
+    },
+    "ja": {
+      "meaning": "船の舵。Kubernetes に合わせ航海辞典から選んだ",
+      "origin": "Helm は2015年10月、Deis 社のハッカソンで「K8s Place」というコーヒーショップ風の名前で生まれた。Matt Butcher と Jack Francis が Kubernetes(操舵手)に合う名前を航海用語辞典から探し、helm(舵)に決めた。Butcher は Francis の案だと言い、Francis は同時に言ったと記憶している。パッケージもそれに合わせて chart(海図)と呼ぶ。"
+    },
+    "sources": [
+      {
+        "title": "Kubernetes Podcast from Google: Episode 102 - Helm, with Matt Butcher",
+        "url": "https://kubernetespodcast.com/episode/102-helm-graduation/"
+      },
+      {
+        "title": "The Little Story How Helm Was Born",
+        "url": "https://rimusz.net/the-little-story-how-helm-was-born/"
+      }
+    ]
+  },
+  {
+    "slug": "hitachi",
+    "name": "Hitachi",
+    "kind": "company",
+    "year": 1910,
+    "country": "JP",
+    "patterns": [
+      "place",
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Named after Hitachi, Ibaraki; the place name means 'sunrise'.",
+      "origin": "Hitachi began in 1910 as Namihei Odaira's repair shop at the Hitachi copper mine in Ibaraki Prefecture, which Fusanosuke Kuhara had bought and renamed after the village of Hitachi in 1905. The place name 日立 ('sun rises') is traditionally credited to Tokugawa Mitsukuni, who in 1695 is said to have praised the sunrise over the sea there; it became an official village name in 1889. That place-name story is a local tradition, not a documented record."
+    },
+    "ja": {
+      "meaning": "創業地の地名「日立」から。地名は朝日が立ち上る様子に由来",
+      "origin": "1905年に久原房之助が赤沢銅山を買い取り、所在地の村名をとって日立鉱山と改めた。1910年、同鉱山の工作課長だった小平浪平が電気機械の修理工場から日立製作所を興した。地名「日立」は、1695年に徳川光圀が海から昇る朝日を「領内随一」とほめたことにちなむと伝えられ、1889年に日立村として行政名になった。ただし光圀の話は伝承である。"
+    },
+    "sources": [
+      {
+        "title": "日立市と日立製作所のあゆみ｜日立市公式ウェブサイト",
+        "url": "https://www.city.hitachi.lg.jp/kyoso-project/aboutus/1014842/index.html"
+      },
+      {
+        "title": "日立市 - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E5%B8%82"
+      },
+      {
+        "title": "日立の歴史 (Hitachi)",
+        "url": "https://www.hitachi.com/ja-jp/about/history/"
+      }
+    ]
+  },
+  {
+    "slug": "honda",
+    "name": "Honda",
+    "kind": "company",
+    "year": 1948,
+    "country": "JP",
+    "patterns": [
+      "person"
+    ],
+    "formerly": "Honda Technical Research Institute",
+    "disputed": false,
+    "en": {
+      "meaning": "Founder Soichiro Honda's surname.",
+      "origin": "Soichiro Honda (1906-1991) opened the Honda Technical Research Institute (Honda Gijutsu Kenkyujo) in Hamamatsu in 1946 to research and build engines and vehicles. In 1948 he incorporated Honda Motor Co. (Honda Giken Kogyo) to make motorcycle engines and frames. The Japanese name keeps 'Giken', the 'technical research' of the predecessor."
+    },
+    "ja": {
+      "meaning": "創業者・本田宗一郎の姓",
+      "origin": "本田宗一郎(1906-1991)は1946年、内燃機関と車両の研究・製造を目的に浜松で本田技術研究所を個人で創業した。1948年に本田技研工業を設立し、オートバイのエンジンと車体の一貫生産に乗り出した。社名は創業者の姓に、前身の研究所に由来する「技研」を組み合わせたものである。"
+    },
+    "sources": [
+      {
+        "title": "本田技研工業 (コトバンク)",
+        "url": "https://kotobank.jp/word/%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD-135124"
+      }
+    ]
+  },
+  {
+    "slug": "huawei",
+    "name": "Huawei",
+    "kind": "company",
+    "year": 1987,
+    "country": "CN",
+    "patterns": [
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "From the slogan 'Zhonghua youwei', 'China has achievements'",
+      "origin": "Ren Zhengfei, a former People's Liberation Army officer, founded Huawei in Shenzhen in 1987. He has said he needed a name and took it from a slogan he saw on a wall, 中华有为 (Zhonghua youwei), 'China has achievements'. Hua refers to China and wei to achievement, so the name is often glossed as 'Chinese achievement'."
+    },
+    "ja": {
+      "meaning": "標語「中華有為」（中国には成すところがある）から",
+      "origin": "元人民解放軍の技術将校、Ren Zhengfei が1987年に深圳で創業した。社名を探していたとき壁で見かけた標語「中華有為」から取ったと本人が語っている。華は中国、為は成し遂げることを指し、「中国の成果」と訳されることが多い。"
+    },
+    "sources": [
+      {
+        "title": "Huawei - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Huawei"
+      }
+    ]
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "kind": "company",
+    "year": 2016,
+    "country": "US",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Named after the 🤗 hugging-face emoji.",
+      "origin": "French entrepreneurs Clément Delangue, Julien Chaumond and Thomas Wolf founded Hugging Face in New York City in 2016 to make a chatbot app for teenagers. The company was named after the 🤗 (U+1F917 HUGGING FACE) emoji. After open-sourcing the model behind the chatbot, it turned into a machine-learning platform but kept the name."
+    },
+    "ja": {
+      "meaning": "絵文字 🤗(ハグする顔)から",
+      "origin": "フランス出身の Clément Delangue、Julien Chaumond、Thomas Wolf が2016年に New York で創業した。当初は十代向けのチャットボットアプリを作っていた。社名は絵文字 🤗(U+1F917 HUGGING FACE)から取った。チャットボットのモデルをオープンソース化した後、機械学習のプラットフォームに転じたが、名前はそのまま残った。"
+    },
+    "sources": [
+      {
+        "title": "Hugging Face - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+      }
+    ]
+  },
+  {
+    "slug": "hulu",
+    "name": "Hulu",
+    "kind": "service",
+    "year": 2007,
+    "country": "US",
+    "patterns": [
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Mandarin for gourd, a holder of precious things.",
+      "origin": "Hulu, the online video venture of NBC Universal and News Corp., picked its name in late August 2007. In a 2008 blog post, CEO Jason Kilar said the name had two Mandarin meanings: húlu (葫芦), a gourd that was hollowed out in ancient times to hold precious things, and hùlù (互录), \"interactive recording\"."
+    },
+    "ja": {
+      "meaning": "中国語でヒョウタン(葫芦)、宝物の入れ物",
+      "origin": "NBC Universal と News Corp. の動画配信事業で、2007年8月下旬に名前が決まった。CEO の Jason Kilar は2008年のブログで、中国語の二つの意味を挙げた。一つは昔中をくり抜いて宝物を入れたヒョウタン「葫芦(húlu)」、もう一つは「互録(hùlù)」、つまり双方向の録画である。"
+    },
+    "sources": [
+      {
+        "title": "Hulu - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hulu"
+      },
+      {
+        "title": "What's in a Name? Hulu, Roku, and 9 Other TV Brands Explained (TV Insider)",
+        "url": "https://www.tvinsider.com/1041031/tv-brand-names-explained-hulu-roku-freevee/"
+      }
+    ]
+  },
+  {
+    "slug": "haagen-dazs",
+    "name": "Häagen-Dazs",
+    "kind": "company",
+    "year": 1960,
+    "country": "US",
+    "patterns": [
+      "arbitrary",
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "A made-up, Danish-sounding name with no meaning",
+      "origin": "Reuben Mattus, a Polish-American ice cream maker, founded the brand in the Bronx, New York, in 1960. Mattus invented the name to sound Danish, as a tribute to Denmark's treatment of Jews during World War II, and early labels carried a map of Denmark. It means nothing in any language; the 'ä' and 'zs' do not even occur in Danish. His daughter recalled him saying nonsense words at the kitchen table until he found a combination he liked."
+    },
+    "ja": {
+      "meaning": "デンマーク語風に作った無意味な造語",
+      "origin": "ポーランド系アメリカ人のアイスクリーム職人 Reuben Mattus が、1960年に New York の Bronx で始めたブランドだ。第二次大戦中にユダヤ人を守ったデンマークへの敬意から、Mattus はデンマーク語らしく聞こえる名前を作り、初期のラベルにはデンマークの地図を載せた。どの言語でも意味はなく、ä や zs はデンマーク語にすら存在しない。娘の回想では、彼は台所のテーブルで何時間もでたらめな言葉を口にし、気に入る組み合わせを探したという。"
+    },
+    "sources": [
+      {
+        "title": "Häagen-Dazs - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/H%C3%A4agen-Dazs"
+      }
+    ]
+  },
+  {
+    "slug": "ibm",
+    "name": "IBM",
+    "kind": "company",
+    "year": 1924,
+    "country": "US",
+    "patterns": [
+      "acronym",
+      "descriptive",
+      "renamed"
+    ],
+    "formerly": "Computing-Tabulating-Recording Company (C-T-R)",
+    "disputed": false,
+    "en": {
+      "meaning": "International Business Machines",
+      "origin": "The company was formed in 1911 as the Computing-Tabulating-Recording Company, a merger making punched-card machines, scales and time clocks. Thomas J. Watson Sr., who ran it from 1914, renamed it International Business Machines in 1924 to reflect its global ambitions. The name had earlier been used by C-T-R's Canadian division."
+    },
+    "ja": {
+      "meaning": "International Business Machines（国際事務機械）",
+      "origin": "前身は1911年に合併で生まれた Computing-Tabulating-Recording Company で、パンチカード機、はかり、タイムレコーダーを作っていた。1914年から経営を担った Thomas J. Watson Sr. が、世界展開の野心を示すため1924年に International Business Machines へ改名した。この名はそれ以前に C-T-R のカナダ部門が使っていた。"
+    },
+    "sources": [
+      {
+        "title": "Thomas J. Watson Sr. | IBM",
+        "url": "https://www.ibm.com/history/thomas-watson-sr"
+      }
+    ]
+  },
+  {
+    "slug": "ikea",
+    "name": "IKEA",
+    "kind": "company",
+    "year": 1943,
+    "country": "SE",
+    "patterns": [
+      "acronym",
+      "person",
+      "place"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Ingvar Kamprad, Elmtaryd, Agunnaryd",
+      "origin": "Ingvar Kamprad registered IKEA as a trading company on July 28, 1943, at age 17. The name combines his initials (I.K.) with the first letters of Elmtaryd, the farm where he grew up, and Agunnaryd, the nearby village in Småland, Sweden."
+    },
+    "ja": {
+      "meaning": "Ingvar Kamprad、Elmtaryd、Agunnaryd",
+      "origin": "Ingvar Kamprad は1943年7月28日、17歳で IKEA を商社として登記した。名前は自身のイニシャル I.K. に、育った農場 Elmtaryd と、スウェーデン Småland 地方の近くの村 Agunnaryd の頭文字を加えたものだ。"
+    },
+    "sources": [
+      {
+        "title": "The story of IKEA",
+        "url": "https://www.ikea.com/global/en/our-business/how-we-work/story-of-ikea/"
+      }
+    ]
+  },
+  {
+    "slug": "instagram",
+    "name": "Instagram",
+    "kind": "service",
+    "year": 2010,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Burbn",
+    "disputed": false,
+    "en": {
+      "meaning": "Instant camera plus telegram.",
+      "origin": "Kevin Systrom and Mike Krieger first built Burbn, a location check-in app, in San Francisco. Finding it too close to Foursquare, they narrowed it to photo sharing and renamed it Instagram, a blend of \"instant camera\" and \"telegram\". The iOS app was released on October 6, 2010."
+    },
+    "ja": {
+      "meaning": "インスタントカメラ+電報(telegram)",
+      "origin": "Kevin Systrom と Mike Krieger は San Francisco で、位置情報チェックインアプリ Burbn を作っていた。Foursquare と似すぎていたため写真共有に絞り、「instant camera」と「telegram」を合わせた Instagram に改名した。iOS アプリは2010年10月6日に公開された。"
+    },
+    "sources": [
+      {
+        "title": "Instagram - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Instagram"
+      }
+    ]
+  },
+  {
+    "slug": "intel",
+    "name": "Intel",
+    "kind": "company",
+    "year": 1968,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "NM Electronics",
+    "disputed": false,
+    "en": {
+      "meaning": "Blend of integrated electronics",
+      "origin": "Robert Noyce and Gordon Moore left Fairchild Semiconductor and filed papers in July 1968 as N.M. Electronics, which they found dull; 'Moore Noyce' sounded like 'more noise'. They chose Intel, from integrated electronics, which Noyce said 'sounded sort of sexy'. A Midwestern hotel chain already used Intelco, so they bought the rights; Moore said paying $15,000 was easier than thinking up another name."
+    },
+    "ja": {
+      "meaning": "integrated electronics（集積電子回路）の合成",
+      "origin": "Robert Noyce と Gordon Moore は Fairchild を離れ、1968年7月に N.M. Electronics として登記したが、味気ない名前だった。「Moore Noyce」は more noise（雑音が多い）に聞こえる。そこで integrated electronics から Intel を選び、Noyce は「ちょっとセクシーに聞こえる」と言った。中西部のホテルチェーンが Intelco を使っていたため権利を買い取り、Moore は別案を考えるより1万5000ドル払うほうが楽だったと振り返っている。"
+    },
+    "sources": [
+      {
+        "title": "Intel's Founding - Intel Virtual Vault",
+        "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/intels-founding.html"
+      }
+    ]
+  },
+  {
+    "slug": "istio",
+    "name": "Istio",
+    "kind": "oss",
+    "year": 2017,
+    "country": "US",
+    "patterns": [
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Greek for \"sail\"",
+      "origin": "Istio is a service mesh launched in 2017 by Google, IBM and Lyft, built around the Envoy proxy. The project's FAQ says the word is Greek for \"sail\", in keeping with the nautical theme around Kubernetes."
+    },
+    "ja": {
+      "meaning": "ギリシャ語で「帆」",
+      "origin": "Istio は Google、IBM、Lyft が2017年に公開したサービスメッシュで、Envoy プロキシを中核にしている。公式 FAQ によれば、Istio はギリシャ語で「帆」を意味し、Kubernetes まわりの航海にちなむ命名の流れに沿っている。"
+    },
+    "sources": [
+      {
+        "title": "Istio / General FAQ",
+        "url": "https://istio.io/latest/about/faq/general/"
+      }
+    ]
+  },
+  {
+    "slug": "java",
+    "name": "Java",
+    "kind": "language",
+    "year": 1996,
+    "country": "US",
+    "patterns": [
+      "place",
+      "renamed"
+    ],
+    "formerly": "Oak",
+    "disputed": true,
+    "en": {
+      "meaning": "Java coffee, after \"Oak\" failed a trademark check",
+      "origin": "James Gosling's team at Sun started the language in 1991 as Oak, after an oak tree outside his office, and the project was also known as Green. Oak was already a trademark, so the team held a naming brainstorm around January 1995; candidates included Silk, DNA and WebDancer, and they settled on Java, after coffee from the Indonesian island. Who first proposed it is not recorded with certainty, and the acronym expansions that circulate (e.g. initials of team members) are later inventions."
+    },
+    "ja": {
+      "meaning": "コーヒーの Java。商標で Oak が使えず改名",
+      "origin": "Sun の James Gosling らは1991年、事務所の外の樫の木にちなむ Oak という名で開発を始めた(プロジェクト名は Green)。Oak は商標で使えず、1995年1月ごろのブレインストーミングで Silk、DNA、WebDancer などの案から、インドネシアの Java 島産コーヒーにちなむ Java に決めた。誰が最初に言い出したかははっきりせず、メンバーの頭文字だとする説などは後づけである。"
+    },
+    "sources": [
+      {
+        "title": "Java (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Java_(programming_language)"
+      },
+      {
+        "title": "What's in an open source name? | Opensource.com",
+        "url": "https://opensource.com/article/19/10/open-source-name-origins"
+      }
+    ]
+  },
+  {
+    "slug": "javascript",
+    "name": "JavaScript",
+    "kind": "language",
+    "year": 1995,
+    "country": "US",
+    "patterns": [
+      "renamed",
+      "blend"
+    ],
+    "formerly": "Mocha; LiveScript",
+    "disputed": false,
+    "en": {
+      "meaning": "Marketing rename tying Netscape's script language to Sun's Java",
+      "origin": "Brendan Eich prototyped the language at Netscape in May 1995 under the code name Mocha. It shipped in a Navigator beta in September 1995 as LiveScript and was renamed JavaScript for the December 1995 release, as part of Netscape's alliance with Sun, which was promoting Java. Apart from some syntax, the language has little to do with Java; the trademark passed from Sun to Oracle."
+    },
+    "ja": {
+      "meaning": "Java 人気に乗った改名。Mocha、LiveScript を経た",
+      "origin": "Brendan Eich が1995年5月、Netscape で Mocha というコード名で試作した。同年9月の Navigator ベータには LiveScript として載り、12月の正式発表で JavaScript に改名された。Java を推す Sun との提携による名前で、構文の一部を除けば Java とはほとんど関係ない。商標は Sun から Oracle に移った。"
+    },
+    "sources": [
+      {
+        "title": "Popularity - Brendan Eich",
+        "url": "https://brendaneich.com/2008/04/popularity/"
+      },
+      {
+        "title": "JavaScript - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JavaScript"
+      }
+    ]
+  },
+  {
+    "slug": "jenkins",
+    "name": "Jenkins",
+    "kind": "oss",
+    "year": 2011,
+    "country": "US",
+    "patterns": [
+      "renamed",
+      "arbitrary"
+    ],
+    "formerly": "Hudson",
+    "disputed": false,
+    "en": {
+      "meaning": "Generic English butler name, replacing \"Hudson\"",
+      "origin": "Kohsuke Kawaguchi created the CI server Hudson at Sun in 2005, picking a name he thought of as a typical English butler. After Oracle acquired Sun and claimed the Hudson name, the community renamed the project in January 2011 to Jenkins, which the proposal said \"evokes the same sort of English butler feel as Hudson\". Oracle kept a separate Hudson fork."
+    },
+    "ja": {
+      "meaning": "英国の執事らしい名。Hudson から改名",
+      "origin": "川口耕介が2005年に Sun で CI サーバー Hudson を作った。名前は英国の典型的な執事の名として選んだものだった。Sun を買収した Oracle が Hudson の名の権利を主張したため、コミュニティは2011年1月、提案文で「Hudson と同じ英国の執事らしさがある」とした Jenkins に改名した。Oracle は別途 Hudson を続けた。"
+    },
+    "sources": [
+      {
+        "title": "Hudson Project Proposes Renaming to Jenkins - InfoQ",
+        "url": "https://www.infoq.com/news/2011/01/hudson-jenkins/"
+      },
+      {
+        "title": "Jenkins (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jenkins_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "kao",
+    "name": "Kao",
+    "kind": "company",
+    "year": 1890,
+    "country": "JP",
+    "patterns": [
+      "pun",
+      "renamed"
+    ],
+    "formerly": "Kao Soap Co.",
+    "disputed": false,
+    "en": {
+      "meaning": "Kao (face), written with the characters for 'flower king'.",
+      "origin": "In 1890 founder Tomiro Nagase launched Kao Sekken, a premium domestic toilet soap. Toilet soap was then called kao-arai ('face wash'), so he named it 'kao (face) soap' and wrote it 花王, 'flower king'. The soap name became the company name, and in 1985 Kao Soap Co. shortened its name to Kao Corporation as it moved beyond soap."
+    },
+    "ja": {
+      "meaning": "化粧石けんの呼び名「顔洗い」の「顔」に「花王」の字を当てた",
+      "origin": "創業者の長瀬富郎は1890年、国産の高級化粧石けん「花王石鹸」を発売した。当時、化粧石けんが「顔洗い」と呼ばれていたことから「カオ(顔)石鹸」と名づけ、「花王」の字を当てた。これが社名の由来となり、1985年に社名を花王石鹸から花王に改めた。"
+    },
+    "sources": [
+      {
+        "title": "花王の歴史 (花王)",
+        "url": "https://www.kao.com/jp/corporate/history/globalhistory/"
+      },
+      {
+        "title": "花王｜ロゴマークの変遷",
+        "url": "https://www.kao.com/jp/corporate/purpose/logo-symbol/logo_mark/"
+      }
+    ]
+  },
+  {
+    "slug": "kewpie",
+    "name": "Kewpie",
+    "kind": "company",
+    "year": 1925,
+    "country": "JP",
+    "patterns": [
+      "fiction",
+      "renamed"
+    ],
+    "formerly": "Shokuhin Kogyo",
+    "disputed": false,
+    "en": {
+      "meaning": "Named after the Kewpie doll.",
+      "origin": "When founder Toichiro Nakashima launched Japan's first mayonnaise in 1925, he took the Kewpie name on the suggestion of Tatsunosuke Takasaki, hoping the product would be loved by everyone like the Kewpie doll. In 1957 the company changed its name from Shokuhin Kogyo to Kewpie Corporation. The Japanese spelling キユーピー uses a full-size ユ for visual balance."
+    },
+    "ja": {
+      "meaning": "キユーピー人形から",
+      "origin": "創始者の中島董一郎は1925年に日本で初めてマヨネーズを発売する際、高碕達之助の薦めでキユーピーをブランドにした。キユーピー人形のように誰からも愛される商品に育ってほしいという願いを込めた。1957年に社名を食品工業株式会社からキユーピー株式会社に変えた。"
+    },
+    "sources": [
+      {
+        "title": "その他に関するQ&A｜よくお寄せいただくご質問｜キユーピー",
+        "url": "https://www.kewpie.co.jp/customer/faq/other/"
+      }
+    ]
+  },
+  {
+    "slug": "kikkoman",
+    "name": "Kikkoman",
+    "kind": "company",
+    "year": 1964,
+    "country": "JP",
+    "patterns": [
+      "descriptive",
+      "myth",
+      "renamed"
+    ],
+    "formerly": "Noda Shoyu",
+    "disputed": true,
+    "en": {
+      "meaning": "亀甲萬: tortoise shell plus 'ten thousand', a wish for long life.",
+      "origin": "Kikkoman was a soy sauce trademark of the Mogi family in Noda, adopted around 1820: kikko (tortoise shell, the hexagon in the logo) plus man (萬, ten thousand), from the saying that tortoises live ten thousand years. The tortoise shell is said to honour Katori Jingu shrine, whose sango (honorific mountain name) is Kamegase-yama (亀甲山), but Kikkoman itself has said the pattern was common from the Heian period and its true origin is unclear. Noda Shoyu, formed by eight brewing families in 1917, unified its brands as Kikkoman by 1940, became Kikkoman Shoyu in 1964 and Kikkoman Corporation in 1980."
+    },
+    "ja": {
+      "meaning": "「亀甲」と「萬」。亀は萬年の長寿にあやかった商標",
+      "origin": "キッコーマンは野田の茂木家の醤油商標「亀甲萬」で、1820年ごろに採用されたとされる。亀甲は亀の甲羅の文様、萬は「亀は萬年」の言い伝えから取った。亀甲は山号を亀甲山とする香取神宮にあやかったとされるが、同社自身も亀甲文様は平安時代から一般的で確かな起源ははっきりしないと述べている。1917年に醸造家8家が合同して野田醤油を設立し、1940年までに商標をキッコーマンに統一、1964年にキッコーマン醤油、1980年にキッコーマンへ社名を改めた。"
+    },
+    "sources": [
+      {
+        "title": "ネーミングをめぐる物語「キッコーマン」 (日本商標登録協会)",
+        "url": "https://www.syouhyou-touroku.or.jp/naming-to-logo-no-story/naming-kikkoumann/"
+      },
+      {
+        "title": "キッコーマンの歴史と創業者 (キギョズム)",
+        "url": "https://forwit.jp/column/kikkoman-history/"
+      }
+    ]
+  },
+  {
+    "slug": "kodak",
+    "name": "Kodak",
+    "kind": "company",
+    "year": 1888,
+    "country": "US",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "An invented word built around Eastman's favorite letter K",
+      "origin": "George Eastman made up the name for his first camera, trademarked in 1888. He said: 'The letter K had been a favorite with me — it seems a strong, incisive sort of letter.' He tried many combinations of letters that started and ended with K, and 'Kodak' was the result. The company became Eastman Kodak Company in 1892."
+    },
+    "ja": {
+      "meaning": "Eastman の好きな文字 K で作った造語",
+      "origin": "George Eastman が1888年に商標登録した最初のカメラのために作った名前だ。本人は「K は昔から好きな文字で、力強く鋭い感じがする」と語り、K で始まり K で終わる文字の組み合わせを多数試した末に Kodak に行き着いた。会社は1892年に Eastman Kodak Company となった。"
+    },
+    "sources": [
+      {
+        "title": "George Eastman | Kodak",
+        "url": "https://www.kodak.com/en/company/page/george-eastman-history/"
+      }
+    ]
+  },
+  {
+    "slug": "konami",
+    "name": "Konami",
+    "kind": "company",
+    "year": 1969,
+    "country": "JP",
+    "patterns": [
+      "acronym",
+      "person"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Founders' surname initials; which founders is disputed.",
+      "origin": "Kagemasa Kozuki started a jukebox rental and repair business in Toyonaka, Osaka, in March 1969 and incorporated Konami Industry Co. on 19 March 1973. The name is usually explained as founders' initials: a 2017 Zaikei report gives KOzuki, NAkama and MIyasako, while a company-history site says it strings together the initials of four people, Kozuki and three young co-founders. Zaikei also notes the initials story is now treated as if it never existed; the company has published no explanation."
+    },
+    "ja": {
+      "meaning": "創業メンバーの姓の頭文字とされるが、誰の名かは説が分かれる",
+      "origin": "上月景正は1969年3月、大阪府豊中市でジュークボックスのレンタル・修理業を始め、1973年3月19日にコナミ工業株式会社を設立した。社名は創業メンバーの頭文字とされ、2017年の財経新聞は上月・仲真・宮迫の3人とする一方、The社史は上月と若手3人の計4人の頭文字としている。財経新聞は、この由来が「なかったことのようにされている」とも書いており、会社の公式な説明は見当たらない。"
+    },
+    "sources": [
+      {
+        "title": "コナミグループ：上月景正氏の創業 (The社史)",
+        "url": "https://the-shashi.com/tse/9766/chapter-1/"
+      },
+      {
+        "title": "コナミ、重要な役職は会長の親族でないと就けないとの指摘 (財経新聞)",
+        "url": "https://www.zaikei.co.jp/article/20170810/391589.html"
+      }
+    ]
+  },
+  {
+    "slug": "kotlin",
+    "name": "Kotlin",
+    "kind": "language",
+    "year": 2011,
+    "country": "RU",
+    "patterns": [
+      "place"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Kotlin Island near Saint Petersburg, echoing Java the island",
+      "origin": "JetBrains' Saint Petersburg team unveiled Kotlin in July 2011. Former lead designer Andrey Breslav said the team decided to name it after an island, as Java shares its name with the Indonesian island, and chose Kotlin Island in the Gulf of Finland near Saint Petersburg."
+    },
+    "ja": {
+      "meaning": "Saint Petersburg 沖の Kotlin 島。Java 島に倣う",
+      "origin": "JetBrains の Saint Petersburg のチームが2011年7月に発表した。元リードデザイナーの Andrey Breslav によると、Java がインドネシアの島の名であるのに倣い、島の名前をつけることにした。選んだのは Saint Petersburg 近くのフィンランド湾に浮かぶ Kotlin 島である。"
+    },
+    "sources": [
+      {
+        "title": "Kotlin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kotlin"
+      }
+    ]
+  },
+  {
+    "slug": "kubernetes",
+    "name": "Kubernetes",
+    "kind": "oss",
+    "year": 2014,
+    "country": "US",
+    "patterns": [
+      "foreign"
+    ],
+    "formerly": "Project Seven of Nine (code name)",
+    "disputed": false,
+    "en": {
+      "meaning": "Greek for helmsman or pilot",
+      "origin": "Google engineers including Craig McLuckie, Joe Beda and Brendan Burns built Kubernetes from the ideas of Google's internal Borg system and open-sourced it in 2014. The name comes from the Ancient Greek kubernetes, helmsman or pilot, also the root of \"cybernetics\" and \"governor\". The internal code name was Project Seven of Nine, after the ex-Borg Star Trek character, which is why the logo wheel has seven spokes. K8s counts the eight letters between K and s."
+    },
+    "ja": {
+      "meaning": "ギリシャ語で「操舵手、水先案内人」",
+      "origin": "Craig McLuckie、Joe Beda、Brendan Burns ら Google の技術者が社内システム Borg の考え方をもとに作り、2014年に公開した。名前は古代ギリシャ語で操舵手や水先案内人を意味し、cybernetics や governor と同じ語源である。社内コード名は、Star Trek の元 Borg のキャラクターにちなむ Project Seven of Nine で、ロゴの舵輪が7本スポークなのはその名残だ。K8s は K と s の間の8文字を数字にした略記である。"
+    },
+    "sources": [
+      {
+        "title": "Overview | Kubernetes",
+        "url": "https://kubernetes.io/docs/concepts/overview/"
+      },
+      {
+        "title": "From Google to the world: The Kubernetes origin story | Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/products/containers-kubernetes/from-google-to-the-world-the-kubernetes-origin-story"
+      },
+      {
+        "title": "Kubernetes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kubernetes"
+      }
+    ]
+  },
+  {
+    "slug": "lego",
+    "name": "LEGO",
+    "kind": "company",
+    "year": 1932,
+    "country": "DK",
+    "patterns": [
+      "foreign",
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "From Danish 'leg godt', 'play well'",
+      "origin": "Ole Kirk Kristiansen founded the company in Denmark in 1932. The name LEGO is an abbreviation of the Danish words 'leg godt', meaning 'play well', which the company also calls its ideal. That 'lego' also reads as Latin for 'I collect' or 'I read' is a coincidence."
+    },
+    "ja": {
+      "meaning": "デンマーク語 leg godt（よく遊べ）の略",
+      "origin": "Ole Kirk Kristiansen が1932年にデンマークで創業した。LEGO はデンマーク語の leg godt（よく遊べ）を縮めた名前で、会社はこれを自らの理念とも呼んでいる。lego がラテン語で「集める」「読む」などとも読めるのは偶然だ。"
+    },
+    "sources": [
+      {
+        "title": "The LEGO Group History",
+        "url": "https://www.lego.com/en-us/aboutus/lego-group/the-lego-group-history"
+      },
+      {
+        "title": "The Lego Group - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Lego_Group"
+      }
+    ]
+  },
+  {
+    "slug": "lenovo",
+    "name": "Lenovo",
+    "kind": "company",
+    "year": 2003,
+    "country": "CN",
+    "patterns": [
+      "blend",
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Legend",
+    "disputed": false,
+    "en": {
+      "meaning": "Le- from Legend plus Latin novo, 'new'",
+      "origin": "The company began in Beijing in 1984, founded by eleven Chinese Academy of Sciences engineers led by Liu Chuanzhi, and used the English name Legend for its first 20 years. Because Legend was already registered by many businesses abroad, Yang Yuanqing moved to replace it in 2002. The new name, announced in April 2003, joins 'Le-' from Legend with the Latin novo, 'new'. The Chinese name 联想 (Lianxiang) stayed."
+    },
+    "ja": {
+      "meaning": "Legend の Le ＋ラテン語 novo（新しい）",
+      "origin": "1984年に北京で、Liu Chuanzhi 率いる中国科学院の技術者11人が創業し、最初の20年は英語名 Legend を使っていた。Legend は海外で多くの企業がすでに登録していたため、Yang Yuanqing が2002年に改名に動いた。2003年4月に発表した新名は、Legend の Le とラテン語で「新しい」を意味する novo を組み合わせたものだ。中国語名の聯想はそのまま残った。"
+    },
+    "sources": [
+      {
+        "title": "Lenovo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lenovo"
+      }
+    ]
+  },
+  {
+    "slug": "line",
+    "name": "LINE",
+    "kind": "service",
+    "year": 2011,
+    "country": "JP",
+    "patterns": [
+      "foreign",
+      "descriptive"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "English 'line'; no official explanation of the choice found.",
+      "origin": "NHN Japan (now part of LY Corporation) built the messenger in under two months after the 11 March 2011 earthquake, when phone lines were jammed, as a way to reach people over the internet; it launched on 23 June 2011. No statement from the company or its developers explaining the name was found. Secondary accounts say it means a line linking people, and an Indonesian report says it was inspired by the lines (queues) at public phones after the quake; neither is confirmed."
+    },
+    "ja": {
+      "meaning": "英語の line。命名理由の公式説明は見当たらない",
+      "origin": "NHN Japan(現LINEヤフー)は、2011年3月11日の震災で電話回線がつながらない状況を受け、インターネット回線で大事な人と連絡を取れるサービスとして2カ月弱で開発し、同年6月23日に公開した。名前の由来について会社や開発者が説明した資料は見つからなかった。「人と人を結ぶ線」という説明や、震災後の公衆電話の行列(line)から取ったという海外報道があるが、いずれも裏づけはない。"
+    },
+    "sources": [
+      {
+        "title": "LINE誕生のきっかけは「東日本大震災」だった (ねとらぼ)",
+        "url": "https://nlab.itmedia.co.jp/cont/articles/3378251/"
+      },
+      {
+        "title": "Kisah Kelahiran Line, Kakao Talk, WeChat dan WhatsApp (detikINET)",
+        "url": "https://inet.detik.com/cyberlife/d-2258887/kisah-kelahiran-line-kakao-talk-wechat-dan-whatsapp"
+      }
+    ]
+  },
+  {
+    "slug": "linux",
+    "name": "Linux",
+    "kind": "oss",
+    "year": 1991,
+    "country": "FI",
+    "patterns": [
+      "person",
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Freax",
+    "disputed": false,
+    "en": {
+      "meaning": "Linus + Unix; the name Torvalds himself rejected as too egotistical",
+      "origin": "Linus Torvalds called his kernel project Freax (free + freak + x) and had dismissed \"Linux\" as too egotistical. In September 1991 Ari Lemmke, a volunteer admin of the FUNET FTP server at Helsinki University of Technology, disliked \"Freax\" and put the files in a directory named \"linux\" without asking. Torvalds later accepted the name."
+    },
+    "ja": {
+      "meaning": "Linus と Unix を合わせた名。本人は自己顕示的だと避けていた",
+      "origin": "Linus Torvalds は当初、free・freak・x を合わせた Freax という名を考えており、Linux は自己顕示が強すぎると退けていた。1991年9月、FUNET の FTP サーバー管理者だった Helsinki University of Technology の Ari Lemmke が Freax を嫌い、本人に相談せず linux というディレクトリで公開した。Torvalds は後にこの名を受け入れた。"
+    },
+    "sources": [
+      {
+        "title": "History of Linux - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Linux"
+      }
+    ]
+  },
+  {
+    "slug": "lisp",
+    "name": "Lisp",
+    "kind": "language",
+    "year": 1958,
+    "country": "US",
+    "patterns": [
+      "acronym",
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "LISt Processing",
+      "origin": "John McCarthy designed Lisp at MIT starting in 1958 as an algebraic list-processing language for artificial-intelligence work. The name is a contraction of \"list processing\" (written LISP, for LISt Processor, in early papers), because lists are its core data structure and programs themselves are lists."
+    },
+    "ja": {
+      "meaning": "「LISt Processing(リスト処理)」の略",
+      "origin": "John McCarthy が1958年から MIT で、人工知能研究のためのリスト処理言語として設計した。名前は list processing の略で、初期の論文では LISP と大文字で書かれた。中心のデータ構造がリストで、プログラム自体もリストで書くことによる。"
+    },
+    "sources": [
+      {
+        "title": "History of Lisp (John McCarthy)",
+        "url": "https://www-formal.stanford.edu/jmc/history/lisp/lisp.html"
+      },
+      {
+        "title": "Lisp (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lisp_(programming_language)"
+      }
+    ]
+  },
+  {
+    "slug": "llama",
+    "name": "Llama (Meta)",
+    "kind": "product",
+    "year": 2023,
+    "country": "US",
+    "patterns": [
+      "acronym",
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "LLaMA: Large Language Model Meta AI, spelling the animal.",
+      "origin": "Meta's FAIR team announced LLaMA on February 24, 2023 as a family of foundation language models for researchers. The announcement expands it as \"Large Language Model Meta AI\"; the mixed capitalisation makes the acronym spell the animal's name."
+    },
+    "ja": {
+      "meaning": "Large Language Model Meta AI の略。動物のラマ",
+      "origin": "Meta の研究チーム FAIR が2023年2月24日、研究者向けの基盤言語モデル群として発表した。発表文では「Large Language Model Meta AI」の略とされ、大文字と小文字を混ぜた LLaMA という表記で動物のラマの綴りにしている。"
+    },
+    "sources": [
+      {
+        "title": "Introducing LLaMA: A foundational, 65-billion-parameter language model (Meta AI)",
+        "url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/"
+      }
+    ]
+  },
+  {
+    "slug": "mariadb",
+    "name": "MariaDB",
+    "kind": "oss",
+    "year": 2009,
+    "country": "FI",
+    "patterns": [
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Monty Widenius's younger daughter, Maria",
+      "origin": "Michael \"Monty\" Widenius forked MySQL as MariaDB in 2009, after Oracle moved to acquire Sun, which owned MySQL. As with MySQL, which was named after his daughter My, he named the fork after his younger daughter, Maria."
+    },
+    "ja": {
+      "meaning": "Widenius の次女 Maria",
+      "origin": "Michael \"Monty\" Widenius は、MySQL を所有する Sun を Oracle が買収することになった2009年に MySQL をフォークした。長女 My にちなむ MySQL と同じく、フォークには次女 Maria の名をつけた。"
+    },
+    "sources": [
+      {
+        "title": "MariaDB - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MariaDB"
+      }
+    ]
+  },
+  {
+    "slug": "mastodon",
+    "name": "Mastodon",
+    "kind": "oss",
+    "year": 2016,
+    "country": "DE",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Reportedly after the metal band; creator says it was random.",
+      "origin": "Eugen Rochko began Mastodon while studying at the University of Jena and published it in October 2016. Mic reported in 2017 that he named it after the heavy-metal band Mastodon, not the extinct animal. Rochko himself told TIME in 2022, \"I called it Mastodon because I'm not good at naming things. I just chose whatever came to my mind at the time.\""
+    },
+    "ja": {
+      "meaning": "メタルバンド由来との報道あり。本人は「思いつき」",
+      "origin": "Eugen Rochko が Jena 大学在学中に作り始め、2016年10月に公開した。2017年に Mic は、絶滅した動物マストドンではなくヘヴィメタルバンド Mastodon から取った名前だと報じた。一方 Rochko 本人は2022年に TIME で「名付けが苦手なので、そのとき頭に浮かんだものにした」と語っている。"
+    },
+    "sources": [
+      {
+        "title": "What is Mastodon? Everything to know about the new social network (Mic)",
+        "url": "https://www.mic.com/articles/173297/what-is-mastodon-everything-to-know-about-new-social-network"
+      },
+      {
+        "title": "mastodon - Wordorigins.org",
+        "url": "https://www.wordorigins.org/big-list-entries/mastodon"
+      }
+    ]
+  },
+  {
+    "slug": "mazda",
+    "name": "Mazda",
+    "kind": "company",
+    "year": 1984,
+    "country": "JP",
+    "patterns": [
+      "myth",
+      "person",
+      "renamed"
+    ],
+    "formerly": "Toyo Kogyo (Toyo Cork Kogyo)",
+    "disputed": false,
+    "en": {
+      "meaning": "Ahura Mazda, the Zoroastrian god, echoing founder Jujiro Matsuda's surname.",
+      "origin": "The company was founded in 1920 as Toyo Cork Kogyo, became Toyo Kogyo in 1927, and began building three-wheel trucks in 1931 under the Mazda name. Mazda says the name comes from Ahura Mazda, a god of early West Asian civilisation, chosen as a symbol of the origins of civilisation and of the car industry, and that it also nods to founder Jujiro Matsuda's surname. The romanisation follows 'Mazda' rather than 'Matsuda'. The company itself took the name Mazda Motor Corporation in 1984."
+    },
+    "ja": {
+      "meaning": "神 Ahura Mazda に由来し、創業者・松田重次郎の姓にもちなむ",
+      "origin": "1920年に東洋コルク工業として創立し、1927年に東洋工業へ改称、1931年に3輪トラックの生産を始めた。マツダの公式説明では、社名は西アジアの文明とともに生まれた神 Ahura Mazda に由来し、創業者・松田重次郎の姓にもちなむ。英字表記が MATSUDA でなく MAZDA なのはこのためである。社名を東洋工業からマツダに変えたのは1984年である。"
+    },
+    "sources": [
+      {
+        "title": "会社概要 (マツダ FAQ)",
+        "url": "https://www.faq.mazda.com/category/show/1321?site_domain=default"
+      },
+      {
+        "title": "マツダはいつからクルマをつくり始めましたか？ (マツダ FAQ)",
+        "url": "https://www.faq.mazda.com/faq/show/6695?category_id=1438&site_domain=default"
+      }
+    ]
+  },
+  {
+    "slug": "mercari",
+    "name": "Mercari",
+    "kind": "service",
+    "year": 2013,
+    "country": "JP",
+    "patterns": [
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Kouzoh",
+    "disputed": false,
+    "en": {
+      "meaning": "Latin mercari, 'to trade'; root of 'market'.",
+      "origin": "Shintaro Yamada founded the company as Kouzoh, Inc. on 1 February 2013 and launched the flea-market app that July. Mercari is Latin for 'to trade', the root of the English 'market'. The founding members proposed candidates and picked Mercari by vote because it sounded good and was the root of the word for trade. The company renamed itself Mercari, Inc. on 1 November 2013."
+    },
+    "ja": {
+      "meaning": "ラテン語 mercari(商いする)。マーケットの語源",
+      "origin": "山田進太郎は2013年2月1日に株式会社コウゾウを設立し、同年7月にフリマアプリを公開した。「メルカリ」はラテン語で「商いする」を意味し、英語の market の語源でもある。創業メンバーが候補を出し合い、響きのよさと商いの語源であることから投票で決めた。2013年11月1日に社名もメルカリに改めた。"
+    },
+    "sources": [
+      {
+        "title": "メルカリ｜日本ネーミング大賞2022 優秀賞",
+        "url": "https://j-naming-award.jp/award2022/%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%AA/"
+      },
+      {
+        "title": "メルカリ - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%AA"
+      }
+    ]
+  },
+  {
+    "slug": "meta",
+    "name": "Meta",
+    "kind": "company",
+    "year": 2021,
+    "country": "US",
+    "patterns": [
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Facebook, Inc.",
+    "disputed": false,
+    "en": {
+      "meaning": "Greek for 'beyond'",
+      "origin": "Facebook, Inc. announced its new company brand, Meta, on October 28, 2021 at Connect 2021, to cover its apps and its metaverse work. In his founder's letter Mark Zuckerberg, who studied Classics, wrote that 'meta' comes from the Greek word meaning 'beyond' and symbolizes that there is always more to build."
+    },
+    "ja": {
+      "meaning": "ギリシャ語で「超えて」",
+      "origin": "Facebook, Inc. は2021年10月28日の Connect 2021 で、アプリ群とメタバース事業をまとめる新しい社名ブランド Meta を発表した。古典学を学んだ Mark Zuckerberg は創業者レターで、meta はギリシャ語で「超えて」を意味し、作るべきものは常にまだあることを表すと書いている。"
+    },
+    "sources": [
+      {
+        "title": "Founder's Letter, 2021 | Meta",
+        "url": "https://about.fb.com/news/2021/10/founders-letter/"
+      },
+      {
+        "title": "The Facebook Company Is Now Meta | Meta",
+        "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+      }
+    ]
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "kind": "company",
+    "year": 1975,
+    "country": "US",
+    "patterns": [
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Blend of microcomputer and software",
+      "origin": "Bill Gates and Paul Allen started the company in 1975 to sell BASIC for the MITS Altair microcomputer. Allen suggested 'Micro-Soft', short for micro-computer software. Microsoft's own timeline says the earliest known written use is a letter from Gates to Allen on July 29, 1975, naming their partnership 'Micro-soft'; the hyphen was later dropped."
+    },
+    "ja": {
+      "meaning": "microcomputer（マイコン）と software の合成語",
+      "origin": "Bill Gates と Paul Allen は1975年、MITS 社のマイコン Altair 向けに BASIC を売るために会社を始めた。名前は Allen が「マイクロコンピュータ用ソフトウェア」を縮めた Micro-Soft を提案したものだ。Microsoft 自身の年表では、文書に残る最古の用例は1975年7月29日に Gates が Allen に宛てた手紙で、二人の事業を「Micro-soft」と呼んでいる。のちにハイフンが外れた。"
+    },
+    "sources": [
+      {
+        "title": "The History of Microsoft - 1975 | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975"
+      },
+      {
+        "title": "Microsoft - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      }
+    ]
+  },
+  {
+    "slug": "mistral-ai",
+    "name": "Mistral AI",
+    "kind": "company",
+    "year": 2023,
+    "country": "FR",
+    "patterns": [
+      "nature",
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "The mistral, a strong cold wind of southern France.",
+      "origin": "Arthur Mensch (ex-Google DeepMind), Guillaume Lample and Timothée Lacroix (both ex-Meta AI), who met at École Polytechnique, founded Mistral AI in April 2023. The company is named after the mistral, the strong northwesterly wind that blows from southern France into the Mediterranean, meant to suggest speed and scale. Model names such as Mixtral play on it."
+    },
+    "ja": {
+      "meaning": "南仏に吹く強い北西風「ミストラル」",
+      "origin": "École Polytechnique で出会った Arthur Mensch(元 Google DeepMind)、Guillaume Lample、Timothée Lacroix(ともに元 Meta AI)が2023年4月に Paris で創業した。社名は南フランスから地中海へ吹き下ろす強い北西風ミストラルに由来し、速さと規模を表すとされる。Mixtral などのモデル名もこれをもじっている。"
+    },
+    "sources": [
+      {
+        "title": "What is Mistral AI? (IBM)",
+        "url": "https://www.ibm.com/think/topics/mistral-ai"
+      },
+      {
+        "title": "Arthur Mensch - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Mensch"
+      }
+    ]
+  },
+  {
+    "slug": "mozilla",
+    "name": "Mozilla",
+    "kind": "oss",
+    "year": 1998,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "fiction"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Mosaic + Godzilla: Netscape Navigator's code name",
+      "origin": "Mozilla was the internal code name of Netscape Navigator, a blend of Mosaic (the earlier browser) and Godzilla; Jamie Zawinski said he came up with it at a Netscape staff meeting. When Netscape opened its browser source in January 1998, Zawinski registered mozilla.org and the open-source project took that name."
+    },
+    "ja": {
+      "meaning": "Mosaic + ゴジラ。Netscape Navigator のコード名",
+      "origin": "Mozilla は Netscape Navigator の社内コード名で、先行ブラウザの Mosaic とゴジラを合わせた造語である。Jamie Zawinski は Netscape の会議で思いついたと言っている。1998年1月に Netscape がソースを公開すると決めると、Zawinski が mozilla.org を登録し、オープンソース事業がこの名を引き継いだ。"
+    },
+    "sources": [
+      {
+        "title": "Mozilla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mozilla"
+      }
+    ]
+  },
+  {
+    "slug": "muji",
+    "name": "Muji",
+    "kind": "company",
+    "year": 1980,
+    "country": "JP",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Mujirushi Ryohin: 'no-brand quality goods'.",
+      "origin": "Mujirushi Ryohin launched in 1980 as a private brand of the supermarket chain Seiyu, with the slogan 'Lower priced for a reason'. The name means 'good products without a mark', a no-brand stance meant as a counterpoint to consumerism, and was coined by the founding creative team of Ikko Tanaka, Kazuko Koike, Shinzo Higurashi and Hiroshi Kojitani. 'MUJI' was the short form used by local staff when the first overseas store opened in London in 1991, and later became the official brand name."
+    },
+    "ja": {
+      "meaning": "「しるしの無い良い品」",
+      "origin": "無印良品は1980年、西友のプライベートブランドとして「わけあって、安い。」のコピーとともに生まれた。名前は「しるしの無い良い品」という意味で、消費社会へのアンチテーゼとしてノーブランドの立場に「良品」という価値観を添えた。名付けたのは田中一光、小池一子、日暮真三、麹谷宏の創業期のクリエイティブチームである。1991年に London に海外1号店を出した際、現地で使われていた略称「MUJI」をのちに正式なブランド名とした。"
+    },
+    "sources": [
+      {
+        "title": "MUJI｜日本ネーミング大賞2020 優秀賞",
+        "url": "https://j-naming-award.jp/award2020/muji/"
+      }
+    ]
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL",
+    "kind": "oss",
+    "year": 1995,
+    "country": "SE",
+    "patterns": [
+      "person",
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "\"My\", co-founder Monty Widenius's daughter, + SQL",
+      "origin": "MySQL AB was founded in Sweden by David Axmark, Allan Larsson and Michael \"Monty\" Widenius, and the first version appeared in 1995. MySQL's documentation says the database is named after Widenius's daughter, My. The dolphin logo's name, Sakila, came from a user naming contest."
+    },
+    "ja": {
+      "meaning": "共同創業者 Widenius の娘「My」+ SQL",
+      "origin": "David Axmark、Allan Larsson、Michael \"Monty\" Widenius がスウェーデンで MySQL AB を創業し、1995年に最初の版が出た。公式マニュアルによると、名前は Widenius の娘 My にちなむ。イルカのロゴの名 Sakila はユーザー公募で決まった。"
+    },
+    "sources": [
+      {
+        "title": "MySQL :: MySQL 8.0 Reference Manual :: History of MySQL",
+        "url": "https://dev.mysql.com/doc/refman/8.0/en/history.html"
+      },
+      {
+        "title": "MySQL - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MySQL"
+      }
+    ]
+  },
+  {
+    "slug": "nec",
+    "name": "NEC",
+    "kind": "company",
+    "year": 1983,
+    "country": "JP",
+    "patterns": [
+      "acronym",
+      "renamed"
+    ],
+    "formerly": "Nippon Electric Company",
+    "disputed": false,
+    "en": {
+      "meaning": "Initials of Nippon Electric Company.",
+      "origin": "Nippon Electric Company, Limited (Nippon Denki) was founded in Tokyo on 17 July 1899 by Kunihiko Iwadare and Takeshiro Maeda with the American firm Western Electric, Japan's first joint venture with foreign capital. 'NEC' is the initials of that English name. In 1983 the company changed its English name to NEC Corporation; the Japanese name, Nippon Denki, did not change."
+    },
+    "ja": {
+      "meaning": "英文旧社名 Nippon Electric Company の頭字語",
+      "origin": "1899年7月17日、岩垂邦彦と前田武四郎が米 Western Electric と組み、日本初の外資との合弁会社として日本電気(Nippon Electric Company, Limited)を東京に設立した。NEC はこの英文社名の頭文字である。1983年に英文社名を NEC Corporation に改めたが、和文社名の日本電気株式会社は変わっていない。"
+    },
+    "sources": [
+      {
+        "title": "NEC - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/NEC"
+      }
+    ]
+  },
+  {
+    "slug": "netflix",
+    "name": "Netflix",
+    "kind": "service",
+    "year": 1997,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "misspelling"
+    ],
+    "formerly": "Kibble (placeholder / legal name)",
+    "disputed": false,
+    "en": {
+      "meaning": "\"Net\" (internet) plus \"flix\", a respelling of flicks (movies).",
+      "origin": "Marc Randolph and Reed Hastings started the DVD-by-mail company in 1997, using the deliberately bad placeholder \"Kibble\" while they searched for a real name. Randolph's team paired internet words with movie words, but many combinations, such as flicks.com, were taken. They settled on Netflix even though Randolph admitted it \"sounds a little porny\"; Kibble.com stayed on legal documents and payroll."
+    },
+    "ja": {
+      "meaning": "「net」+映画の俗語 flicks を綴り替えた「flix」",
+      "origin": "1997年、Marc Randolph と Reed Hastings が DVD 郵送レンタルとして始めた。本名が決まるまでは、わざとひどい仮名「Kibble(ドッグフード)」を使っていた。ネット系の語と映画系の語を組み合わせたが、flicks.com など多くは取られていた。Randolph 自身「ちょっとポルノっぽい」と認めつつ Netflix に決め、法的書類や給与明細には Kibble.com の名前が残った。"
+    },
+    "sources": [
+      {
+        "title": "The Real Story Behind How Netflix Got Its Name (Entrepreneur)",
+        "url": "https://www.entrepreneur.com/starting-a-business/how-did-netflix-get-its-name-heres-the-real-story-behind/468165"
+      }
+    ]
+  },
+  {
+    "slug": "nginx",
+    "name": "nginx",
+    "kind": "oss",
+    "year": 2004,
+    "country": "RU",
+    "patterns": [
+      "pun",
+      "misspelling"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Spelling of \"engine x\"",
+      "origin": "Igor Sysoev began nginx in 2002 to solve the C10k problem for sites including the Rambler portal, and released it publicly in 2004. The name is pronounced \"engine x\", which the spelling compresses. Sysoev has not given a detailed public explanation, and the various meanings attributed to the \"x\" are speculation."
+    },
+    "ja": {
+      "meaning": "「engine x」と読ませる綴り",
+      "origin": "Igor Sysoev が2002年、Rambler などのサイトの C10k 問題を解くために作り始め、2004年に公開した。名前は「エンジン・エックス」と読み、綴りはそれを縮めたものである。本人は詳しい由来を公に語っておらず、x の意味についての諸説は推測にすぎない。"
+    },
+    "sources": [
+      {
+        "title": "Nginx - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nginx"
+      },
+      {
+        "title": "nginx",
+        "url": "https://nginx.org/en/"
+      }
+    ]
+  },
+  {
+    "slug": "niconico",
+    "name": "Niconico",
+    "kind": "service",
+    "year": 2006,
+    "country": "JP",
+    "patterns": [
+      "pun",
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Niko-niko, 'smiling'; picked as a deliberately unserious name.",
+      "origin": "Niconico Douga ('smiling video'), run by Niwango, was born on 12 December 2006 in a small meeting space at Dwango. According to the official blog, a staff member said a relaxed name would be better than a cool one, 'for example, Nico Nico Douga', and it was settled in seconds. Secondary accounts credit the remark to Dwango's Nobuo Kawakami and the approval to Hiroyuki Nishimura, but the official post names only 'staff'."
+    },
+    "ja": {
+      "meaning": "笑顔を表す「にこにこ」。わざと肩の力を抜いた名前",
+      "origin": "ニコニコ動画は2006年12月12日、ドワンゴの小さな会議スペースで誕生した。公式ブログによると、「かっこいいサービス名ではなく、肩のチカラが抜けた名称がいい。たとえばニコニコ動画とか」というスタッフの一言で、数秒で決まった。発言者を川上量生、賛成したのを西村博之とする二次資料もあるが、公式記事は「スタッフ」としか書いていない。"
+    },
+    "sources": [
+      {
+        "title": "【6周年】ニコニコ建国記念日ちょっと昔話 (ニコニコインフォ)",
+        "url": "https://blog.nicovideo.jp/niconews/ni036699.html"
+      }
+    ]
+  },
+  {
+    "slug": "nike",
+    "name": "Nike",
+    "kind": "company",
+    "year": 1971,
+    "country": "US",
+    "patterns": [
+      "myth",
+      "renamed"
+    ],
+    "formerly": "Blue Ribbon Sports",
+    "disputed": false,
+    "en": {
+      "meaning": "Nike, the Greek goddess of victory",
+      "origin": "Phil Knight and coach Bill Bowerman founded Blue Ribbon Sports on January 25, 1964 to import running shoes. When the company prepared to launch its own footwear line, runner Jeff Johnson, its first employee, coined the name 'Nike' after the winged Greek goddess of victory. The company officially became Nike, Inc. on May 30, 1971."
+    },
+    "ja": {
+      "meaning": "ギリシャ神話の勝利の女神 Nike",
+      "origin": "Phil Knight とコーチの Bill Bowerman は1964年1月25日、ランニングシューズの輸入会社 Blue Ribbon Sports を設立した。自社ブランドの靴を出す準備の中で、最初の社員でランナーの Jeff Johnson が、翼を持つギリシャの勝利の女神 Nike から名前を考えた。会社は1971年5月30日に正式に Nike, Inc. となった。"
+    },
+    "sources": [
+      {
+        "title": "Nike, Inc. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nike,_Inc."
+      }
+    ]
+  },
+  {
+    "slug": "nintendo",
+    "name": "Nintendo",
+    "kind": "company",
+    "year": 1889,
+    "country": "JP",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "任天堂: 'entrust to heaven' hall; intended meaning unrecorded.",
+      "origin": "Fusajiro Yamauchi founded the business in Kyoto on 23 September 1889 to make hanafuda playing cards, originally as Nintendo Koppai. The kanji read roughly as 'entrust (nin) heaven (ten) hall (do)', and the name is commonly glossed as 'leave luck to heaven'. No historical record confirms what the founder meant, and even his descendants do not know; the 'leave luck to heaven' reading is an assumption, not documented fact."
+    },
+    "ja": {
+      "meaning": "「天に任せる」と読める漢字だが、命名の意図は記録がない",
+      "origin": "1889年9月23日、山内房治郎が京都で花札の製造を始め、当初は「任天堂骨牌」と名乗った。「運を天に任せる」に由来するという説明が広く知られているが、それを裏づける記録は残っていない。創業家の子孫も本来の意図を知らないとされ、由来ははっきりしない。"
+    },
+    "sources": [
+      {
+        "title": "History of Nintendo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Nintendo"
+      }
+    ]
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "kind": "service",
+    "year": 2013,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "English \"notion\" (idea); no official naming story found.",
+      "origin": "Ivan Zhao and Simon Last started Notion and raised about $2 million from angels in 2013, aiming to build a tool that lets people make their own software, inspired by Douglas Engelbart's ideas on augmenting human intellect. The word means an idea or concept, which fits that \"tools for thought\" aim, but no statement from the founders on why they chose it was found."
+    },
+    "ja": {
+      "meaning": "英語 notion(考え、着想)。由来の公式説明は未確認",
+      "origin": "Ivan Zhao と Simon Last が始め、2013年にエンジェル投資家から約200万ドルを集めた。Douglas Engelbart の「人間の知性を拡張する」構想に影響を受け、誰でも自分の道具を作れるソフトを目指した。notion は「考え・着想」を意味し、この思考の道具という狙いに合うが、創業者が名前の理由を語った記録は見つからなかった。"
+    },
+    "sources": [
+      {
+        "title": "Notion CEO Ivan Zhao: Augmenting Human Intellect (Sequoia)",
+        "url": "https://sequoiacap.com/article/notion-spotlight"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia",
+    "name": "NVIDIA",
+    "kind": "company",
+    "year": 1993,
+    "country": "US",
+    "patterns": [
+      "foreign",
+      "blend"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "NV ('next version') plus Latin invidia, envy",
+      "origin": "Jensen Huang, Chris Malachowsky and Curtis Priem founded the company on April 5, 1993. With no name yet, they labeled their files 'NV' for 'next version'; Priem's version is that he first proposed 'GXNV' and Huang told him to drop the GX. Looking for words containing NV, they arrived at the Latin invidia, 'envy'. Both Huang and Priem have claimed credit for the final name."
+    },
+    "ja": {
+      "meaning": "NV（next version）＋ラテン語 invidia（嫉妬）",
+      "origin": "Jensen Huang、Chris Malachowsky、Curtis Priem が1993年4月5日に創業した。社名が決まらないまま、ファイルに「次の版」を意味する NV を付けていた。Priem の説明では、最初に GXNV を提案し、Huang に GX を外せと言われたという。NV を含む語を探してラテン語で「嫉妬」を意味する invidia に行き着いた。最終的な命名は Huang と Priem の双方が自分の手柄だと述べている。"
+    },
+    "sources": [
+      {
+        "title": "Nvidia - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nvidia"
+      },
+      {
+        "title": "What Does 'Nvidia' Actually Mean? - BGR",
+        "url": "https://www.bgr.com/2016402/what-nvidia-means-explained/"
+      }
+    ]
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "kind": "company",
+    "year": 2015,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "AI research meant to be openly shared.",
+      "origin": "OpenAI was announced on December 11, 2015 as a non-profit AI research company that would publish its work and share any patents. Emails from early December 2015 show Greg Brockman's candidate \"Cogito\" had a trademark conflict, and Elon Musk suggested calling it \"the Open AI Institute\" but using \"Open\" in everyday speech; the group settled on OpenAI."
+    },
+    "ja": {
+      "meaning": "研究成果を公開する(open)AI 研究所",
+      "origin": "2015年12月11日、研究を公開し特許も共有する非営利の AI 研究組織として発表された。2015年12月初めのメールを見ると、Greg Brockman の案「Cogito」は商標と衝突していた。Elon Musk は「Open AI Institute」と名付け、普段は「Open」と呼ぶ案を出し、最終的に OpenAI に決まった。"
+    },
+    "sources": [
+      {
+        "title": "Introducing OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      },
+      {
+        "title": "Emails From 2015 Reveal How Elon Musk Had Originally Come Up With The Name 'OpenAI' (OfficeChai)",
+        "url": "https://officechai.com/ai/emails-from-2015-reveal-how-elon-musk-had-originally-come-up-with-the-name-openai/"
+      }
+    ]
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle",
+    "kind": "company",
+    "year": 1977,
+    "country": "US",
+    "patterns": [
+      "myth",
+      "renamed"
+    ],
+    "formerly": "Software Development Laboratories; Relational Software, Inc.",
+    "disputed": false,
+    "en": {
+      "meaning": "Code name of a CIA database project; an all-answering oracle",
+      "origin": "Larry Ellison, Bob Miner and Ed Oates founded Software Development Laboratories in Santa Clara on June 16, 1977. Their first customer was the CIA, whose project was code-named Oracle, and they got permission to use the code name for their database product. The company became Relational Software, Inc. in 1979 and Oracle Systems Corporation in 1983 (some accounts say 1982), then Oracle Corporation in 1995."
+    },
+    "ja": {
+      "meaning": "CIA のデータベース計画のコード名。何でも答える神託",
+      "origin": "Larry Ellison、Bob Miner、Ed Oates は1977年6月16日、Santa Clara で Software Development Laboratories を設立した。最初の顧客は CIA で、その計画のコード名が Oracle だった。彼らは許可を得てこのコード名をデータベース製品に使った。社名は1979年に Relational Software, Inc.、1983年（1982年とする資料もある）に Oracle Systems Corporation、1995年に Oracle Corporation となった。"
+    },
+    "sources": [
+      {
+        "title": "Oracle Corporation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oracle_Corporation"
+      }
+    ]
+  },
+  {
+    "slug": "panasonic",
+    "name": "Panasonic",
+    "kind": "company",
+    "year": 2008,
+    "country": "JP",
+    "patterns": [
+      "foreign",
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Matsushita Electric Industrial",
+    "disputed": false,
+    "en": {
+      "meaning": "Pan (all, everywhere) plus sonic (sound).",
+      "origin": "Panasonic began in 1955 as a brand on Matsushita's export loudspeakers, joining 'pan' (everywhere) and 'sonic' (sound) to carry the company's sound around the world. On 10 January 2008 Matsushita Electric Industrial announced it would drop the founder Konosuke Matsushita's surname and rename itself Panasonic Corporation, which it did on 1 October 2008, unifying its brands worldwide."
+    },
+    "ja": {
+      "meaning": "Pan(あまねく)と Sonic(音)を合わせた造語",
+      "origin": "Panasonic は1955年、松下電器の輸出用スピーカーのブランドとして最初に使われた。Pan(汎、あまねく)と Sonic(音)を組み合わせ、自社の音をあまねく世界へ届けたいという思いを込めた。2008年1月10日に松下電器産業は社名変更を発表し、同年10月1日にパナソニック株式会社となった。"
+    },
+    "sources": [
+      {
+        "title": "松下電器産業が社名を「パナソニック」に変更 - Nationalブランドを廃止へ (マイナビ)",
+        "url": "https://news.mynavi.jp/techplus/article/20080110-a023/"
+      }
+    ]
+  },
+  {
+    "slug": "paypal",
+    "name": "PayPal",
+    "kind": "company",
+    "year": 1999,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Confinity / X.com",
+    "disputed": false,
+    "en": {
+      "meaning": "\"Pay\" plus \"pal\": sending money to a friend by email.",
+      "origin": "PayPal was first a product of Confinity and launched in October 1999 to let anyone with an email address send money. Confinity merged into Elon Musk's X.com on March 30, 2000. Because the PayPal product was the business, X.com formally changed its name to PayPal, Inc. in February 2001."
+    },
+    "ja": {
+      "meaning": "「pay(払う)」+「pal(仲間)」",
+      "origin": "もとは Confinity 社の製品名で、メールアドレスさえあれば送金できるサービスとして1999年10月に始まった。2000年3月30日に Confinity は Elon Musk の X.com と合併した。事業の中心が PayPal だったため、X.com は2001年2月に社名を PayPal, Inc. に変えた。"
+    },
+    "sources": [
+      {
+        "title": "PayPal, Inc. Form S-1 (SEC, 2001)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001103415/000091205701533855/a2059025zs-1.htm"
+      }
+    ]
+  },
+  {
+    "slug": "perl",
+    "name": "Perl",
+    "kind": "language",
+    "year": 1987,
+    "country": "US",
+    "patterns": [
+      "misspelling",
+      "nature",
+      "renamed"
+    ],
+    "formerly": "Pearl",
+    "disputed": false,
+    "en": {
+      "meaning": "\"Pearl\" minus the a; not an acronym",
+      "origin": "Larry Wall wanted a short name with positive connotations and first chose \"Pearl\". Before the 1987 release he found an existing language called PEARL, so he dropped the \"a\". Expansions such as \"Practical Extraction and Report Language\" and Wall's own \"Pathologically Eclectic Rubbish Lister\" are backronyms; the official FAQ says never to write PERL because it is not an acronym."
+    },
+    "ja": {
+      "meaning": "「Pearl(真珠)」から a を抜いた名。頭字語ではない",
+      "origin": "Larry Wall は短く良い響きの名を求めて最初 Pearl と決めた。1987年の公開前に PEARL という既存の言語を見つけ、a を落として Perl にした。「Practical Extraction and Report Language」などは後づけの解釈(バクロニム)で、公式 FAQ は「頭字語ではないので PERL と書くな」としている。"
+    },
+    "sources": [
+      {
+        "title": "Perl - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Perl"
+      },
+      {
+        "title": "perlfaq1 - General Questions About Perl - Perldoc",
+        "url": "https://perldoc.perl.org/perlfaq1"
+      }
+    ]
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "kind": "company",
+    "year": 2022,
+    "country": "US",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "A machine-learning metric; the domain was also cheap.",
+      "origin": "Aravind Srinivas, Denis Yarats, Johnny Ho and Andy Konwinski founded Perplexity in San Francisco in August 2022 and launched the answer engine on December 7, 2022. Srinivas has said they picked the name before deciding on a consumer product: perplexity is an AI metric that \"measures how well you understand something\", and the domain cost about $120 for two years. He has since called it one of the worst names you can pick for a consumer company."
+    },
+    "ja": {
+      "meaning": "機械学習の評価指標。ドメインも安かった",
+      "origin": "Aravind Srinivas、Denis Yarats、Johnny Ho、Andy Konwinski が2022年8月に San Francisco で創業し、同年12月7日に回答エンジンを公開した。Srinivas によると、一般向け製品にするか決まる前に選んだ名前である。perplexity は理解の度合いを測る AI の指標で、ドメインも2年で約120ドルだった。本人は後に、消費者向け企業としては最悪の部類の名前だと認めている。"
+    },
+    "sources": [
+      {
+        "title": "Transcript: Perplexity CEO Aravind Srinivas' Interview on Figuring Out With Raj Shamani",
+        "url": "https://singjupost.com/transcript-perplexity-ceo-aravind-srinivas-interview-on-figuring-out-with-raj-shamani/"
+      },
+      {
+        "title": "Perplexity AI - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Perplexity_AI"
+      }
+    ]
+  },
+  {
+    "slug": "php",
+    "name": "PHP",
+    "kind": "language",
+    "year": 1995,
+    "country": "CA",
+    "patterns": [
+      "acronym",
+      "recursive",
+      "renamed"
+    ],
+    "formerly": "Personal Home Page Tools; PHP/FI",
+    "disputed": false,
+    "en": {
+      "meaning": "Personal Home Page, later \"PHP: Hypertext Preprocessor\"",
+      "origin": "Rasmus Lerdorf wrote a set of CGI tools in C to run his personal homepage and announced them as \"Personal Home Page Tools (PHP Tools)\" in June 1995; the next version was PHP/FI (Forms Interpreter). When Zeev Suraski and Andi Gutmans rewrote the parser for PHP 3 (1997-98), the name was given a new meaning, the recursive acronym \"PHP: Hypertext Preprocessor\"."
+    },
+    "ja": {
+      "meaning": "Personal Home Page。後に再帰的頭字語へ",
+      "origin": "Rasmus Lerdorf は自分のホームページを管理するために C で CGI ツールを書き、1995年6月に「Personal Home Page Tools」として公開した。次の版は PHP/FI(Forms Interpreter)である。PHP 3 で Zeev Suraski と Andi Gutmans がパーサーを書き直した際、名前は再帰的頭字語「PHP: Hypertext Preprocessor」に読み替えられた。"
+    },
+    "sources": [
+      {
+        "title": "PHP: History of PHP - Manual",
+        "url": "https://www.php.net/manual/en/history.php.php"
+      },
+      {
+        "title": "PHP - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PHP"
+      }
+    ]
+  },
+  {
+    "slug": "pinterest",
+    "name": "Pinterest",
+    "kind": "service",
+    "year": 2010,
+    "country": "US",
+    "patterns": [
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "\"Pin\" plus \"interest\".",
+      "origin": "Pinterest grew out of Tote, a shopping-catalog app by Ben Silbermann and Paul Sciarra. Development began in December 2009 and a closed beta opened in March 2010. The name, joining \"pin\" and \"interest\", was suggested by Silbermann's fiancée (later his wife)."
+    },
+    "ja": {
+      "meaning": "「pin(ピン留め)」+「interest(興味)」",
+      "origin": "Ben Silbermann と Paul Sciarra のカタログアプリ Tote から生まれた。開発は2009年12月に始まり、2010年3月に招待制ベータを公開した。「pin」と「interest」を合わせた名前は、Silbermann の婚約者(後の妻)の提案である。"
+    },
+    "sources": [
+      {
+        "title": "Ben Silbermann (EBSCO Research Starters)",
+        "url": "https://www.ebsco.com/research-starters/biography/ben-silbermann/"
+      },
+      {
+        "title": "Pinterest - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pinterest"
+      }
+    ]
+  },
+  {
+    "slug": "pocky",
+    "name": "Pocky",
+    "kind": "product",
+    "year": 1966,
+    "country": "JP",
+    "patterns": [
+      "descriptive",
+      "renamed"
+    ],
+    "formerly": "Choco-Tech (working name)",
+    "disputed": false,
+    "en": {
+      "meaning": "From pokkin, the snapping sound of the stick.",
+      "origin": "Ezaki Glico launched Pocky in 1966 as chocolate-coated Pretz with an uncoated end to hold. Glico says the working name was Choco-Tech, a play on 'choco stick' and teku-teku (walking along), but for test sales it became Pocky Chocolate, after pokkin, the sound of the stick snapping."
+    },
+    "ja": {
+      "meaning": "食べるときの「ポッキン」という音から",
+      "origin": "江崎グリコは1966年、プリッツにチョコレートをかけ、持つところを残した「ポッキー」を発売した。同社によると、当初はチョコスティックをもじり、テクテク歩きながら食べるチョコスナックの意味で「チョコテック」としていた。テストセールの際に「ポッキン」の響きを持つ「ポッキーチョコレート」に改めた。"
+    },
+    "sources": [
+      {
+        "title": "ポッキーの名前の由来はなんですか? (グリコ)",
+        "url": "https://www.glico.com/jp/customer/qa/2785/"
+      }
+    ]
+  },
+  {
+    "slug": "postgresql",
+    "name": "PostgreSQL",
+    "kind": "oss",
+    "year": 1996,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "POSTGRES; Postgres95",
+    "disputed": false,
+    "en": {
+      "meaning": "Post-Ingres (POSTGRES) + SQL",
+      "origin": "Michael Stonebraker's POSTGRES project at UC Berkeley, begun in 1986, was the successor to his Ingres database, hence \"post-Ingres\". In 1994 Andrew Yu and Jolly Chen added an SQL interpreter and released it as Postgres95. In 1996 the developers chose PostgreSQL to reflect the link between the original POSTGRES and its SQL capability; \"Postgres\" remains an official alternative name."
+    },
+    "ja": {
+      "meaning": "Ingres の後継(POSTGRES)+ SQL",
+      "origin": "Michael Stonebraker が1986年に UC Berkeley で始めた POSTGRES は、自身の Ingres の後継という意味の名だった。1994年に Andrew Yu と Jolly Chen が SQL を加えて Postgres95 として公開した。1996年、元の POSTGRES と SQL 対応の関係を示すため PostgreSQL と改名した。Postgres も公式の別名として残る。"
+    },
+    "sources": [
+      {
+        "title": "PostgreSQL: Documentation: A Brief History of PostgreSQL",
+        "url": "https://www.postgresql.org/docs/current/history.html"
+      },
+      {
+        "title": "PostgreSQL - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PostgreSQL"
+      }
+    ]
+  },
+  {
+    "slug": "prometheus",
+    "name": "Prometheus",
+    "kind": "oss",
+    "year": 2012,
+    "country": "DE",
+    "patterns": [
+      "myth"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Greek Titan who gave fire to humans",
+      "origin": "Matt T. Proud and Julius Volz, both ex-Googlers, started Prometheus at SoundCloud in Berlin in 2012, inspired by Google's Borgmon. It is named after Prometheus, the Titan of Greek myth who stole fire for humanity, and its logo is a flame. The founders have not published a detailed explanation of the choice."
+    },
+    "ja": {
+      "meaning": "人間に火を与えたギリシャ神話の Titan",
+      "origin": "元 Google 社員の Matt T. Proud と Julius Volz が2012年、Berlin の SoundCloud で Borgmon に触発されて始めた。名前は人類に火をもたらしたギリシャ神話の Prometheus に由来し、ロゴも炎である。創設者による詳しい命名理由は公表されていない。"
+    },
+    "sources": [
+      {
+        "title": "Prometheus at 10: What's Been Its Impact on Observability? - The New Stack",
+        "url": "https://thenewstack.io/prometheus-at-10-whats-been-its-impact-on-observability/"
+      },
+      {
+        "title": "Prometheus (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prometheus_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "python",
+    "name": "Python",
+    "kind": "language",
+    "year": 1991,
+    "country": "NL",
+    "patterns": [
+      "fiction"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Named after the BBC comedy Monty Python's Flying Circus",
+      "origin": "Guido van Rossum began implementing Python at CWI in Amsterdam at the end of 1989 and published it in 1991. While doing so he was reading the published scripts of \"Monty Python's Flying Circus\", a 1970s BBC comedy series. He wanted a name that was short, unique and slightly mysterious, so he called the language Python; it has nothing to do with the snake."
+    },
+    "ja": {
+      "meaning": "BBC の『Monty Python's Flying Circus』から",
+      "origin": "Guido van Rossum は Amsterdam の CWI で Python を作り、1991年に公開した。実装を始めたころ、1970年代の BBC コメディ『Monty Python's Flying Circus』の台本集を読んでいた。短く、独特で、少し謎めいた名前が欲しかったので Python と名づけた。ヘビとは関係ない。"
+    },
+    "sources": [
+      {
+        "title": "General Python FAQ - Python documentation",
+        "url": "https://docs.python.org/3/faq/general.html"
+      },
+      {
+        "title": "Python (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+      }
+    ]
+  },
+  {
+    "slug": "qualcomm",
+    "name": "Qualcomm",
+    "kind": "company",
+    "year": 1985,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Short for QUALity COMMunications",
+      "origin": "In 1985 seven former Linkabit colleagues, led by Irwin Jacobs, met at Jacobs's home in San Diego to start a company that would build 'QUALity COMMunications'. The name Qualcomm is that phrase compressed."
+    },
+    "ja": {
+      "meaning": "QUALity COMMunications（高品質な通信）の略",
+      "origin": "1985年、Irwin Jacobs を中心とする元 Linkabit の同僚7人が、San Diego の Jacobs 宅に集まり、「QUALity COMMunications」を作る会社を立ち上げた。Qualcomm はこの語句を縮めた名前だ。"
+    },
+    "sources": [
+      {
+        "title": "About Qualcomm",
+        "url": "https://www.qualcomm.com/company"
+      }
+    ]
+  },
+  {
+    "slug": "rakuten",
+    "name": "Rakuten",
+    "kind": "company",
+    "year": 1997,
+    "country": "JP",
+    "patterns": [
+      "pun",
+      "renamed"
+    ],
+    "formerly": "MDM",
+    "disputed": false,
+    "en": {
+      "meaning": "Rakuten ('optimism'), echoing the rakuichi-rakuza free markets.",
+      "origin": "Hiroshi Mikitani founded the company in 1997 as MDM, Inc. and launched the online mall Rakuten Ichiba that year. The name echoes rakuichi-rakuza, the free-trade markets that Sengoku-era lords promoted, combined with the cheerful sense of rakuten, 'optimism'. The company took the mall's name in 1999 and became Rakuten Group in April 2021."
+    },
+    "ja": {
+      "meaning": "戦国時代の「楽市楽座」と、前向きな「楽天」を重ねた",
+      "origin": "三木谷浩史らは1997年に株式会社エム・ディー・エムを設立し、同年に仮想商店街「楽天市場」を始めた。名前は、戦国時代に自由な商いを認めた「楽市楽座」に、明るく前向きな「楽天」のイメージを重ねたものである。1999年に社名を楽天に改め、2021年4月に楽天グループとなった。"
+    },
+    "sources": [
+      {
+        "title": "楽天の社名は戦国時代の“アノ政策”が由来だった！ (ITmedia PC USER)",
+        "url": "https://www.itmedia.co.jp/pcuser/articles/1607/10/news006.html"
+      },
+      {
+        "title": "MVNOから始まった楽天モバイル そもそも「楽天」の由来は？ (ITmedia Mobile)",
+        "url": "https://www.itmedia.co.jp/mobile/articles/2210/22/news026.html"
+      }
+    ]
+  },
+  {
+    "slug": "reddit",
+    "name": "Reddit",
+    "kind": "service",
+    "year": 2005,
+    "country": "US",
+    "patterns": [
+      "pun"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "A play on \"read it\", as in \"I read it on Reddit.\"",
+      "origin": "University of Virginia roommates Steve Huffman and Alexis Ohanian founded Reddit in June 2005; Aaron Swartz joined that November. The name is a play on the phrase \"read it\", the idea being that users would say they \"read it on Reddit\"."
+    },
+    "ja": {
+      "meaning": "「read it(読んだ)」のもじり",
+      "origin": "2005年6月、Virginia 大学のルームメイトだった Steve Huffman と Alexis Ohanian が創業し、同年11月に Aaron Swartz が加わった。名前は「read it」の言葉遊びで、「Reddit で読んだよ」と言ってもらうことを狙っている。"
+    },
+    "sources": [
+      {
+        "title": "Reddit - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reddit"
+      }
+    ]
+  },
+  {
+    "slug": "redis",
+    "name": "Redis",
+    "kind": "oss",
+    "year": 2009,
+    "country": "IT",
+    "patterns": [
+      "acronym"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "REmote DIctionary Server",
+      "origin": "Salvatore Sanfilippo (antirez) prototyped Redis in Tcl while trying to scale a real-time web log analyzer at his Italian startup, then released a C version in 2009. The name is short for \"REmote DIctionary Server\", describing a key-value store reached over the network."
+    },
+    "ja": {
+      "meaning": "REmote DIctionary Server の略",
+      "origin": "Salvatore Sanfilippo(antirez)が、イタリアの自分のスタートアップでリアルタイムのアクセス解析を高速化するため Tcl で試作し、2009年に C 版を公開した。名前は「REmote DIctionary Server」の略で、ネットワーク越しに使うキー・バリューストアを表す。"
+    },
+    "sources": [
+      {
+        "title": "Redis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Redis"
+      }
+    ]
+  },
+  {
+    "slug": "ruby",
+    "name": "Ruby",
+    "kind": "language",
+    "year": 1995,
+    "country": "JP",
+    "patterns": [
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "The gemstone, chosen over \"Coral\"; a colleague's birthstone",
+      "origin": "The name came up in an online chat between Yukihiro \"Matz\" Matsumoto and Keiju Ishitsuka on 24 February 1993, before any code was written. The two candidates were \"Coral\" and \"Ruby\", and Matsumoto picked Ruby, partly because it was the birthstone of one of his colleagues. Ruby was first released publicly in 1995."
+    },
+    "ja": {
+      "meaning": "宝石のルビー。同僚の誕生石で、Coral と競った",
+      "origin": "コードを書く前の1993年2月24日、まつもとゆきひろと石塚圭樹のチャットで名前が決まった。候補は Coral と Ruby で、まつもとは同僚の誕生石がルビーだったこともあり Ruby を選んだ。一般公開は1995年である。"
+    },
+    "sources": [
+      {
+        "title": "Ruby (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)"
+      },
+      {
+        "title": "About Ruby",
+        "url": "https://www.ruby-lang.org/en/about/"
+      }
+    ]
+  },
+  {
+    "slug": "rust",
+    "name": "Rust",
+    "kind": "language",
+    "year": 2012,
+    "country": "US",
+    "patterns": [
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Rust fungi, \"over-engineered for survival\"",
+      "origin": "Graydon Hoare started Rust in 2006 as a personal project while working at Mozilla, reportedly after a crashed elevator in his building. He named it after the rust fungi, which he describes as \"over-engineered for survival\". Mozilla sponsored the project from 2009; the first numbered release, 0.1, came out in 2012 and 1.0 in May 2015."
+    },
+    "ja": {
+      "meaning": "生存に特化した菌類「さび病菌」から",
+      "origin": "Graydon Hoare が Mozilla 在籍中の2006年、自宅マンションのエレベーターのソフトが落ちたことをきっかけに個人プロジェクトとして始めた。名前は、本人いわく「生き残るために過剰設計された」さび病菌(rust fungi)にちなむ。2009年から Mozilla が支援し、2012年に 0.1、2015年5月に 1.0 が出た。"
+    },
+    "sources": [
+      {
+        "title": "How Rust went from a side project to the world's most-loved programming language | MIT Technology Review",
+        "url": "https://www.technologyreview.com/2023/02/14/1067869/rust-worlds-fastest-growing-programming-language/"
+      },
+      {
+        "title": "Rust (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+      }
+    ]
+  },
+  {
+    "slug": "samsung",
+    "name": "Samsung",
+    "kind": "company",
+    "year": 1938,
+    "country": "KR",
+    "patterns": [
+      "foreign",
+      "nature"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Korean for 'three stars' (三星)",
+      "origin": "Lee Byung-chul founded the trading firm Samsung Sanghoe in Daegu on March 1, 1938, dealing in dried fish, groceries and noodles. Samsung is the Korean reading of the hanja 三星, 'three stars'. According to the founder, 'three' stands for something big, numerous and powerful, and 'stars' for something everlasting."
+    },
+    "ja": {
+      "meaning": "韓国語で「三つの星」（三星）",
+      "origin": "Lee Byung-chul が1938年3月1日、大邱で干し魚や食料品、麺を扱う商社「三星商会」を興した。Samsung は漢字の三星の韓国語読みで、「三つの星」を意味する。創業者によれば「三」は大きく多く強いもの、「星」は永遠に輝くものを表す。"
+    },
+    "sources": [
+      {
+        "title": "Samsung - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samsung"
+      }
+    ]
+  },
+  {
+    "slug": "sega",
+    "name": "SEGA",
+    "kind": "company",
+    "year": 1965,
+    "country": "JP",
+    "patterns": [
+      "acronym",
+      "renamed"
+    ],
+    "formerly": "Service Games; Nihon Goraku Bussan",
+    "disputed": false,
+    "en": {
+      "meaning": "Abbreviation of Service Games.",
+      "origin": "In 1940 Americans including Martin Bromley set up Standard Games in Honolulu to supply coin-operated machines to military bases; it was replaced by Service Games in 1946, which later operated in Japan. 'Sega', an abbreviation of Service Games, appeared on a slot machine in 1954. After Service Games of Japan was dissolved in 1960, its successor Nihon Goraku Bussan acquired David Rosen's company in 1965 to form Sega Enterprises, Ltd."
+    },
+    "ja": {
+      "meaning": "Service Games の略",
+      "origin": "1940年、Martin Bromley らが Honolulu で米軍基地向けに業務用娯楽機器を扱う Standard Games を設立し、1946年に Service Games として引き継いだ。同社は日本でも事業を行い、Service Games を略した「SEGA」の名は1954年にスロットマシンに使われた。1960年に日本法人が解散すると後継の日本娯楽物産が事業を継ぎ、1965年に David Rosen の会社を買収してセガ・エンタープライゼスとなった。"
+    },
+    "sources": [
+      {
+        "title": "History of Sega - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Sega"
+      }
+    ]
+  },
+  {
+    "slug": "sharp",
+    "name": "Sharp",
+    "kind": "company",
+    "year": 1970,
+    "country": "JP",
+    "patterns": [
+      "descriptive",
+      "renamed"
+    ],
+    "formerly": "Hayakawa Electric Industry",
+    "disputed": false,
+    "en": {
+      "meaning": "From founder Tokuji Hayakawa's Ever-Ready Sharp Pencil.",
+      "origin": "In 1915 Tokuji Hayakawa invented a mechanical pencil sold as the Hayakawa-shiki Kuridashi Enpitsu; an improved fine-lead version was renamed the Ever-Ready Sharp Pencil, and mechanical pencils in Japan came to be called 'sharp pencils'. Sharp became the brand of the company's radios and other products. On 1 January 1970 Hayakawa Electric Industry renamed itself Sharp Corporation to match its well-known brand and to drop 'electric' ahead of expansion into electronics."
+    },
+    "ja": {
+      "meaning": "創業者・早川徳次の「Ever-Ready Sharp Pencil」から",
+      "origin": "早川徳次は1915年に芯の繰出し装置を発明し「早川式繰出鉛筆」として売り出した。極細芯に改良した品を「Ever-Ready Sharp Pencil」と改め、以後この種の鉛筆はシャープペンシルと呼ばれるようになった。シャープはラジオ以来の製品ブランドとなり、1970年1月1日、社名とブランドを一致させるため早川電機工業からシャープ株式会社に改めた。"
+    },
+    "sources": [
+      {
+        "title": "早川式繰出鉛筆｜商品ヒストリー (シャープ)",
+        "url": "https://cgi.jp.sharp/corporate/info/history/only_one/item/t02.html"
+      },
+      {
+        "title": "シャープ社史 第5章 1970-1974 (PDF)",
+        "url": "https://corporate.jp.sharp/info/history/h_company/pdf_jp/chapter05.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "kind": "company",
+    "year": 2006,
+    "country": "CA",
+    "patterns": [
+      "blend"
+    ],
+    "formerly": "Jaded Pixel Technologies (company)",
+    "disputed": false,
+    "en": {
+      "meaning": "\"Shop\" plus \"simplify\" (per secondary sources).",
+      "origin": "Tobias Lütke, Daniel Weinand and Scott Lake opened the online snowboard store Snowdevil in 2004, and Lütke wrote his own store software for it. They launched that software as Shopify in June 2006. The company was first called Jaded Pixel Technologies and later took the Shopify name. The \"shop + simplify\" explanation comes from secondary sources; no first-hand naming account was found."
+    },
+    "ja": {
+      "meaning": "「shop」+「simplify」(二次資料による)",
+      "origin": "Tobias Lütke、Daniel Weinand、Scott Lake が2004年にスノーボード通販 Snowdevil を開き、Lütke がその店のソフトを自作した。2006年6月、そのソフトを Shopify として公開した。会社名は当初 Jaded Pixel Technologies で、後に Shopify に変えた。「shop+simplify」という説明は二次資料のもので、本人による命名の証言は見つからなかった。"
+    },
+    "sources": [
+      {
+        "title": "15 Things You Didn't Know About Shopify's CEO Tobias Lütke (Shopifreaks)",
+        "url": "https://www.shopifreaks.com/tobias-lutke-facts/"
+      },
+      {
+        "title": "Shopify - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shopify"
+      }
+    ]
+  },
+  {
+    "slug": "signal",
+    "name": "Signal",
+    "kind": "service",
+    "year": 2014,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "renamed"
+    ],
+    "formerly": "TextSecure / RedPhone",
+    "disputed": false,
+    "en": {
+      "meaning": "Ordinary English word for a transmitted message; no official story.",
+      "origin": "Open Whisper Systems, led by Moxie Marlinspike, announced Signal for iPhone on July 29, 2014, as encrypted calling compatible with its Android app RedPhone, and planned to unify RedPhone and TextSecure under the new name. In November 2015 the two Android apps were merged and renamed Signal. The project has not published an explanation of why it chose the word."
+    },
+    "ja": {
+      "meaning": "英語の signal(信号・合図)。公式な由来説明なし",
+      "origin": "Moxie Marlinspike 率いる Open Whisper Systems が2014年7月29日、Android の RedPhone と互換の暗号化通話アプリとして iPhone 版 Signal を発表し、RedPhone と TextSecure をこの名前に統合すると予告した。2015年11月に Android の二つのアプリも統合され、Signal に改名された。この言葉を選んだ理由について公式な説明は出ていない。"
+    },
+    "sources": [
+      {
+        "title": "Free, Worldwide, Encrypted Voice Calls for iPhone (Signal blog, 2014)",
+        "url": "https://signal.org/blog/signal/"
+      },
+      {
+        "title": "Signal (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Signal_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "skype",
+    "name": "Skype",
+    "kind": "service",
+    "year": 2003,
+    "country": "EE",
+    "patterns": [
+      "blend"
+    ],
+    "formerly": "Skyper (working name)",
+    "disputed": false,
+    "en": {
+      "meaning": "\"Sky\" plus \"peer-to-peer\", trimmed from Skyper.",
+      "origin": "Skype was created by Niklas Zennström (Sweden) and Janus Friis (Denmark) with Estonian developers Ahti Heinla, Priit Kasesalu, Jaan Tallinn and Toivo Annus; the first public beta came out on August 29, 2003. The working name \"Skyper\" combined \"sky\" and \"peer\" from the software's peer-to-peer design. It was shortened to Skype because some of the matching domain names were already taken."
+    },
+    "ja": {
+      "meaning": "「sky」+「peer-to-peer」、Skyper の短縮形",
+      "origin": "スウェーデンの Niklas Zennström とデンマークの Janus Friis が、エストニアの開発者 Ahti Heinla、Priit Kasesalu、Jaan Tallinn、Toivo Annus と作った。最初の公開ベータは2003年8月29日である。仮の名前「Skyper」は、「sky」とソフトの P2P 方式を表す「peer」を組み合わせたものだった。対応するドメインの一部が取られていたため、Skype に縮めた。"
+    },
+    "sources": [
+      {
+        "title": "Skype - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skype"
+      }
+    ]
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "kind": "service",
+    "year": 2013,
+    "country": "US",
+    "patterns": [
+      "acronym"
+    ],
+    "formerly": "linefeed (codename)",
+    "disputed": true,
+    "en": {
+      "meaning": "Said to stand for \"Searchable Log of All Conversation and Knowledge\".",
+      "origin": "Stewart Butterfield's team launched Slack publicly in August 2013. Its codename was \"linefeed\". Butterfield has said Slack is an acronym for \"Searchable Log of All Conversation and Knowledge\", but whether the phrase came first or was fitted to the word later has never been settled, so it is often described as a backronym."
+    },
+    "ja": {
+      "meaning": "「会話と知識の検索可能な記録」の頭字語とされる",
+      "origin": "Stewart Butterfield のチームが2013年8月に公開した。開発時のコードネームは「linefeed」だった。Butterfield は「すべての会話と知識の検索可能な記録」の頭字語だと説明している。ただ、フレーズが先か単語が先かははっきりせず、後付けの頭字語(バクロニム)と見る向きも多い。"
+    },
+    "sources": [
+      {
+        "title": "Slack, the red hot $3.8 billion startup, has a hidden meaning behind its name (Business Insider via Yahoo)",
+        "url": "https://sg.finance.yahoo.com/news/slack-red-hot-3-8-234953963.html"
+      },
+      {
+        "title": "Slack (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Slack_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "softbank",
+    "name": "SoftBank",
+    "kind": "company",
+    "year": 1981,
+    "country": "JP",
+    "patterns": [
+      "descriptive",
+      "foreign"
+    ],
+    "formerly": "Nihon SoftBank",
+    "disputed": false,
+    "en": {
+      "meaning": "A 'bank' where software gathers.",
+      "origin": "Masayoshi Son founded Nihon SoftBank in Fukuoka in 1981 to distribute PC software and publish computer magazines. The company says the name was chosen because it would act like a bank where software collects. It dropped 'Nihon' in 1990 and became SoftBank Group in 2015."
+    },
+    "ja": {
+      "meaning": "ソフトウエアが集まる「銀行」",
+      "origin": "孫正義は1981年、パソコンソフトの流通と出版を手がける日本ソフトバンクを福岡で創業した。ソフトウエアが集まる「銀行」のような役割を果たす会社という意味で「ソフトバンク」と名づけたと同社は説明している。のちに社名から「日本」を外し、現在はソフトバンクグループとなっている。"
+    },
+    "sources": [
+      {
+        "title": "ブロードバンドへの挑戦 ～ソフトバンク平成史①～ (ソフトバンクニュース)",
+        "url": "https://www.softbank.jp/sbnews/entry/20190422_01"
+      }
+    ]
+  },
+  {
+    "slug": "sony",
+    "name": "Sony",
+    "kind": "company",
+    "year": 1958,
+    "country": "JP",
+    "patterns": [
+      "foreign",
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Tokyo Tsushin Kogyo",
+    "disputed": false,
+    "en": {
+      "meaning": "Latin sonus (sound) blended with English sonny (young boy).",
+      "origin": "The company was founded in 1946 as Tokyo Tsushin Kogyo (Totsuko) and renamed Sony in January 1958. Masaru Ibuka and Akio Morita wanted four letters that could be pronounced the same way anywhere and that tied the business to no particular product or founder's name. The coinage joins the Latin sonus, root of 'sound' and 'sonic', with 'sonny', standing for a small, spirited group of young people."
+    },
+    "ja": {
+      "meaning": "ラテン語の sonus(音)と英語の sonny(坊や)を合わせた造語",
+      "origin": "1946年に東京通信工業として創業し、1958年1月にソニーへ社名を変えた。井深大と盛田昭夫は、世界のどこでも同じように発音でき、特定の事業や創業者の名前に縛られない4文字を求めた。音を意味するラテン語 sonus と、小さくても元気な坊やを指す英語 sonny を組み合わせた造語である。"
+    },
+    "sources": [
+      {
+        "title": "ソニーの創業年と会社名由来は？ (レファレンス協同データベース)",
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000245435&page=ref_view"
+      }
+    ]
+  },
+  {
+    "slug": "spotify",
+    "name": "Spotify",
+    "kind": "service",
+    "year": 2006,
+    "country": "SE",
+    "patterns": [
+      "arbitrary"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "A misheard word; \"spot + identify\" was added afterwards.",
+      "origin": "Daniel Ek and Martin Lorentzon founded Spotify in Stockholm in April 2006. Ek has said they were shouting name ideas between rooms when Lorentzon said something Ek misheard as \"Spotify\". Ek told The Telegraph they were embarrassed by this, so they explained it as a blend of \"spot\" and \"identify\"; that popular explanation is an after-the-fact rationale."
+    },
+    "ja": {
+      "meaning": "聞き間違えた言葉。spot+identify は後付け",
+      "origin": "2006年4月、Daniel Ek と Martin Lorentzon が Stockholm で創業した。Ek によると、別々の部屋から社名案を叫び合っていたとき、Lorentzon の言葉を「Spotify」と聞き間違えたのが始まりである。Ek は英紙 The Telegraph に、この経緯が恥ずかしくて「spot」と「identify」の組み合わせだと説明していたと語っている。広く知られた語源は後付けの説明だ。"
+    },
+    "sources": [
+      {
+        "title": "History of Spotify - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Spotify"
+      },
+      {
+        "title": "Why Is It Called Spotify? (How-To Geek)",
+        "url": "https://www.howtogeek.com/821019/why-is-it-called-spotify/"
+      }
+    ]
+  },
+  {
+    "slug": "sqlite",
+    "name": "SQLite",
+    "kind": "oss",
+    "year": 2000,
+    "country": "US",
+    "patterns": [
+      "pun",
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "SQL + \"-ite\", like a mineral (and \"lite\")",
+      "origin": "D. Richard Hipp wrote SQLite in 2000. He says he pronounces it \"S-Q-L-ite, like a mineral\", and when asked on The Changelog in 2016 whether he was playing on the word \"light\", he said he was. He added that people may pronounce it any way they like."
+    },
+    "ja": {
+      "meaning": "SQL + 鉱物名の「-ite」。lite(軽量)とも掛ける",
+      "origin": "D. Richard Hipp が2000年に書いた。本人は「鉱物のように S-Q-L-ite と読む」と言い、2016年のポッドキャストで light(軽い)との掛け言葉かと聞かれて、そうだと答えている。読み方は好きにしていいとも話している。"
+    },
+    "sources": [
+      {
+        "title": "Why SQLite succeeded as a database with Richard Hipp (Changelog Interviews #201)",
+        "url": "https://changelog.com/podcast/201"
+      }
+    ]
+  },
+  {
+    "slug": "square-enix",
+    "name": "Square Enix",
+    "kind": "company",
+    "year": 2003,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "renamed"
+    ],
+    "formerly": "Square; Enix",
+    "disputed": false,
+    "en": {
+      "meaning": "Merger name of Square and Enix (ENIAC + Phoenix).",
+      "origin": "Square and Enix merged on 1 April 2003, with Enix as the legal survivor but Square's name placed first. Enix is usually explained as a blend of ENIAC, the early computer, and the phoenix; Square is said to come from the golf term for standing square to the target line, meaning a company that faces problems head-on. These component meanings come from widely repeated accounts rather than a company statement found here."
+    },
+    "ja": {
+      "meaning": "スクウェアとエニックス(ENIAC+PHOENIX)の合併名",
+      "origin": "スクウェアとエニックスは2003年4月1日に合併した。存続会社はエニックスだが、新社名はスクウェアを前に置いた。エニックスはコンピュータ ENIAC と不死鳥 PHOENIX を合わせた造語、スクウェアはゴルフで飛球線に直角に構える状態から「問題に真っ直ぐ立ち向かう」意味とされる。ただし各社名の意味は広く流布した説明で、会社の公式説明は確認できなかった。"
+    },
+    "sources": [
+      {
+        "title": "スクウェア・エニックス - Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%82%A8%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9"
+      }
+    ]
+  },
+  {
+    "slug": "starbucks",
+    "name": "Starbucks",
+    "kind": "company",
+    "year": 1971,
+    "country": "US",
+    "patterns": [
+      "fiction",
+      "place"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "From a mining town 'Starbo', echoing Starbuck of Moby-Dick",
+      "origin": "The founders opened their first store at Seattle's Pike Place Market in 1971. Partner Terry Heckler thought words starting with 'st' sounded strong, so they listed such words; a map turned up 'Starbo', a misreading of Storbo, an old mining camp in the Cascades. That led them to Starbuck, the chief mate in Moby-Dick. Co-founder Gordon Bowker later said Moby-Dick 'didn't have anything to do with Starbucks directly', so the popular 'named after Moby-Dick' story is only half right."
+    },
+    "ja": {
+      "meaning": "鉱山町「Starbo」から。『白鯨』の航海士 Starbuck に通じる",
+      "origin": "創業者たちは1971年、Seattle の Pike Place Market に1号店を開いた。共同経営者 Terry Heckler が「st」で始まる語は力強いと考え、そうした語を書き出す中で、Cascade 山脈の古い鉱山町 Storbo を誤読した「Starbo」が地図から見つかった。そこから『白鯨』の一等航海士 Starbuck の名が浮かんだ。共同創業者 Gordon Bowker は後に、『白鯨』は直接には関係なく響きが合っただけだと語っており、「白鯨から取った」という通説は半分しか正しくない。"
+    },
+    "sources": [
+      {
+        "title": "Starbucks - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Starbucks"
+      }
+    ]
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe",
+    "kind": "company",
+    "year": 2010,
+    "country": "US",
+    "patterns": [
+      "arbitrary",
+      "renamed"
+    ],
+    "formerly": "/dev/payments",
+    "disputed": false,
+    "en": {
+      "meaning": "Picked from a word list when a deadline ran out.",
+      "origin": "Patrick and John Collison first called their developer payments API \"/dev/payments\". Needing a new name, staff assembled a list of words and emailed the owners of the matching .com domains. Patrick Collison said they could not choose between PayDemon and Stripe, so they agreed to go with Stripe if nothing better came up by December 20, 2010. The magnetic-stripe reading is common but is not how the founders tell it."
+    },
+    "ja": {
+      "meaning": "単語リストから選び、期限切れで決まった",
+      "origin": "Patrick と John の Collison 兄弟は、開発者向け決済 API を最初「/dev/payments」と呼んでいた。改名が必要になり、社員が単語のリストを作って対応する .com ドメインの持ち主にメールを送った。Patrick によれば PayDemon と Stripe で決めきれず、2010年12月20日までにもっと良い案が出なければ Stripe にすると決めた。クレジットカードの磁気ストライプ説はよく聞くが、創業者の説明には出てこない。"
+    },
+    "sources": [
+      {
+        "title": "Stripe founder Patrick Collison tells the story of almost naming the company PayDemon (Startup Archive, video source: Greylock)",
+        "url": "https://www.linkedin.com/posts/the-startup-archive_stripe-founder-patrick-collison-tells-the-activity-7235977194211000321-V-Cd"
+      },
+      {
+        "title": "Stripe, Inc. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stripe,_Inc."
+      }
+    ]
+  },
+  {
+    "slug": "subaru",
+    "name": "Subaru",
+    "kind": "company",
+    "year": 2017,
+    "country": "JP",
+    "patterns": [
+      "nature",
+      "renamed"
+    ],
+    "formerly": "Fuji Heavy Industries",
+    "disputed": false,
+    "en": {
+      "meaning": "Japanese name of the Pleiades star cluster.",
+      "origin": "Subaru, also called mutsuraboshi ('six stars'), is the native Japanese name for the Pleiades in Taurus. Fuji Heavy Industries was set up on 15 July 1953 with capital from five companies descended from Nakajima Aircraft, and absorbed them two years later, so the six-star cluster stood for six companies joined as one. The company says Subaru was the first car name to use a Japanese word. Fuji Heavy Industries renamed itself SUBARU Corporation on 1 April 2017."
+    },
+    "ja": {
+      "meaning": "Pleiades 星団(六連星)の和名「すばる」",
+      "origin": "「すばる」は、おうし座の Pleiades 星団を指す和名で、六連星(むつらぼし)とも呼ばれる。中島飛行機の流れをくむ5社の出資で1953年7月15日に富士重工業が設立され、2年後にその5社を吸収したことから、6社の結合を六つの星になぞらえた。自動車に和名を付けたのはSUBARUが最初だという。2017年4月1日に社名を富士重工業から株式会社SUBARUに変えた。"
+    },
+    "sources": [
+      {
+        "title": "社名「株式会社ＳＵＢＡＲＵ」の由来を教えてください。",
+        "url": "https://faq.subaru.jp/faq/show/1315?site_domain=default"
+      },
+      {
+        "title": "SUBARU 創立70周年を迎えて",
+        "url": "https://www.subaru.co.jp/news/2023_07_14_160716/"
+      }
+    ]
+  },
+  {
+    "slug": "swift",
+    "name": "Swift",
+    "kind": "language",
+    "year": 2014,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Ordinary English word for fast",
+      "origin": "Chris Lattner began the language at Apple in 2010, and Apple announced it at WWDC in June 2014. The name is the ordinary English word \"swift\" (fast), and the logo is the swift bird. Apple has not published any further explanation of the choice."
+    },
+    "ja": {
+      "meaning": "英語の「速い」。ロゴは鳥のアマツバメ",
+      "origin": "Chris Lattner が2010年に Apple で開発を始め、2014年6月の WWDC で発表された。名前は「速い」を意味する普通の英単語で、ロゴはアマツバメ(swift)である。Apple はそれ以上の命名理由を公表していない。"
+    },
+    "sources": [
+      {
+        "title": "Swift (programming language) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+      }
+    ]
+  },
+  {
+    "slug": "telegram",
+    "name": "Telegram",
+    "kind": "service",
+    "year": 2013,
+    "country": "RU",
+    "patterns": [
+      "descriptive"
+    ],
+    "formerly": "telegra.ph (planned name)",
+    "disputed": false,
+    "en": {
+      "meaning": "After the telegram, a message sent by telegraph.",
+      "origin": "Brothers Pavel and Nikolai Durov launched Telegram for iOS on August 14, 2013; Nikolai designed its MTProto protocol and Pavel funded it. Early reports said the first app of their Digital Fortress fund would be called telegra.ph, a domain already registered, before the name settled on Telegram. The founders have not given a detailed public account of the choice beyond the obvious reference to the telegram."
+    },
+    "ja": {
+      "meaning": "電信で送る「電報(telegram)」から",
+      "origin": "Pavel と Nikolai の Durov 兄弟が2013年8月14日に iOS 版を公開した。通信方式 MTProto は Nikolai が設計し、資金は Pavel が出した。当初は兄弟の基金 Digital Fortress の最初のアプリを、ドメイン取得済みの「telegra.ph」と呼ぶ予定だと報じられ、その後 Telegram に落ち着いた。電報を指すこと以上の命名理由は、創業者から詳しく語られていない。"
+    },
+    "sources": [
+      {
+        "title": "Telegram (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Telegram_(software)"
+      },
+      {
+        "title": "Axel Neff - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Axel_Neff"
+      }
+    ]
+  },
+  {
+    "slug": "terraform",
+    "name": "Terraform",
+    "kind": "oss",
+    "year": 2014,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Terraforming: shaping infrastructure as you would a planet",
+      "origin": "HashiCorp released Terraform in July 2014, built from an infrastructure-as-code idea Mitchell Hashimoto had floated in 2011 after AWS CloudFormation launched. The word means reshaping a planet to make it habitable, a fit for a tool that creates and shapes infrastructure; no first-hand explanation of the name from HashiCorp has been found."
+    },
+    "ja": {
+      "meaning": "惑星改造(テラフォーミング)。命名理由は未確認",
+      "origin": "HashiCorp が2014年7月に公開した。Mitchell Hashimoto が2011年、AWS CloudFormation の登場を受けて構想を書いていたコード化インフラの道具である。terraform は惑星を住めるように作り変える意味で、インフラを作り上げる道具に合うが、HashiCorp 自身による命名理由は確認できていない。"
+    },
+    "sources": [
+      {
+        "title": "Terraform (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terraform_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "tesla",
+    "name": "Tesla",
+    "kind": "company",
+    "year": 2003,
+    "country": "US",
+    "patterns": [
+      "person",
+      "renamed"
+    ],
+    "formerly": "Tesla Motors",
+    "disputed": false,
+    "en": {
+      "meaning": "Tribute to the inventor Nikola Tesla",
+      "origin": "Martin Eberhard and Marc Tarpenning incorporated Tesla Motors on July 1, 2003. The name is a tribute to Nikola Tesla, the inventor and electrical engineer. In February 2017 the company dropped 'Motors' and became Tesla, Inc."
+    },
+    "ja": {
+      "meaning": "発明家 Nikola Tesla へのオマージュ",
+      "origin": "Martin Eberhard と Marc Tarpenning が2003年7月1日に Tesla Motors を設立した。社名は発明家・電気技術者の Nikola Tesla に敬意を表したものだ。2017年2月に Motors を外し、Tesla, Inc. となった。"
+    },
+    "sources": [
+      {
+        "title": "Tesla, Inc. - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+      }
+    ]
+  },
+  {
+    "slug": "tor",
+    "name": "Tor",
+    "kind": "oss",
+    "year": 2002,
+    "country": "US",
+    "patterns": [
+      "acronym"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "The Onion Routing project",
+      "origin": "Onion routing was developed at the US Naval Research Laboratory in the mid-1990s. When Roger Dingledine, Nick Mathewson and Paul Syverson built a next-generation design in 2001-2002, people kept asking which onion routing they meant, so it became \"The Onion Routing\" project, shortened to Tor. The project spells it Tor, not TOR, and notes the word also has meanings in German and Turkish."
+    },
+    "ja": {
+      "meaning": "The Onion Routing(オニオンルーティング)の略",
+      "origin": "オニオンルーティングは1990年代半ばに米海軍研究所で考案された。2001〜2002年に Roger Dingledine、Nick Mathewson、Paul Syverson が次世代版を作った際、「どのオニオンルーティング?」と聞かれ続けたため The Onion Routing と呼び、略して Tor になった。公式の綴りは TOR ではなく Tor である。"
+    },
+    "sources": [
+      {
+        "title": "Why is it called Tor? | Tor Project Support",
+        "url": "https://support.torproject.org/about/why-is-it-called-tor/"
+      },
+      {
+        "title": "Tor (network) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tor_(network)"
+      }
+    ]
+  },
+  {
+    "slug": "toshiba",
+    "name": "Toshiba",
+    "kind": "company",
+    "year": 1984,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "place",
+      "renamed"
+    ],
+    "formerly": "Tokyo Shibaura Electric",
+    "disputed": false,
+    "en": {
+      "meaning": "Short for Tokyo Shibaura Denki (Tokyo Shibaura Electric).",
+      "origin": "Toshiba was formed in 1939 when Tokyo Denki (Tokyo Electric), a lamp and light-electrical maker, merged with the heavy-electrical maker Shibaura Seisakusho to create Tokyo Shibaura Denki. 'Toshiba' joins the first syllables of Tokyo and Shibaura, and was long used as a nickname. The English name became Toshiba Corporation in 1978, and the Japanese name followed in 1984."
+    },
+    "ja": {
+      "meaning": "旧社名「東京芝浦電気」の略称",
+      "origin": "電球などの軽電を手がけた東京電気と、重電の芝浦製作所が1939年に合併し、東京芝浦電気が発足した。「東芝」はその略称で、東京電気の「東」と芝浦製作所の「芝」を取っている。英文社名は1978年に TOSHIBA CORPORATION とし、1984年に和文社名も「東芝」に改めた。"
+    },
+    "sources": [
+      {
+        "title": "沿革 (東芝)",
+        "url": "https://www.global.toshiba/jp/outline/corporate/history/chronology.html"
+      }
+    ]
+  },
+  {
+    "slug": "toyota",
+    "name": "Toyota",
+    "kind": "company",
+    "year": 1936,
+    "country": "JP",
+    "patterns": [
+      "person",
+      "number"
+    ],
+    "formerly": "Toyoda (brand)",
+    "disputed": false,
+    "en": {
+      "meaning": "The founding Toyoda family name, with the voiced 'da' softened to 'ta'.",
+      "origin": "The first trucks and cars, built by the automobile department of Toyoda Automatic Loom Works, were sold under the Toyoda name. In 1936 a public contest for a new mark drew about 27,000 entries, and on 25 September the judges picked katakana トヨタ in a circle. Toyota gives three reasons: it looked and sounded cleaner without the voicing mark, it is written in an auspicious eight strokes, and dropping the family name signalled a move from a personal business to a public one. Toyota Motor Co. was founded on 28 August 1937."
+    },
+    "ja": {
+      "meaning": "創業家の姓「豊田(トヨダ)」の濁点を取った「トヨタ」",
+      "origin": "最初の車は豊田自動織機製作所の自動車部が作り、「トヨダ」の名で呼ばれていた。1936年にマークを公募し、約2万7000点の中から9月25日にカタカナの「トヨタ」を円で囲んだ案が選ばれた。濁点がないほうがさわやかで響きもよいこと、画数が縁起のよい8画であること、個人の名前を離れて社会的な存在になるという意味を込めたことの3点が理由である。1937年8月28日にトヨタ自動車工業が設立された。"
+    },
+    "sources": [
+      {
+        "title": "トヨタ自動車75年史｜【豆知識】登録商標の変遷",
+        "url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/trademarks_and_emblems/index.html"
+      }
+    ]
+  },
+  {
+    "slug": "twitch",
+    "name": "Twitch",
+    "kind": "service",
+    "year": 2011,
+    "country": "US",
+    "patterns": [
+      "descriptive"
+    ],
+    "formerly": "Justin.tv (parent site)",
+    "disputed": false,
+    "en": {
+      "meaning": "From \"twitch gameplay\": fast, reflex-based play.",
+      "origin": "Emmett Shear noticed in 2010 that the content he watched on the lifecasting site Justin.tv was all gaming, so the company spun its gaming section off as Twitch, in public beta from June 6, 2011. The name comes from the term \"twitch gameplay\", alluding to a player's reaction time. Justin.tv, Inc. renamed itself Twitch Interactive on February 10, 2014."
+    },
+    "ja": {
+      "meaning": "反射神経で遊ぶ「twitch gameplay」から",
+      "origin": "Emmett Shear は2010年、ライフキャスト配信サイト Justin.tv で自分が見ているのはゲームばかりだと気づいた。そこでゲーム部門を切り出して Twitch とし、2011年6月6日に公開ベータを始めた。名前は、プレイヤーの反応速度を問うゲームを指す「twitch gameplay」に由来する。運営会社 Justin.tv, Inc. は2014年2月10日に Twitch Interactive へ改称した。"
+    },
+    "sources": [
+      {
+        "title": "Twitch (service) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Twitch_(service)"
+      },
+      {
+        "title": "Video gaming fiends with an itch hit Twitch (Phys.org / AFP)",
+        "url": "https://phys.org/news/2018-11-video-gaming-fiends-twitch.html"
+      }
+    ]
+  },
+  {
+    "slug": "twitter",
+    "name": "Twitter",
+    "kind": "service",
+    "year": 2006,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "nature"
+    ],
+    "formerly": "twttr",
+    "disputed": false,
+    "en": {
+      "meaning": "Dictionary word: a short burst of trivial information; bird chirps.",
+      "origin": "The service began in 2006 inside the podcast company Odeo under the code name \"twttr\", which Evan Williams later credited to Noah Glass. Jack Dorsey said they found \"twitter\" in the dictionary, defined as \"a short burst of inconsequential information\" and \"chirps from birds\". The twitter.com domain was bought about six months after launch. The service was rebranded as X on July 23, 2023."
+    },
+    "ja": {
+      "meaning": "辞書の語義「取るに足らない短い情報」「小鳥のさえずり」",
+      "origin": "2006年、ポッドキャスト企業 Odeo の社内プロジェクト「twttr」として始まった。この仮名の考案者は Noah Glass だと、後に Evan Williams が述べている。Jack Dorsey によれば、辞書を引いて「取るに足らない情報の短い発信」「小鳥のさえずり」と定義された「twitter」を見つけた。twitter.com のドメインは公開の約半年後に取得し、2023年7月23日に X へ改称された。"
+    },
+    "sources": [
+      {
+        "title": "History of Twitter - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Twitter"
+      }
+    ]
+  },
+  {
+    "slug": "typescript",
+    "name": "TypeScript",
+    "kind": "language",
+    "year": 2012,
+    "country": "US",
+    "patterns": [
+      "descriptive",
+      "blend"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "JavaScript with static types",
+      "origin": "Microsoft released TypeScript in October 2012; Anders Hejlsberg was among its designers. The name is descriptive: it is JavaScript extended with optional static type annotations, and it compiles to plain JavaScript. No other naming story has been documented."
+    },
+    "ja": {
+      "meaning": "静的型(Type)を足した JavaScript",
+      "origin": "Microsoft が2012年10月に公開し、Anders Hejlsberg らが設計した。名前はそのままの意味で、JavaScript に任意の静的型注釈を加え、普通の JavaScript に変換する言語であることを表す。これ以上の命名の逸話は記録されていない。"
+    },
+    "sources": [
+      {
+        "title": "TypeScript - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/TypeScript"
+      }
+    ]
+  },
+  {
+    "slug": "uber",
+    "name": "Uber",
+    "kind": "service",
+    "year": 2009,
+    "country": "US",
+    "patterns": [
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "UberCab",
+    "disputed": false,
+    "en": {
+      "meaning": "German über, \"above\"; \"Cab\" was dropped from UberCab.",
+      "origin": "Garrett Camp and Travis Kalanick started the company in San Francisco in 2009 as UberCab, an app for requesting a car service. After San Francisco regulators issued a cease-and-desist in October 2010, the logo dropped \"Cab\" and the company said it was \"more uber than cab\". The corporate name changed in 2011 after complaints from taxi operators. \"Uber\" is the English borrowing of German über (above, super)."
+    },
+    "ja": {
+      "meaning": "ドイツ語 über(上の、超)。UberCab から Cab を外した",
+      "origin": "2009年、Garrett Camp と Travis Kalanick が San Francisco で、アプリで車を呼ぶ「UberCab」として始めた。2010年10月に市当局から営業停止命令を受けると、ロゴから「Cab」が消え、会社は「cab というより uber だ」と説明した。タクシー業者の苦情もあり、2011年に社名からも Cab を外した。Uber はドイツ語 über(上の、超)が英語に入った語である。"
+    },
+    "sources": [
+      {
+        "title": "Uber - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uber"
+      },
+      {
+        "title": "Uber's Original Name: Why UberCab Became Uber (Namefi)",
+        "url": "https://namefi.io/r/en/blog/from-ubercab-com-to-uber-com"
+      }
+    ]
+  },
+  {
+    "slug": "ubuntu",
+    "name": "Ubuntu",
+    "kind": "oss",
+    "year": 2004,
+    "country": "GB",
+    "patterns": [
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Nguni word for \"humanity to others\"",
+      "origin": "Mark Shuttleworth's company Canonical released the first Ubuntu (4.10 \"Warty Warthog\") in October 2004. The name is a word from the Nguni languages of southern Africa, which Canonical glosses as \"humanity to others\" or \"I am what I am because of who we all are\". It was meant to reflect the shared, community nature of free software."
+    },
+    "ja": {
+      "meaning": "南部アフリカのングニ語で「他者への思いやり」",
+      "origin": "Mark Shuttleworth の Canonical が2004年10月に最初の Ubuntu(4.10 Warty Warthog)を公開した。名前は南部アフリカのングニ諸語の言葉で、Canonical は「他者への人間らしさ」「皆がいるから私がいる」と説明している。ソフトウェアを共有するコミュニティの精神を表すために選ばれた。"
+    },
+    "sources": [
+      {
+        "title": "About Ubuntu | Ubuntu",
+        "url": "https://ubuntu.com/about"
+      },
+      {
+        "title": "Ubuntu - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ubuntu"
+      }
+    ]
+  },
+  {
+    "slug": "uniqlo",
+    "name": "Uniqlo",
+    "kind": "company",
+    "year": 1988,
+    "country": "JP",
+    "patterns": [
+      "blend",
+      "misspelling"
+    ],
+    "formerly": "Unique Clothing Warehouse (Uni-Clo)",
+    "disputed": true,
+    "en": {
+      "meaning": "Short for Unique Clothing Warehouse; the C became a Q by mistake.",
+      "origin": "Ogori Shoji, run by Tadashi Yanai, opened a unisex casual clothing store called Unique Clothing Warehouse in Fukuro-machi, Hiroshima, in 1984, shortened to Uni-Clo. When a company was registered in Hong Kong, the person filing the papers wrote the C as a Q; Yanai reportedly liked 'UNIQLO' better and switched the stores in Japan to it. The story is widely reported but rests on secondary accounts, and the year differs: most give 1988, while WWD Japan gives 1998."
+    },
+    "ja": {
+      "meaning": "Unique Clothing Warehouseの略。C が誤記で Q に",
+      "origin": "柳井正が率いる小郡商事は1984年、広島市中区袋町にユニセックスのカジュアル衣料店「Unique Clothing Warehouse」を開き、略して UNI-CLO と表記した。香港で会社を登記する際、担当者が C を Q と書き誤り、柳井がこちらのほうがよいとして国内の表記も UNIQLO に改めたとされる。広く知られた話だが二次情報に頼っており、年も1988年とする報道が多い一方、WWDJAPAN は1998年としている。"
+    },
+    "sources": [
+      {
+        "title": "「ユニクロ」名前の由来は？1号店は？ (WWDJAPAN)",
+        "url": "https://www.wwdjapan.com/articles/1969649"
+      },
+      {
+        "title": "是C不是Q！ UNIQLO品牌名稱由來竟是「筆誤」 (TVBS)",
+        "url": "https://news.tvbs.com.tw/world/2443117"
+      }
+    ]
+  },
+  {
+    "slug": "unix",
+    "name": "Unix",
+    "kind": "oss",
+    "year": 1971,
+    "country": "US",
+    "patterns": [
+      "pun",
+      "acronym",
+      "misspelling"
+    ],
+    "formerly": "Unics",
+    "disputed": false,
+    "en": {
+      "meaning": "Pun on Multics: \"Unics\", later spelled UNIX",
+      "origin": "Ken Thompson and Dennis Ritchie built the system at Bell Labs in 1969 after the Labs withdrew from the Multics project. In 1970 Brian Kernighan suggested the name, which Ritchie called \"a somewhat treacherous pun on 'Multics'\"; it was first written Unics (Uniplexed Information and Computing Service, against Multics' \"Multiplexed\"). Nobody remembers who changed the spelling to UNIX."
+    },
+    "ja": {
+      "meaning": "Multics をもじった Unics が UNIX に変わった",
+      "origin": "Ken Thompson と Dennis Ritchie は、Bell Labs が Multics から撤退した後の1969年にこの OS を作った。1970年に Brian Kernighan が名前を提案し、Ritchie はこれを「Multics に対するやや意地の悪い駄洒落」と書いている。最初は Multiplexed に対する Uniplexed を使った Unics と綴られたが、誰が UNIX に変えたのかは誰も覚えていない。"
+    },
+    "sources": [
+      {
+        "title": "The Evolution of the Unix Time-sharing System (Dennis M. Ritchie)",
+        "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/hist.html"
+      },
+      {
+        "title": "Unix - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unix"
+      }
+    ]
+  },
+  {
+    "slug": "vim",
+    "name": "Vim",
+    "kind": "oss",
+    "year": 1991,
+    "country": "NL",
+    "patterns": [
+      "acronym",
+      "renamed"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Vi IMproved (originally Vi IMitation)",
+      "origin": "Bram Moolenaar started Vim in 1988 on the Amiga, using the Stevie editor as a base, and released it publicly in 1991. The name first stood for \"Vi IMitation\"; as it gained features beyond a vi clone, he changed the expansion to \"Vi IMproved\". Sources disagree on exactly which early version made the switch."
+    },
+    "ja": {
+      "meaning": "Vi IMproved。当初は Vi IMitation",
+      "origin": "Bram Moolenaar が1988年に Amiga 用の Stevie エディタを土台に作り始め、1991年に公開した。最初は「Vi IMitation(vi の模倣)」の略だったが、vi の複製を超える機能がついたため「Vi IMproved(改良版 vi)」に改めた。どの版で切り替えたかは資料によって食い違う。"
+    },
+    "sources": [
+      {
+        "title": "Vim (text editor) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vim_(text_editor)"
+      },
+      {
+        "title": "about : vim online",
+        "url": "https://www.vim.org/about.php"
+      }
+    ]
+  },
+  {
+    "slug": "volvo",
+    "name": "Volvo",
+    "kind": "company",
+    "year": 1915,
+    "country": "SE",
+    "patterns": [
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Latin for 'I roll'",
+      "origin": "Volvo is the first-person singular of the Latin verb volvere, 'to roll'. The ball-bearing maker SKF registered the trademark on May 11, 1915, intending it for a line of bearings for the American market, but did not use it. In 1927 SKF revived the name for a car company, and the first Volvo car left the line on April 14, 1927."
+    },
+    "ja": {
+      "meaning": "ラテン語で「私は転がる」",
+      "origin": "Volvo はラテン語の動詞 volvere（転がる）の一人称単数形だ。ベアリングメーカーの SKF が1915年5月11日に商標登録し、米国向けベアリングに使うつもりだったが実際には使わなかった。1927年に SKF が自動車会社の名としてこれを復活させ、同年4月14日に最初の Volvo 車がラインを出た。"
+    },
+    "sources": [
+      {
+        "title": "Volvo Cars - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Volvo_Cars"
+      }
+    ]
+  },
+  {
+    "slug": "vue-js",
+    "name": "Vue.js",
+    "kind": "oss",
+    "year": 2014,
+    "country": "US",
+    "patterns": [
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Seed",
+    "disputed": false,
+    "en": {
+      "meaning": "French for \"view\" (renamed from \"Seed\")",
+      "origin": "Evan You, a former Google engineer who used AngularJS, started the project in 2013 as \"Seed\" and released it in February 2014. He renamed it with the French word vue, meaning \"view\", as the library focuses on the view layer. You has said the technically correct pronunciation would be French (\"voo\") but he chose to say it like the English \"view\"."
+    },
+    "ja": {
+      "meaning": "フランス語で「ビュー(view)」。旧名 Seed",
+      "origin": "AngularJS を使っていた元 Google 社員の Evan You が2013年に Seed という名で作り始め、2014年2月に公開した。ビュー層に特化したライブラリなので、view にあたるフランス語 vue に改めた。本人は、フランス語として正しい読みは「ヴュ」だが英語の view と同じ読みにしたと話している。"
+    },
+    "sources": [
+      {
+        "title": "Vue.js - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vue.js"
+      },
+      {
+        "title": "A deep-dive on Vite featuring Evan You (JS Party #212)",
+        "url": "https://changelog.com/jsparty/212"
+      }
+    ]
+  },
+  {
+    "slug": "wi-fi",
+    "name": "Wi-Fi",
+    "kind": "standard",
+    "year": 1999,
+    "country": "US",
+    "patterns": [
+      "pun",
+      "arbitrary"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "A coined rhyme on hi-fi; it does not stand for anything",
+      "origin": "In 1999 the Wireless Ethernet Compatibility Alliance (now the Wi-Fi Alliance) hired the branding firm Interbrand for something catchier than 'IEEE 802.11b Direct Sequence'. Interbrand proposed ten names and the alliance picked Wi-Fi, a play on hi-fi. Founding member Phil Belanger has said Wi-Fi is not an acronym and 'doesn't stand for anything'. The tagline 'The Standard for Wireless Fidelity' was added briefly because some members wanted a literal explanation; Belanger called it a mistake, and it is the source of the 'Wireless Fidelity' myth."
+    },
+    "ja": {
+      "meaning": "hi-fi に韻を踏んだ造語。何の略でもない",
+      "origin": "1999年、Wireless Ethernet Compatibility Alliance（現 Wi-Fi Alliance）は「IEEE 802.11b Direct Sequence」より覚えやすい名前を求めてブランド会社 Interbrand に依頼した。Interbrand が出した10案から、hi-fi をもじった Wi-Fi が選ばれた。設立メンバーの Phil Belanger は、Wi-Fi は頭字語ではなく何の略でもないと述べている。一部のメンバーが字義的な説明を欲しがったため「The Standard for Wireless Fidelity」というキャッチコピーを一時付けたが、Belanger はこれを失敗だったとしており、「Wireless Fidelity の略」という俗説はここから広まった。"
+    },
+    "sources": [
+      {
+        "title": "WiFi isn't short for \"Wireless Fidelity\" - Boing Boing",
+        "url": "https://boingboing.net/2005/11/08/wifi-isnt-short-for.html"
+      },
+      {
+        "title": "Wi-Fi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+      }
+    ]
+  },
+  {
+    "slug": "wikipedia",
+    "name": "Wikipedia",
+    "kind": "service",
+    "year": 2001,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "foreign"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Wiki (Hawaiian \"quick\") plus encyclopedia.",
+      "origin": "Wikipedia launched on January 15, 2001 alongside the Nupedia encyclopedia. Larry Sanger proposed the name, a blend of \"wiki\" and \"encyclopedia\", partly to keep Nupedia's name separate. \"Wiki\" comes from Ward Cunningham's 1995 WikiWikiWeb; Cunningham borrowed the Hawaiian \"wiki wiki\" (quick) after the Wiki Wiki Shuttle bus at Honolulu airport."
+    },
+    "ja": {
+      "meaning": "ハワイ語で「速い」の wiki + 百科事典",
+      "origin": "2001年1月15日、百科事典 Nupedia と並行して始まった。名前を提案したのは Larry Sanger で、「wiki」と「encyclopedia」を合わせた造語である。Nupedia の名前に傷がつくのを避ける意図もあった。「wiki」は Ward Cunningham が1995年に作った WikiWikiWeb に由来する。Cunningham は Honolulu 空港の「Wiki Wiki Shuttle」バスから、ハワイ語で「速い」を意味する wiki wiki を借りた。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia"
+      },
+      {
+        "title": "Wiki - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wiki"
+      }
+    ]
+  },
+  {
+    "slug": "wine",
+    "name": "Wine",
+    "kind": "oss",
+    "year": 1993,
+    "country": "US",
+    "patterns": [
+      "recursive",
+      "acronym"
+    ],
+    "disputed": true,
+    "en": {
+      "meaning": "Wine Is Not an Emulator (also read as WINdows Emulator)",
+      "origin": "Bob Amstadt and Eric Youngdale started Wine in 1993 to run Windows programs on Linux. WineHQ describes the name as originally the recursive acronym \"Wine Is Not an Emulator\", stressing that it translates Windows API calls instead of emulating a machine. Early FAQs and release notes up to 1998 also read it as \"WINdows Emulator\", and accounts differ on which came first; the project now uses just \"Wine\"."
+    },
+    "ja": {
+      "meaning": "「Wine Is Not an Emulator」。別解釈もある",
+      "origin": "Bob Amstadt と Eric Youngdale が1993年、Linux で Windows ソフトを動かすために始めた。WineHQ は名前を本来「Wine Is Not an Emulator」の再帰的頭字語と説明し、機械をエミュレートせず API 呼び出しを変換する点を強調する。ただし1998年ごろまでの FAQ やリリースノートには「WINdows Emulator」とする記述もあり、どちらが先かは説が分かれる。現在は単に Wine と呼ぶ。"
+    },
+    "sources": [
+      {
+        "title": "WineHQ - About Wine (archived 2022)",
+        "url": "https://web.archive.org/web/20220705150241/https://www.winehq.org/about"
+      },
+      {
+        "title": "Wine (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wine_(software)"
+      }
+    ]
+  },
+  {
+    "slug": "xerox",
+    "name": "Xerox",
+    "kind": "company",
+    "year": 1961,
+    "country": "US",
+    "patterns": [
+      "foreign",
+      "renamed"
+    ],
+    "formerly": "Haloid; Haloid Xerox",
+    "disputed": false,
+    "en": {
+      "meaning": "From xerography, Greek for 'dry writing'",
+      "origin": "Chester Carlson called his copying process 'electrophotography'. After Battelle licensed it to the Rochester photo-paper firm Haloid in 1947, the parties found the word too cumbersome, and Battelle asked an Ohio State classics professor, who coined 'xerography' from the Greek for 'dry' and 'writing'. Haloid trademarked 'Xerox', became Haloid Xerox in 1958 and took the name Xerox in 1961."
+    },
+    "ja": {
+      "meaning": "ギリシャ語で「乾いた書き物」を意味する xerography から",
+      "origin": "Chester Carlson は自分の複写技術を electrophotography と呼んでいた。1947年に Battelle 研究所が Rochester の印画紙会社 Haloid にライセンスした際、この語は長すぎるとされ、Battelle が Ohio 州立大学の古典語の教授に相談すると、ギリシャ語の「乾いた」と「書く」から xerography という語が生まれた。Haloid は Xerox を商標とし、1958年に Haloid Xerox、1961年に Xerox と改称した。"
+    },
+    "sources": [
+      {
+        "title": "The Story of Xerography (Xerox)",
+        "url": "https://www.xerox.com/downloads/usa/en/innovation/innovation_storyofxerography.pdf"
+      },
+      {
+        "title": "Xerox - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xerox"
+      }
+    ]
+  },
+  {
+    "slug": "yahoo",
+    "name": "Yahoo",
+    "kind": "company",
+    "year": 1994,
+    "country": "US",
+    "patterns": [
+      "fiction",
+      "renamed"
+    ],
+    "formerly": "Jerry and David's Guide to the World Wide Web",
+    "disputed": true,
+    "en": {
+      "meaning": "Swift's word for a crude brute; the acronym is a joke",
+      "origin": "Stanford students Jerry Yang and David Filo started 'Jerry and David's Guide to the World Wide Web' in January 1994 and renamed it Yahoo! a few months later. They say they chose the word for its slang sense of 'rude, unsophisticated, uncouth', coined by Jonathan Swift for the brutes in Gulliver's Travels. The often-quoted expansion 'Yet Another Hierarchical Officious Oracle' was a joke they made at the time, not the source of the name. The exclamation point was added to secure the trademark."
+    },
+    "ja": {
+      "meaning": "Swift が作った「粗野な者」。頭字語説は冗談",
+      "origin": "Stanford 大学院生の Jerry Yang と David Filo は1994年1月に「Jerry and David's Guide to the World Wide Web」を始め、数か月後に Yahoo! と改名した。二人は、Jonathan Swift が『Gulliver's Travels』の野蛮な生き物に付けた名に由来する「粗野で洗練されていない」という俗語の意味が気に入って選んだという。よく引かれる「Yet Another Hierarchical Officious Oracle」の略という説は当時の冗談で、名前の由来ではない。感嘆符は商標を確保するために付けた。"
+    },
+    "sources": [
+      {
+        "title": "At 20, Yahoo celebrates and looks ahead (AP via Yahoo News)",
+        "url": "https://www.yahoo.com/news/at-20--yahoo-celebrates-and-looks-ahead-025355178.html"
+      },
+      {
+        "title": "Yahoo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yahoo!"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha",
+    "name": "Yamaha",
+    "kind": "company",
+    "year": 1987,
+    "country": "JP",
+    "patterns": [
+      "person",
+      "renamed"
+    ],
+    "formerly": "Nippon Gakki",
+    "disputed": false,
+    "en": {
+      "meaning": "Founder Torakusu Yamaha's surname.",
+      "origin": "Torakusu Yamaha, a medical-equipment engineer, repaired an American-made reed organ at a Hamamatsu school and went on to build organs himself; he set up Yamaha Organ Works in 1889 and Nippon Gakki (Japan Musical Instruments) in 1897. Yamaha was the instruments' brand from the start, and in 1987 Nippon Gakki took the brand as its company name, Yamaha Corporation."
+    },
+    "ja": {
+      "meaning": "創業者・山葉寅楠の姓",
+      "origin": "医療機械の技師だった山葉寅楠が、浜松の小学校にあった米国製オルガンの修理を頼まれて成功し、オルガン製作を始めた。1889年に合資会社山葉風琴製造所、1897年に日本楽器製造を設立した。製品にはYAMAHAの商標が使われ続け、1987年に社名も日本楽器製造からヤマハに変えた。"
+    },
+    "sources": [
+      {
+        "title": "ヤマハ (コトバンク)",
+        "url": "https://kotobank.jp/word/%E3%82%84%E3%81%BE%E3%81%AF-1602844"
+      }
+    ]
+  },
+  {
+    "slug": "yaml",
+    "name": "YAML",
+    "kind": "language",
+    "year": 2001,
+    "country": "US",
+    "patterns": [
+      "recursive",
+      "acronym",
+      "renamed"
+    ],
+    "formerly": "Yet Another Markup Language",
+    "disputed": false,
+    "en": {
+      "meaning": "YAML Ain't Markup Language (was Yet Another Markup Language)",
+      "origin": "Clark Evans proposed YAML in 2001 and designed it with Ingy döt Net and Oren Ben-Kiki. It first stood for \"Yet Another Markup Language\", a joke about the many markup languages of the time. Between December 2001 and April 2002 it was recast as the recursive acronym \"YAML Ain't Markup Language\" to stress that it is a data serialization format, not document markup."
+    },
+    "ja": {
+      "meaning": "再帰的頭字語 YAML Ain't Markup Language",
+      "origin": "Clark Evans が2001年に提案し、Ingy döt Net、Oren Ben-Kiki と設計した。最初はマークアップ言語の乱立を皮肉った「Yet Another Markup Language」の略だった。2001年12月から2002年4月の間に、文書マークアップではなくデータ直列化の形式だと示すため再帰的頭字語「YAML Ain't Markup Language」に変えた。"
+    },
+    "sources": [
+      {
+        "title": "YAML - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YAML"
+      },
+      {
+        "title": "YAML Ain't Markup Language (YAML) revision 1.2.2",
+        "url": "https://yaml.org/spec/1.2.2/"
+      }
+    ]
+  },
+  {
+    "slug": "youtube",
+    "name": "YouTube",
+    "kind": "service",
+    "year": 2005,
+    "country": "US",
+    "patterns": [
+      "blend",
+      "descriptive"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "\"You\" plus \"tube\", old slang for television.",
+      "origin": "YouTube was founded in February 2005 by former PayPal employees Chad Hurley, Steve Chen and Jawed Karim, who registered youtube.com that month. The name joins \"you\" (videos made by users) with \"tube\", slang for a cathode-ray-tube TV set. Logo histories credit Hurley, a designer, with the name and the TV-screen logo, but no founder interview confirming who coined it was found."
+    },
+    "ja": {
+      "meaning": "「You(あなた)」+テレビの俗称「tube」",
+      "origin": "2005年2月、PayPal出身の Chad Hurley、Steve Chen、Jawed Karim が創業し、同月に youtube.com を登録した。利用者自身が作る動画を表す「You」と、ブラウン管テレビの俗称「tube」を組み合わせた名前である。デザイナーだった Hurley が名前とテレビ画面型のロゴを考えたとされるが、本人の証言による裏付けは見つからなかった。"
+    },
+    "sources": [
+      {
+        "title": "YouTube - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube"
+      },
+      {
+        "title": "YouTube Logo, symbol, meaning, history, PNG, brand",
+        "url": "https://logos-world.net/youtube-logo/"
+      }
+    ]
+  },
+  {
+    "slug": "zoom",
+    "name": "Zoom",
+    "kind": "service",
+    "year": 2011,
+    "country": "US",
+    "patterns": [
+      "fiction",
+      "renamed"
+    ],
+    "formerly": "Saasbee",
+    "disputed": false,
+    "en": {
+      "meaning": "Taken from the children's picture book Zoom City.",
+      "origin": "Eric Yuan left Cisco in April 2011 and founded the company as Saasbee, Inc.; it became Zoom in May 2012. Early advisor and investor Jim Scheinman says he persuaded Yuan to change the name. Scheinman had saved \"Zoom\" for years from Thacher Hurd's picture book Zoom City, which he read to his children, and thought it suited a fast product that connects people visually."
+    },
+    "ja": {
+      "meaning": "絵本『Zoom City』から取った名前",
+      "origin": "Eric Yuan が2011年4月に Cisco を辞めて Saasbee という社名で創業し、2012年5月に Zoom へ改称した。改名を説得したのは初期の助言者で投資家の Jim Scheinman である。Scheinman は子どもに読み聞かせていた Thacher Hurd の絵本『Zoom City』からこの名前を取り、何年も温めていた。人を映像でつなぎ、速く動く製品に合うと考えたという。"
+    },
+    "sources": [
+      {
+        "title": "Where did Zoom come from? - Maven Ventures",
+        "url": "https://blog.mavenventures.com/blog/where-did-zoom-come-from/"
+      },
+      {
+        "title": "Zoom Communications - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zoom_Communications"
+      }
+    ]
+  },
+  {
+    "slug": "zsh",
+    "name": "Zsh",
+    "kind": "oss",
+    "year": 1990,
+    "country": "US",
+    "patterns": [
+      "person"
+    ],
+    "disputed": false,
+    "en": {
+      "meaning": "Login name \"zsh\" of Princeton TA Zhong Shao",
+      "origin": "Paul Falstad wrote the first Zsh in 1990 as a student at Princeton University. He took the name from the login of Zhong Shao, then a teaching assistant there, thinking \"zsh\" was a good name for a shell. Shao later became a professor at Yale."
+    },
+    "ja": {
+      "meaning": "Princeton の TA、Zhong Shao のログイン名",
+      "origin": "Paul Falstad が Princeton 大学の学生だった1990年に最初の版を書いた。当時ティーチング・アシスタントだった Zhong Shao(のち Yale 大学教授)のログイン名「zsh」がシェルの名前にちょうどいいと考えて借りた。"
+    },
+    "sources": [
+      {
+        "title": "Z shell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Z_shell"
+      },
+      {
+        "title": "Re: ZSH History - Zsh Mailing List Archive",
+        "url": "https://www.zsh.org/mla/users/2005/msg00951.html"
+      }
+    ]
+  }
+]

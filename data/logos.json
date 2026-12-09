@@ -1,0 +1,749 @@
+{
+  "ada": {
+    "file": "ada.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "adidas": {
+    "file": "adidas.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "adobe": {
+    "file": "adobe.png",
+    "source": "thebirthofwebsites"
+  },
+  "airbnb": {
+    "file": "airbnb.svg",
+    "source": "simple-icons",
+    "hex": "#FF5A5F"
+  },
+  "alphabet": {
+    "file": "alphabet.svg",
+    "source": "manual"
+  },
+  "amazon": {
+    "file": "amazon.png",
+    "source": "thebirthofwebsites"
+  },
+  "amd": {
+    "file": "amd.svg",
+    "source": "simple-icons",
+    "hex": "#ED1C24"
+  },
+  "android": {
+    "file": "android.svg",
+    "source": "simple-icons",
+    "hex": "#3DDC84"
+  },
+  "ansible": {
+    "file": "ansible.svg",
+    "source": "simple-icons",
+    "hex": "#EE0000"
+  },
+  "anthropic": {
+    "file": "anthropic.svg",
+    "source": "simple-icons",
+    "hex": "#191919"
+  },
+  "apache-cassandra": {
+    "file": "apache-cassandra.svg",
+    "source": "simple-icons",
+    "hex": "#1287B1"
+  },
+  "apache-hadoop": {
+    "file": "apache-hadoop.svg",
+    "source": "simple-icons",
+    "hex": "#66CCFF"
+  },
+  "apache-http-server": {
+    "file": "apache-http-server.svg",
+    "source": "simple-icons",
+    "hex": "#D22128"
+  },
+  "apache-kafka": {
+    "file": "apache-kafka.svg",
+    "source": "simple-icons",
+    "hex": "#231F20"
+  },
+  "apple": {
+    "file": "apple.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "argo": {
+    "file": "argo.svg",
+    "source": "simple-icons",
+    "hex": "#EF7B4D"
+  },
+  "asics": {
+    "file": "asics.svg",
+    "source": "manual"
+  },
+  "atari": {
+    "file": "atari.svg",
+    "source": "simple-icons",
+    "hex": "#E4202E"
+  },
+  "audi": {
+    "file": "audi.svg",
+    "source": "simple-icons",
+    "hex": "#BB0A30"
+  },
+  "bash": {
+    "file": "bash.svg",
+    "source": "simple-icons",
+    "hex": "#4EAA25"
+  },
+  "bluetooth": {
+    "file": "bluetooth.svg",
+    "source": "simple-icons",
+    "hex": "#0082FC"
+  },
+  "bridgestone": {
+    "file": "bridgestone.svg",
+    "source": "manual"
+  },
+  "bun": {
+    "file": "bun.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "calpis": {
+    "file": "calpis.svg",
+    "source": "manual"
+  },
+  "canon": {
+    "file": "canon.svg",
+    "source": "manual"
+  },
+  "capcom": {
+    "file": "capcom.svg",
+    "source": "manual"
+  },
+  "chatgpt": {
+    "file": "chatgpt.svg",
+    "source": "thebirthofwebsites"
+  },
+  "chromium": {
+    "file": "chromium.svg",
+    "source": "thebirthofwebsites"
+  },
+  "cisco": {
+    "file": "cisco.svg",
+    "source": "simple-icons",
+    "hex": "#1BA0D7"
+  },
+  "claude": {
+    "file": "claude.svg",
+    "source": "simple-icons",
+    "hex": "#D97757"
+  },
+  "cloudflare": {
+    "file": "cloudflare.svg",
+    "source": "simple-icons",
+    "hex": "#F38020"
+  },
+  "cookpad": {
+    "file": "cookpad.svg",
+    "source": "manual"
+  },
+  "curl": {
+    "file": "curl.svg",
+    "source": "simple-icons",
+    "hex": "#073551"
+  },
+  "debian": {
+    "file": "debian.svg",
+    "source": "simple-icons",
+    "hex": "#A81D33"
+  },
+  "deepl": {
+    "file": "deepl.svg",
+    "source": "simple-icons",
+    "hex": "#0F2B46"
+  },
+  "deno": {
+    "file": "deno.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "discord": {
+    "file": "discord.svg",
+    "source": "simple-icons",
+    "hex": "#5865F2"
+  },
+  "docker": {
+    "file": "docker.svg",
+    "source": "simple-icons",
+    "hex": "#6172FF"
+  },
+  "dropbox": {
+    "file": "dropbox.svg",
+    "source": "simple-icons",
+    "hex": "#0061FF"
+  },
+  "duolingo": {
+    "file": "duolingo.svg",
+    "source": "simple-icons",
+    "hex": "#58CC02"
+  },
+  "ebay": {
+    "file": "ebay.svg",
+    "source": "simple-icons",
+    "hex": "#E53238"
+  },
+  "emacs": {
+    "file": "emacs.svg",
+    "source": "simple-icons",
+    "hex": "#7F5AB6"
+  },
+  "envoy": {
+    "file": "envoy.svg",
+    "source": "thebirthofwebsites"
+  },
+  "figma": {
+    "file": "figma.svg",
+    "source": "simple-icons",
+    "hex": "#F24E1E"
+  },
+  "firefox": {
+    "file": "firefox.svg",
+    "source": "simple-icons",
+    "hex": "#FF7139"
+  },
+  "fujitsu": {
+    "file": "fujitsu.svg",
+    "source": "simple-icons",
+    "hex": "#FF0000"
+  },
+  "gemini": {
+    "file": "gemini.svg",
+    "source": "simple-icons",
+    "hex": "#8E75B2"
+  },
+  "git": {
+    "file": "git.svg",
+    "source": "simple-icons",
+    "hex": "#F03C2E"
+  },
+  "gnome": {
+    "file": "gnome.svg",
+    "source": "simple-icons",
+    "hex": "#4A86CF"
+  },
+  "gnu": {
+    "file": "gnu.svg",
+    "source": "simple-icons",
+    "hex": "#A42E2B"
+  },
+  "go": {
+    "file": "go.svg",
+    "source": "simple-icons",
+    "hex": "#00ADD8"
+  },
+  "google": {
+    "file": "google.svg",
+    "source": "simple-icons",
+    "hex": "#4285F4"
+  },
+  "haagen-dazs": {
+    "file": "haagen-dazs.svg",
+    "source": "manual"
+  },
+  "haribo": {
+    "file": "haribo.svg",
+    "source": "manual"
+  },
+  "haskell": {
+    "file": "haskell.svg",
+    "source": "simple-icons",
+    "hex": "#5D4F85"
+  },
+  "helm": {
+    "file": "helm.svg",
+    "source": "simple-icons",
+    "hex": "#0F1689"
+  },
+  "hitachi": {
+    "file": "hitachi.svg",
+    "source": "simple-icons",
+    "hex": "#E60027"
+  },
+  "honda": {
+    "file": "honda.svg",
+    "source": "simple-icons",
+    "hex": "#E40521"
+  },
+  "huawei": {
+    "file": "huawei.svg",
+    "source": "simple-icons",
+    "hex": "#FF0000"
+  },
+  "hugging-face": {
+    "file": "hugging-face.svg",
+    "source": "simple-icons",
+    "hex": null
+  },
+  "hulu": {
+    "file": "hulu.svg",
+    "source": "thebirthofwebsites"
+  },
+  "ibm": {
+    "file": "ibm.svg",
+    "source": "thebirthofwebsites"
+  },
+  "ikea": {
+    "file": "ikea.svg",
+    "source": "simple-icons",
+    "hex": "#0058A3"
+  },
+  "instagram": {
+    "file": "instagram.svg",
+    "source": "simple-icons",
+    "hex": "#FF0069"
+  },
+  "intel": {
+    "file": "intel.svg",
+    "source": "simple-icons",
+    "hex": "#0071C5"
+  },
+  "istio": {
+    "file": "istio.svg",
+    "source": "simple-icons",
+    "hex": "#466BB0"
+  },
+  "java": {
+    "file": "java.svg",
+    "source": "thebirthofwebsites"
+  },
+  "javascript": {
+    "file": "javascript.svg",
+    "source": "simple-icons",
+    "hex": null
+  },
+  "jenkins": {
+    "file": "jenkins.svg",
+    "source": "simple-icons",
+    "hex": "#D24939"
+  },
+  "kodak": {
+    "file": "kodak.svg",
+    "source": "simple-icons",
+    "hex": "#ED0000"
+  },
+  "konami": {
+    "file": "konami.svg",
+    "source": "simple-icons",
+    "hex": "#B60014"
+  },
+  "kotlin": {
+    "file": "kotlin.svg",
+    "source": "simple-icons",
+    "hex": "#7F52FF"
+  },
+  "kubernetes": {
+    "file": "kubernetes.svg",
+    "source": "simple-icons",
+    "hex": "#326CE5"
+  },
+  "lego": {
+    "file": "lego.svg",
+    "source": "manual"
+  },
+  "lenovo": {
+    "file": "lenovo.svg",
+    "source": "simple-icons",
+    "hex": "#E2231A"
+  },
+  "line": {
+    "file": "line.svg",
+    "source": "simple-icons",
+    "hex": "#00C300"
+  },
+  "linux": {
+    "file": "linux.svg",
+    "source": "simple-icons",
+    "hex": null
+  },
+  "lisp": {
+    "file": "lisp.png",
+    "source": "thebirthofwebsites"
+  },
+  "llama": {
+    "file": "llama.svg",
+    "source": "simple-icons",
+    "hex": "#0467DF"
+  },
+  "mariadb": {
+    "file": "mariadb.svg",
+    "source": "simple-icons",
+    "hex": "#003545"
+  },
+  "mastodon": {
+    "file": "mastodon.svg",
+    "source": "simple-icons",
+    "hex": "#6364FF"
+  },
+  "mazda": {
+    "file": "mazda.svg",
+    "source": "simple-icons",
+    "hex": "#101010"
+  },
+  "mercari": {
+    "file": "mercari.png",
+    "source": "thebirthofwebsites"
+  },
+  "meta": {
+    "file": "meta.svg",
+    "source": "simple-icons",
+    "hex": "#0467DF"
+  },
+  "microsoft": {
+    "file": "microsoft.png",
+    "source": "thebirthofwebsites"
+  },
+  "mistral-ai": {
+    "file": "mistral-ai.svg",
+    "source": "simple-icons",
+    "hex": "#FA520F"
+  },
+  "mozilla": {
+    "file": "mozilla.svg",
+    "source": "simple-icons",
+    "hex": "#161616"
+  },
+  "muji": {
+    "file": "muji.svg",
+    "source": "manual"
+  },
+  "mysql": {
+    "file": "mysql.svg",
+    "source": "simple-icons",
+    "hex": "#4479A1"
+  },
+  "nec": {
+    "file": "nec.svg",
+    "source": "simple-icons",
+    "hex": "#1414A0"
+  },
+  "netflix": {
+    "file": "netflix.svg",
+    "source": "simple-icons",
+    "hex": "#E50914"
+  },
+  "nginx": {
+    "file": "nginx.svg",
+    "source": "simple-icons",
+    "hex": "#009639"
+  },
+  "niconico": {
+    "file": "niconico.svg",
+    "source": "simple-icons",
+    "hex": "#231815"
+  },
+  "nike": {
+    "file": "nike.svg",
+    "source": "simple-icons",
+    "hex": "#111111"
+  },
+  "nintendo": {
+    "file": "nintendo.svg",
+    "source": "thebirthofwebsites"
+  },
+  "notion": {
+    "file": "notion.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "nvidia": {
+    "file": "nvidia.svg",
+    "source": "simple-icons",
+    "hex": "#76B900"
+  },
+  "openai": {
+    "file": "openai.svg",
+    "source": "thebirthofwebsites"
+  },
+  "oracle": {
+    "file": "oracle.svg",
+    "source": "thebirthofwebsites"
+  },
+  "panasonic": {
+    "file": "panasonic.svg",
+    "source": "simple-icons",
+    "hex": "#0049AB"
+  },
+  "paypal": {
+    "file": "paypal.svg",
+    "source": "simple-icons",
+    "hex": "#002991"
+  },
+  "perl": {
+    "file": "perl.svg",
+    "source": "simple-icons",
+    "hex": "#0073A1"
+  },
+  "perplexity": {
+    "file": "perplexity.svg",
+    "source": "simple-icons",
+    "hex": "#1FB8CD"
+  },
+  "php": {
+    "file": "php.svg",
+    "source": "simple-icons",
+    "hex": "#777BB4"
+  },
+  "pinterest": {
+    "file": "pinterest.svg",
+    "source": "simple-icons",
+    "hex": "#BD081C"
+  },
+  "postgresql": {
+    "file": "postgresql.svg",
+    "source": "simple-icons",
+    "hex": "#4169E1"
+  },
+  "prometheus": {
+    "file": "prometheus.svg",
+    "source": "simple-icons",
+    "hex": "#E6522C"
+  },
+  "python": {
+    "file": "python.svg",
+    "source": "simple-icons",
+    "hex": "#3776AB"
+  },
+  "qualcomm": {
+    "file": "qualcomm.svg",
+    "source": "simple-icons",
+    "hex": "#3253DC"
+  },
+  "rakuten": {
+    "file": "rakuten.svg",
+    "source": "simple-icons",
+    "hex": "#BF0000"
+  },
+  "reddit": {
+    "file": "reddit.svg",
+    "source": "simple-icons",
+    "hex": "#FF4500"
+  },
+  "redis": {
+    "file": "redis.svg",
+    "source": "simple-icons",
+    "hex": "#FF4438"
+  },
+  "ruby": {
+    "file": "ruby.svg",
+    "source": "simple-icons",
+    "hex": "#CC342D"
+  },
+  "rust": {
+    "file": "rust.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "samsung": {
+    "file": "samsung.svg",
+    "source": "simple-icons",
+    "hex": "#1428A0"
+  },
+  "sega": {
+    "file": "sega.svg",
+    "source": "simple-icons",
+    "hex": "#0089CF"
+  },
+  "sharp": {
+    "file": "sharp.svg",
+    "source": "simple-icons",
+    "hex": "#99CC00"
+  },
+  "shopify": {
+    "file": "shopify.svg",
+    "source": "simple-icons",
+    "hex": "#7AB55C"
+  },
+  "signal": {
+    "file": "signal.svg",
+    "source": "simple-icons",
+    "hex": "#3B45FD"
+  },
+  "skype": {
+    "file": "skype.svg",
+    "source": "thebirthofwebsites"
+  },
+  "slack": {
+    "file": "slack.svg",
+    "source": "thebirthofwebsites"
+  },
+  "softbank": {
+    "file": "softbank.svg",
+    "source": "thebirthofwebsites"
+  },
+  "sony": {
+    "file": "sony.svg",
+    "source": "simple-icons",
+    "hex": null
+  },
+  "spotify": {
+    "file": "spotify.svg",
+    "source": "simple-icons",
+    "hex": "#1ED760"
+  },
+  "sqlite": {
+    "file": "sqlite.svg",
+    "source": "simple-icons",
+    "hex": "#003B57"
+  },
+  "square-enix": {
+    "file": "square-enix.svg",
+    "source": "simple-icons",
+    "hex": "#ED1C24"
+  },
+  "starbucks": {
+    "file": "starbucks.svg",
+    "source": "simple-icons",
+    "hex": "#006241"
+  },
+  "stripe": {
+    "file": "stripe.svg",
+    "source": "simple-icons",
+    "hex": "#635BFF"
+  },
+  "subaru": {
+    "file": "subaru.svg",
+    "source": "simple-icons",
+    "hex": "#013C74"
+  },
+  "swift": {
+    "file": "swift.svg",
+    "source": "simple-icons",
+    "hex": "#F05138"
+  },
+  "telegram": {
+    "file": "telegram.svg",
+    "source": "simple-icons",
+    "hex": "#26A5E4"
+  },
+  "terraform": {
+    "file": "terraform.svg",
+    "source": "simple-icons",
+    "hex": "#844FBA"
+  },
+  "tesla": {
+    "file": "tesla.svg",
+    "source": "simple-icons",
+    "hex": "#CC0000"
+  },
+  "tor": {
+    "file": "tor.svg",
+    "source": "simple-icons",
+    "hex": "#7D4698"
+  },
+  "toshiba": {
+    "file": "toshiba.svg",
+    "source": "simple-icons",
+    "hex": "#FF0000"
+  },
+  "toyota": {
+    "file": "toyota.svg",
+    "source": "simple-icons",
+    "hex": "#EB0A1E"
+  },
+  "twitch": {
+    "file": "twitch.svg",
+    "source": "simple-icons",
+    "hex": "#9146FF"
+  },
+  "twitter": {
+    "file": "twitter.png",
+    "source": "thebirthofwebsites"
+  },
+  "typescript": {
+    "file": "typescript.svg",
+    "source": "simple-icons",
+    "hex": "#3178C6"
+  },
+  "uber": {
+    "file": "uber.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "ubuntu": {
+    "file": "ubuntu.svg",
+    "source": "simple-icons",
+    "hex": "#E95420"
+  },
+  "uniqlo": {
+    "file": "uniqlo.svg",
+    "source": "simple-icons",
+    "hex": "#FF0000"
+  },
+  "unix": {
+    "file": "unix.svg",
+    "source": "thebirthofwebsites"
+  },
+  "vim": {
+    "file": "vim.svg",
+    "source": "simple-icons",
+    "hex": "#019733"
+  },
+  "volvo": {
+    "file": "volvo.svg",
+    "source": "simple-icons",
+    "hex": "#003057"
+  },
+  "vue-js": {
+    "file": "vue-js.svg",
+    "source": "simple-icons",
+    "hex": "#4FC08D"
+  },
+  "wi-fi": {
+    "file": "wi-fi.svg",
+    "source": "manual"
+  },
+  "wikipedia": {
+    "file": "wikipedia.svg",
+    "source": "simple-icons",
+    "hex": "#000000"
+  },
+  "wine": {
+    "file": "wine.svg",
+    "source": "simple-icons",
+    "hex": "#800000"
+  },
+  "xerox": {
+    "file": "xerox.svg",
+    "source": "thebirthofwebsites"
+  },
+  "yahoo": {
+    "file": "yahoo.png",
+    "source": "thebirthofwebsites"
+  },
+  "yamaha": {
+    "file": "yamaha.svg",
+    "source": "simple-icons",
+    "hex": "#4B1E78"
+  },
+  "yaml": {
+    "file": "yaml.svg",
+    "source": "simple-icons",
+    "hex": "#CB171E"
+  },
+  "youtube": {
+    "file": "youtube.svg",
+    "source": "simple-icons",
+    "hex": "#FF0000"
+  },
+  "zoom": {
+    "file": "zoom.svg",
+    "source": "simple-icons",
+    "hex": "#0B5CFF"
+  },
+  "zsh": {
+    "file": "zsh.svg",
+    "source": "simple-icons",
+    "hex": "#F15A24"
+  }
+}
