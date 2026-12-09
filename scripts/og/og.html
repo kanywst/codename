@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- Source of public/og.png. Serve the repo root over http, open /scripts/og/og.html at 1200x630 and screenshot. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(/node_modules/@fontsource-variable/mona-sans/files/mona-sans-latin-wdth-normal.woff2);font-weight:200 900;font-stretch:75% 125%}
+@font-face{font-family:N;src:url(/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-opsz-italic.woff2);font-style:italic;font-weight:200 800}
+@font-face{font-family:Mo;src:url(/node_modules/@fontsource-variable/martian-mono/files/martian-mono-latin-wdth-normal.woff2);font-weight:100 800;font-stretch:75% 112.5%}
+body{margin:0;width:1200px;height:630px;background:#ecece6;color:#0f100d;font-family:M;display:grid;grid-template-rows:auto 1fr auto;padding:56px 64px;box-sizing:border-box}
+.top{display:flex;justify-content:space-between;font:400 18px Mo;font-variation-settings:"wdth" 87.5;color:#5c5e56;border-bottom:2px solid #0f100d;padding-bottom:18px}
+.top b{color:#ff4719;font-weight:400}
+h1{margin:0;align-self:center;font-weight:780;font-size:240px;line-height:.85;letter-spacing:-.04em;font-variation-settings:"wdth" 125}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.row div{font-weight:760;font-size:46px;letter-spacing:-.03em;font-variation-settings:"wdth" 100;line-height:1}
+.row i{display:block;font:italic 400 26px N;font-variation-settings:"opsz" 36;letter-spacing:0;color:#5c5e56;margin-top:10px}
+.row i::before{content:"← ";font-style:normal;font-family:M;color:#ff4719}
+</style></head><body>
+<div class="top"><span>Where famous names came from</span><b>161 names / 15 naming rules</b></div>
+<h1>Coined</h1>
+<div class="row"><div>Google<i>googol, misspelled</i></div><div>Linux<i>Linus + Unix</i></div><div>Kubernetes<i>Greek for helmsman</i></div></div>
+</body></html>

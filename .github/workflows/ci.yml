@@ -111,12 +111,12 @@ jobs:
         with:
           name: github-pages
           path: artifact
-      # The site is served under /codename/, so unpack it there and let lychee
+      # The site is served under /coined/, so unpack it there and let lychee
       # resolve root-relative links against the parent.
       - name: Unpack the site under its base path
         run: |
-          mkdir -p site/codename
-          tar -xf artifact/artifact.tar -C site/codename
+          mkdir -p site/coined
+          tar -xf artifact/artifact.tar -C site/coined
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --offline --no-progress --root-dir "${{ github.workspace }}/site" 'site/**/*.html'

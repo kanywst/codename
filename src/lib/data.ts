@@ -58,7 +58,7 @@ export const PATTERNS: Pattern[] = [
 ];
 
 export const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-/** Site-absolute href for a path in a language: href("ja", "/names/google/") -> /codename/ja/names/google/ */
+/** Site-absolute href for a path in a language: href("ja", "/names/google/") -> /coined/ja/names/google/ */
 export function href(lang: Lang, path = "/"): string {
   return `${base}${lang === "ja" ? "/ja" : ""}${path}`;
 }
@@ -96,7 +96,7 @@ export function related(entry: Entry, limit = 6): Entry[] {
     .map(([e]) => e);
 }
 
-export const REPO = "https://github.com/kanywst/codename";
+export const REPO = "https://github.com/kanywst/coined";
 export function reportUrl(kind: "names" | "rules", slug: string, title: string): string {
   const body = `Page: ${title}\nData: data/${kind}.json (slug: ${slug})\n\nWhat is wrong:\n\nSource that shows it:\n`;
   return `${REPO}/issues/new?title=${encodeURIComponent(`Fix: ${title}`)}&body=${encodeURIComponent(body)}`;

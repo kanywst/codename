@@ -1,18 +1,18 @@
-# Codename
+# Coined
 
-[![CI](https://github.com/kanywst/codename/actions/workflows/ci.yml/badge.svg)](https://github.com/kanywst/codename/actions/workflows/ci.yml)
+[![CI](https://github.com/kanywst/coined/actions/workflows/ci.yml/badge.svg)](https://github.com/kanywst/coined/actions/workflows/ci.yml)
 
 Where the names of famous companies, products and open-source projects come from, and the rules behind release codenames.
 
-**[kanywst.github.io/codename](https://kanywst.github.io/codename/)**
+**[kanywst.github.io/coined](https://kanywst.github.io/coined/)**
 
-[![Codename](public/og.png)](https://kanywst.github.io/codename/)
+[![Coined](public/og.png)](https://kanywst.github.io/coined/)
 
 ## Develop
 
 | | |
 | --- | --- |
-| `npm run dev` | dev server at `localhost:4321/codename/` |
+| `npm run dev` | dev server at `localhost:4321/coined/` |
 | `npm run build` | static site into `dist/` |
 | `npm run validate` | check `data/` |
 | `npm run check` | `astro check` |
