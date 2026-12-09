@@ -23,7 +23,6 @@ const fullTitle = title ? `${title} | ${s.siteName}` : `${s.siteName}: ${s.tagli
 const desc = description ?? s.tagline;
 const site = Astro.site?.toString().replace(/\/$/, "") ?? "";
 const url = (l: Lang) => `${site}${href(l, path)}`;
-const other: Lang = lang === "en" ? "ja" : "en";
 const navItems = [
   ["names", "/", s.names],
   ["rules", "/rules/", s.rules],
@@ -110,7 +109,6 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
         <p>{s.footer}</p>
         <nav aria-label="Footer">
           <a href="https://github.com/kanywst/codename">GitHub</a>
-          <a href={href(other, path)} hreflang={other} lang={other}>{other === "ja" ? "日本語" : "English"}</a>
           <button type="button" class="linkish" id="help-open">{s.shortcuts}</button>
         </nav>
       </div>
