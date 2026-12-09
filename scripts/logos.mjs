@@ -45,6 +45,8 @@ const SI = {
   nginx: "nginx",
   "android-desserts": "android",
   bash: "gnubash",
+  nodejs: "nodedotjs",
+  eclipse: "eclipseide",
   emacs: "gnuemacs",
   yamaha: "yamahacorporation",
 };

@@ -193,6 +193,11 @@
     "source": "simple-icons",
     "hex": "#E53238"
   },
+  "eclipse": {
+    "file": "eclipse.svg",
+    "source": "simple-icons",
+    "hex": "#2C2255"
+  },
   "emacs": {
     "file": "emacs.svg",
     "source": "simple-icons",
@@ -366,6 +371,11 @@
     "source": "simple-icons",
     "hex": null
   },
+  "linuxmint": {
+    "file": "linuxmint.svg",
+    "source": "simple-icons",
+    "hex": "#86BE43"
+  },
   "lisp": {
     "file": "lisp.png",
     "source": "thebirthofwebsites"
@@ -451,6 +461,11 @@
     "file": "nintendo.svg",
     "source": "thebirthofwebsites"
   },
+  "nodejs": {
+    "file": "nodejs.svg",
+    "source": "simple-icons",
+    "hex": "#5FA04E"
+  },
   "notion": {
     "file": "notion.svg",
     "source": "simple-icons",
@@ -464,6 +479,11 @@
   "openai": {
     "file": "openai.svg",
     "source": "thebirthofwebsites"
+  },
+  "openstack": {
+    "file": "openstack.svg",
+    "source": "simple-icons",
+    "hex": "#ED1944"
   },
   "oracle": {
     "file": "oracle.svg",
@@ -591,6 +611,11 @@
     "source": "simple-icons",
     "hex": "#1ED760"
   },
+  "spring": {
+    "file": "spring.svg",
+    "source": "simple-icons",
+    "hex": "#6DB33F"
+  },
   "sqlite": {
     "file": "sqlite.svg",
     "source": "simple-icons",
@@ -707,6 +732,10 @@
     "file": "wikipedia.svg",
     "source": "simple-icons",
     "hex": "#000000"
+  },
+  "windows": {
+    "file": "windows.svg",
+    "source": "thebirthofwebsites"
   },
   "wine": {
     "file": "wine.svg",
