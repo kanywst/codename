@@ -540,13 +540,13 @@
     "status": "active",
     "en": {
       "title": "Intel's map codenames",
-      "rule": "Chip projects are codenamed after real places such as towns, rivers, lakes and mountains, most of them findable on a map of the United States; recent Core generations are almost all \"... Lake\".",
-      "story": "Nehalem is a river in Oregon, Haswell a town in Colorado and Broadwell a city in Illinois; Kaby Lake is short for Kabinakagami Lake in Ontario, so not every name is American. Sandy Bridge was first called Gesher and renamed to fit the map rule. Since Skylake, almost every client generation has been a lake."
+      "rule": "Chip projects are codenamed after existing places in North America such as towns, rivers, lakes and mountains, names picked mainly to pass legal review; recent Core generations are almost all \"... Lake\".",
+      "story": "Nehalem is a river in Oregon, Haswell a town in Colorado and Broadwell a city in Illinois; Kaby Lake is short for Kabinakagami Lake in Ontario. Sandy Bridge is Intel's noted exception: Israeli planner Arie Harsat first called it Gesher, Hebrew for bridge, and after an analyst pointed out that Gesher was also a former Israeli political party it became 'Sandy' plus the English word. For the next chip he looked for an American place and found Ivy Bridge. Since Skylake, almost every client generation has been a lake."
     },
     "ja": {
       "title": "Intel の地名コードネーム",
-      "rule": "チップの開発プロジェクトには町・川・湖・山など実在の地名を付け、多くは米国の地図で見つかる。最近の Core 世代はほぼ「... Lake」だ。",
-      "story": "Nehalem は Oregon の川、Haswell は Colorado の町、Broadwell は Illinois の市である。Kaby Lake は Ontario の Kabinakagami Lake を縮めた名前で、すべてが米国の地名というわけではない。Sandy Bridge は最初 Gesher と呼ばれていたが、地図のルールに合わせて改名された。Skylake 以降、クライアント向けの世代はほとんどが湖の名前だ。"
+      "rule": "チップの開発プロジェクトには北米に実在する町・川・湖・山などの地名を付け、主に法務審査を通りやすい名前を選ぶ。最近の Core 世代はほぼ「... Lake」だ。",
+      "story": "Nehalem は Oregon の川、Haswell は Colorado の町、Broadwell は Illinois の市である。Kaby Lake は Ontario の Kabinakagami Lake を縮めた名前だ。Sandy Bridge は Intel 自身が認める例外で、イスラエルの企画担当 Arie Harsat が最初にヘブライ語で橋を意味する Gesher と名付けたが、同名の政党がかつてイスラエルにあったとアナリストに指摘され、「Sandy」に英訳の Bridge を付けた名に変えた。次のチップでは米国の地名を探して Ivy Bridge を選んだ。Skylake 以降、クライアント向けの世代はほとんどが湖の名前だ。"
     },
     "examples": [
       {
@@ -616,12 +616,16 @@
     ],
     "sources": [
       {
-        "title": "List of Intel codenames - Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/List_of_Intel_codenames"
+        "title": "It's A Tough Job: Finding Codenames For Intel Chips (Intel Free Press, via Silicon Valley Watcher)",
+        "url": "https://www.siliconvalleywatcher.com/its-a-tough-job-finding-codenames-for-intel-chips/"
       },
       {
-        "title": "List of Intel CPU microarchitectures - Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures"
+        "title": "How Intel Selected The Ivy Bridge Codename - HardwareZone",
+        "url": "https://www.hardwarezone.com.sg/tech-news-how-intel-selected-ivy-bridge-codename"
+      },
+      {
+        "title": "List of Intel codenames - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Intel_codenames"
       }
     ]
   },
@@ -1177,12 +1181,12 @@
     "en": {
       "title": "Eclipse's astronomical release trains",
       "rule": "The yearly simultaneous release got an alphabetical codename, first moons of Jupiter, then astronomy, then chemical elements.",
-      "story": "Callisto, Europa and Ganymede were moons of Jupiter, after which the names drifted to the sun and astronomy (Helios, Kepler, Luna, Mars) and then to elements (Neon, Oxygen). Photon in 2018 was the last; with version 4.9 the alphabetic scheme was abandoned and releases are named by date, starting with 2018-09."
+      "story": "Callisto, Europa and Ganymede were moons of Jupiter, after which the names drifted to the sun and astronomy (Helios, Kepler, Luna, Mars) and then to elements (Neon, Oxygen). Photon, in June 2018, was the last named release. The next one, 2018-09 (Eclipse 4.9), was the first quarterly simultaneous release, and releases have been named by date ever since."
     },
     "ja": {
       "title": "Eclipse の天文系リリース名",
       "rule": "毎年の同時リリースにアルファベット順のコードネームを付け、最初は木星の衛星、次に天文、さらに化学元素へ移った。",
-      "story": "Callisto、Europa、Ganymede は木星の衛星で、その後は太陽や天文 (Helios、Kepler、Luna、Mars)、さらに元素 (Neon、Oxygen) へと移った。2018 年の Photon が最後で、バージョン 4.9 からはアルファベット方式をやめ、2018-09 のような日付で呼ぶようになった。"
+      "story": "Callisto、Europa、Ganymede は木星の衛星で、その後は太陽や天文 (Helios、Kepler、Luna、Mars)、さらに元素 (Neon、Oxygen) へと移った。2018 年 6 月の Photon が最後の名前付きリリースである。次の 2018-09 (Eclipse 4.9) が初の四半期ごとの同時リリースで、以後は日付で呼ぶようになった。"
     },
     "examples": [
       {
@@ -1239,6 +1243,14 @@
       }
     ],
     "sources": [
+      {
+        "title": "Eclipse IDE Simultaneous Release - Eclipse Foundation",
+        "url": "https://projects.eclipse.org/releases"
+      },
+      {
+        "title": "Eclipse 4.9 - New and Noteworthy",
+        "url": "https://eclipse.dev/eclipse/news/4.9/"
+      },
       {
         "title": "Eclipse (software) - Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eclipse_(software)"
