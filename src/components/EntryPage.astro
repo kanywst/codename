@@ -1,6 +1,6 @@
 ---
 import Logo from "./Logo.astro";
-import { entries, href, countryName, decade, related, reportUrl, fileNo, wdthFor, type Entry, type Lang } from "../lib/data";
+import { entries, href, countryName, decade, related, reportUrl, fileNo, type Entry, type Lang } from "../lib/data";
 import { t, KIND_LABEL, PATTERN } from "../lib/i18n";
 
 interface Props { entry: Entry; lang: Lang }
@@ -71,7 +71,7 @@ const filter = (k: string, v: string | number) => `${href(lang, "/")}?${k}=${enc
             <a href={href(lang, `/names/${r.slug}/`)}>
               <Logo id={r.slug} name={r.name} size="2.75rem" />
               <span class="r-body">
-                <span class="stamp r-name" style={`--wdth:${wdthFor(r.name)}`}>{r.name}</span>
+                <span class="stamp r-name">{r.name}</span>
                 <span class="r-meaning">{r[lang].meaning}</span>
               </span>
             </a>
@@ -82,8 +82,8 @@ const filter = (k: string, v: string | number) => `${href(lang, "/")}?${k}=${enc
   )}
 
   <nav class="pager" aria-label={lang === "ja" ? "前後の名前" : "Previous and next name"}>
-    <a href={href(lang, `/names/${prev.slug}/`)} rel="prev"><span class="label">{s.prev}</span><span class="stamp p-name" style={`--wdth:${wdthFor(prev.name)}`}>{prev.name}</span></a>
-    <a href={href(lang, `/names/${next.slug}/`)} rel="next" class="next"><span class="label">{s.next}</span><span class="stamp p-name" style={`--wdth:${wdthFor(next.name)}`}>{next.name}</span></a>
+    <a href={href(lang, `/names/${prev.slug}/`)} rel="prev"><span class="label">{s.prev}</span><span class="stamp p-name">{prev.name}</span></a>
+    <a href={href(lang, `/names/${next.slug}/`)} rel="next" class="next"><span class="label">{s.next}</span><span class="stamp p-name">{next.name}</span></a>
   </nav>
 </article>
 
@@ -114,7 +114,7 @@ const filter = (k: string, v: string | number) => `${href(lang, "/")}?${k}=${enc
   .facts dd { margin: 0; font-size: 1.05rem; font-weight: 550; }
   .patterns { display: flex; flex-wrap: wrap; gap: 0.35rem; font-weight: 400 !important; }
   .body { max-width: var(--measure); }
-  .origin { font-size: 1.2rem; line-height: 1.65; margin: 0 0 3rem; }
+  .origin { font-family: var(--serif); font-size: 1.25rem; line-height: 1.6; margin: 0 0 3rem; }
   :global(:lang(ja)) .origin { font-size: 1.06rem; line-height: 2; }
   .disputed { display: flex; gap: 0.75rem; align-items: baseline; color: var(--ink-2); font-size: 0.92rem; margin: 0 0 1.5rem; }
   .disputed .flag { flex: none; }
@@ -130,7 +130,7 @@ const filter = (k: string, v: string | number) => `${href(lang, "/")}?${k}=${enc
   }
 
   .related { margin-top: 5rem; }
-  .related h2 { font-size: clamp(1.8rem, 4vw, 2.75rem); line-height: 1; font-weight: 780; letter-spacing: -0.03em; font-variation-settings: "wdth" 112; padding-bottom: 1rem; border-bottom: 1px solid var(--ink); }
+  .related h2 { font-size: clamp(1.8rem, 4vw, 2.75rem); line-height: 1; font-weight: 600; letter-spacing: -0.03em; padding-bottom: 1rem; border-bottom: 1px solid var(--ink); }
   :global(:lang(ja)) .related h2 { line-height: 1.2; }
   .related ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); column-gap: 1.5rem; }
   .related a { display: flex; gap: 0.9rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; }

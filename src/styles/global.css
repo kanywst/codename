@@ -1,6 +1,6 @@
 /* Codename: cool file-room grey, carbon ink, one signal orange.
-   Names are set in Mona Sans and stretched (wdth) to fill their slot, like a stamped name.
-   The serif italic is reserved for the etymon line, the way dictionaries set word origins. */
+   Names and headings are set in Source Serif 4, whose optical-size axis turns into a
+   sharp display cut at large sizes; Schibsted Grotesk carries the interface. */
 
 :root {
   --bg: #ecece6;
@@ -13,9 +13,9 @@
   --accent: #ff4719;
   --accent-ink: #0f100d;
   --redact: #0f100d;
-  --sans: "Mona Sans Variable", "Helvetica Neue", Arial, system-ui, sans-serif;
-  --serif: "Newsreader Variable", Georgia, "Times New Roman", serif;
-  --mono: "Martian Mono Variable", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --sans: "Schibsted Grotesk Variable", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --serif: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
+  --mono: var(--sans);
   --measure: 66ch;
   --gutter: clamp(1rem, 3vw, 2rem);
   color-scheme: light;
@@ -34,8 +34,8 @@
   color-scheme: dark;
 }
 :lang(ja) {
-  --sans: "Mona Sans Variable", "Noto Sans JP Variable", "Hiragino Sans", system-ui, sans-serif;
-  --serif: "Newsreader Variable", "Zen Old Mincho", "Hiragino Mincho ProN", serif;
+  --sans: "Schibsted Grotesk Variable", "Noto Sans JP Variable", "Hiragino Sans", system-ui, sans-serif;
+  --serif: "Source Serif 4 Variable", "Noto Serif JP Variable", "Hiragino Mincho ProN", serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -47,7 +47,6 @@ body {
   background: var(--bg);
   color: var(--ink);
   font: 400 17px/1.6 var(--sans);
-  font-variation-settings: "wdth" 100;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -58,9 +57,9 @@ a:hover { text-decoration-color: currentColor; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
 img, svg { display: block; }
 button, input, select { font: inherit; color: inherit; letter-spacing: inherit; }
-h1, h2, h3 { margin: 0; font-weight: 700; }
+h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-optical-sizing: auto; }
 :lang(ja) :is(h1, h2, h3) { font-feature-settings: "palt"; letter-spacing: 0; }
-.num { font: 400 0.72rem/1 var(--mono); font-variation-settings: "wdth" 87.5; letter-spacing: 0; color: var(--ink-3); font-feature-settings: "tnum"; }
+.num { font: 450 0.74rem/1 var(--mono); letter-spacing: 0; color: var(--ink-3); font-feature-settings: "tnum"; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 kbd {
   font: 400 0.7rem/1 var(--mono);
@@ -72,23 +71,23 @@ kbd {
 }
 .wrap { width: min(100% - 2 * var(--gutter), 90rem); margin-inline: auto; }
 
-/* Stamped name: weight is fixed, width (wdth) does the fitting. */
+/* Stamped name: one serif weight; the fit script sizes it to its slot. */
 .stamp {
-  font-family: var(--sans);
-  font-weight: 760;
-  letter-spacing: -0.035em;
-  line-height: 0.88;
-  font-variation-settings: "wdth" var(--wdth, 100);
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
   white-space: nowrap;
 }
-.etymon { font-family: var(--serif); font-style: italic; font-weight: 400; font-variation-settings: "opsz" 36; letter-spacing: 0; }
+.etymon { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
 :lang(ja) .etymon { font-style: normal; }
 .etymon .arrow { font-style: normal; font-family: var(--sans); color: var(--accent); margin-right: 0.35em; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; align-items: center; gap: 2rem; min-height: 3.75rem; }
-.wordmark { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font: 800 1.15rem/1 var(--sans); font-variation-settings: "wdth" 125; letter-spacing: -0.02em; view-transition-name: wordmark; }
+.wordmark { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font: 650 1.3rem/1 var(--serif); letter-spacing: -0.02em; view-transition-name: wordmark; }
 .wordmark .bar { width: 1.6rem; height: 0.62em; background: var(--ink); display: inline-block; transition: width 0.25s ease, background-color 0.25s ease; }
 .wordmark:hover .bar { width: 0.5rem; background: var(--accent); }
 .nav { display: flex; gap: 1.5rem; font-size: 0.9rem; }
@@ -142,7 +141,7 @@ kbd {
 }
 .logo img { width: 70%; height: 70%; object-fit: contain; transition: filter 0.25s ease; }
 .logo.mono img { filter: grayscale(1) contrast(1.1); }
-.logo .monogram { font: 780 calc(var(--size) * 0.46)/1 var(--sans); font-variation-settings: "wdth" 125; color: #5c5e56; }
+.logo .monogram { font: 600 calc(var(--size) * 0.5)/1 var(--serif); color: #5c5e56; }
 .logo.is-brand .glyph, a:hover .logo .glyph { background: var(--brand, #0f100d); }
 .logo.is-brand img, a:hover .logo.mono img { filter: none; }
 
@@ -169,7 +168,7 @@ kbd {
 .label { font-size: 0.78rem; color: var(--ink-3); font-weight: 500; }
 
 .page-head { padding-block: clamp(2.5rem, 7vw, 5rem) 2rem; border-bottom: 1px solid var(--ink); }
-.page-head h1 { font-size: clamp(3rem, 9vw, 7.5rem); line-height: 0.88; font-weight: 780; letter-spacing: -0.04em; font-variation-settings: "wdth" 112; }
+.page-head h1 { font-size: clamp(3rem, 9vw, 7.5rem); line-height: 0.88; font-weight: 600; letter-spacing: -0.04em; }
 :lang(ja) .page-head h1 { font-size: clamp(2.4rem, 6vw, 4.75rem); line-height: 1.1; }
 .page-head p { margin: 1.25rem 0 0; max-width: 46ch; color: var(--ink-2); font-size: 1.1rem; }
 

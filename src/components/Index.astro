@@ -1,6 +1,6 @@
 ---
 import Logo from "./Logo.astro";
-import { entries, rules, href, countryName, decade, letter, fileNo, wdthFor, KINDS, PATTERNS, type Lang } from "../lib/data";
+import { entries, rules, href, countryName, decade, letter, fileNo, KINDS, PATTERNS, type Lang } from "../lib/data";
 import { t, KIND_LABEL, PATTERN } from "../lib/i18n";
 
 interface Props { lang: Lang }
@@ -127,7 +127,7 @@ const counts = lang === "ja" ? `${entries.length} の名前と ${rules.length} �
                   {e.disputed && <span class="plate-flag" title={s.disputedNote}>{s.disputed}</span>}
                 </span>
                 <span class="tile-body">
-                  <span class="stamp tile-name" style={`--wdth:${wdthFor(e.name)};view-transition-name:n-${e.slug}`}>{e.name}</span>
+                  <span class="stamp tile-name" style={`view-transition-name:n-${e.slug}`}>{e.name}</span>
                   <span class="tile-meaning">{e[lang].meaning}</span>
                   <span class="tile-meta"><span>{countryName(e.country, lang)}</span><span>{e.patterns.map((p) => PATTERN[p][lang][0]).join(", ")}</span></span>
                 </span>
@@ -364,7 +364,7 @@ const counts = lang === "ja" ? `${entries.length} の名前と ${rules.length} �
 
   .results.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); gap: 2.25rem 1.25rem; }
   .letter-head { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; margin-top: 1rem; scroll-margin-top: 5rem; }
-  .letter-head span { font: 780 2.4rem/1 var(--sans); font-variation-settings: "wdth" 125; letter-spacing: -0.03em; }
+  .letter-head span { font: 600 2.4rem/1 var(--serif); letter-spacing: -0.03em; }
   .letter-head::after { content: ""; flex: 1; height: 1px; background: var(--ink); }
   .tile a { display: grid; gap: 0.8rem; text-decoration: none; }
   .plate {
@@ -407,7 +407,7 @@ const counts = lang === "ja" ? `${entries.length} の名前と ${rules.length} �
   /* Rules teaser */
   .rules-teaser { margin-top: 6rem; }
   .teaser-head { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem 2rem; align-items: end; padding-bottom: 1.25rem; border-bottom: 1px solid var(--ink); }
-  .teaser-head h2 { font-size: clamp(2.2rem, 5vw, 3.75rem); line-height: 0.9; font-weight: 780; letter-spacing: -0.035em; font-variation-settings: "wdth" 112; }
+  .teaser-head h2 { font-size: clamp(2.2rem, 5vw, 3.75rem); line-height: 0.9; font-weight: 600; letter-spacing: -0.035em; }
   :global(:lang(ja)) .teaser-head h2 { line-height: 1.1; }
   .teaser-head p { margin: 0; color: var(--ink-2); max-width: 46ch; }
   @media (max-width: 760px) { .teaser-head { grid-template-columns: 1fr; } .teaser-head .btn { justify-self: start; } }
