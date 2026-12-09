@@ -30,7 +30,7 @@ export const PATTERN: Record<Pattern, { mark: string; en: [string, string]; ja: 
 
 const UI = {
   en: {
-    siteName: "Coined",
+    siteName: "Codename",
     tagline: "The stories behind the names of famous companies, products and open-source projects, each with its sources.",
     names: "Names",
     rules: "Naming rules",
@@ -88,7 +88,7 @@ const UI = {
     footer: "Every origin cites its sources. Logos are trademarks of their owners and appear only to identify them.",
     entriesOfPattern: (n: number) => `${n} ${n === 1 ? "name" : "names"}`,
     aboutBody: [
-      "Coined collects the stories behind well-known names in technology and business: who picked the word, what it meant, and what it was called before.",
+      "Codename collects the stories behind well-known names in technology and business: who picked the word, what it meant, and what it was called before.",
       "Every entry cites at least one source, company histories and the creators' own words first. Where the popular story is a myth or is still argued about, the entry says so.",
       "Naming rules covers the conventions behind release codenames, model names and generated names, with the series in order.",
       "Logos come from Simple Icons (CC0) and from thebirthofwebsites. They are trademarks of their owners and are shown only to identify them.",
@@ -97,7 +97,7 @@ const UI = {
     rulesIntro: "Conventions that turn a product line into a series: desserts, cats, Toy Story, scientists, lakes.",
   },
   ja: {
-    siteName: "Coined",
+    siteName: "Codename",
     tagline: "有名な企業、サービス、製品、OSS の名前の由来を、出典付きで集めた。",
     names: "名前",
     rules: "命名ルール",
@@ -155,7 +155,7 @@ const UI = {
     footer: "由来にはすべて出典を付けている。ロゴは各社の商標で、識別のためだけに表示している。",
     entriesOfPattern: (n: number) => `${n} 件`,
     aboutBody: [
-      "Coined は、テクノロジーとビジネスの有名な名前の裏話を集めたサイトだ。誰がその語を選び、何を意味し、以前は何と呼ばれていたかを載せている。",
+      "Codename は、テクノロジーとビジネスの有名な名前の裏話を集めたサイトだ。誰がその語を選び、何を意味し、以前は何と呼ばれていたかを載せている。",
       "どの項目にも出典を 1 つ以上付けている。優先するのは企業の沿革ページと、名付けた本人の言葉だ。広まっている話が俗説だったり、まだ争いがあったりする場合は、そう書いている。",
       "命名ルールでは、リリースのコードネーム、モデル名、自動生成される名前の決まりを、系列の順番どおりに並べている。",
       "ロゴは Simple Icons (CC0) と thebirthofwebsites から取っている。各社の商標であり、識別のためだけに表示している。",

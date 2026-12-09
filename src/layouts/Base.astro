@@ -57,7 +57,7 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
     <link rel="alternate" hreflang="x-default" href={url("en")} />
     <link rel="icon" href={asset("/favicon.svg")} type="image/svg+xml" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Coined" />
+    <meta property="og:site_name" content="Codename" />
     <meta property="og:title" content={title ?? s.siteName} />
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={url(lang)} />
@@ -80,7 +80,7 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
     <a class="visually-hidden" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap">
-        <a class="wordmark" href={href(lang, "/")} aria-label="Coined"><span class="bar" aria-hidden="true"></span>Coined</a>
+        <a class="wordmark" href={href(lang, "/")} aria-label="Codename"><span class="bar" aria-hidden="true"></span>Codename</a>
         <nav class="nav" aria-label="Primary">
           {navItems.map(([key, p, label]) => (
             <a href={href(lang, p)} aria-current={nav === key ? "page" : undefined}>{label}</a>
@@ -108,7 +108,7 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
       <div class="wrap">
         <p>{s.footer}</p>
         <nav aria-label="Footer">
-          <a href="https://github.com/kanywst/coined">GitHub</a>
+          <a href="https://github.com/kanywst/codename">GitHub</a>
           <button type="button" class="linkish" id="help-open">{s.shortcuts}</button>
         </nav>
       </div>

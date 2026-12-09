@@ -70,7 +70,7 @@ jobs:
             REPO: ${{ github.repository }}
             PR: ${{ github.event.pull_request.number }}
 
-            coined is a bilingual (English default, Japanese at /ja/) static Astro site
+            codename is a bilingual (English default, Japanese at /ja/) static Astro site
             about where famous company, product and open-source names come from, and the
             naming rules behind release codename series. The content lives in
             data/names.json and data/rules.json; the pages render it. Read README.md first.
@@ -98,7 +98,7 @@ jobs:
 
             5. The UI. Search, filters and URL state in the index script, the command
                palette, keyboard shortcuts and the name-fit script: a change that breaks
-               keyboard use, reduced motion, the Japanese pages or the /coined/ base path.
+               keyboard use, reduced motion, the Japanese pages or the /codename/ base path.
 
             Do not sign anything you post. No "Generated with" footer, no co-authored-by line,
             no self-attribution, in any comment. The review stands on the findings.

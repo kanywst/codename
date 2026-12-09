@@ -12,7 +12,7 @@ const jsonld = {
   "@type": "DefinedTerm",
   name: entry.name,
   description: entry.ja.meaning,
-  inDefinedTermSet: "Coined",
+  inDefinedTermSet: "Codename",
 };
 ---
 <Base lang="ja" path={`/names/${entry.slug}/`} title={entry.name} description={`${entry.name}: ${entry.ja.meaning}`} nav="names" jsonld={jsonld}>
