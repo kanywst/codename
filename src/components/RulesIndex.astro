@@ -8,7 +8,6 @@ const { lang } = Astro.props;
 const s = t(lang);
 ---
 <header class="page-head wrap">
-  <p class="eyebrow">{rules.length} {lang === "ja" ? "件" : "conventions"}</p>
   <h1>{s.rules}</h1>
   <p>{s.rulesIntro}</p>
 </header>
@@ -16,25 +15,24 @@ const s = t(lang);
   {rules.map((r) => (
     <li>
       <a href={href(lang, `/rules/${r.slug}/`)}>
-        <Logo id={r.logo} name={r.owner} size="2.75rem" />
-        <span class="info">
-          <span class="eyebrow">{r.owner} · {r.period} · {r.status === "active" ? s.active : s.retired}</span>
-          <span class="title">{r[lang].title}</span>
-          <span class="rule">{r[lang].rule}</span>
-          <span class="series mono">{r.examples.slice(0, 6).map((x) => x.name).join(" → ")}{r.examples.length > 6 ? " …" : ""}</span>
-        </span>
+        <span class="who"><Logo id={r.logo} name={r.owner} size="2.5rem" /><span>{r.owner}<span class="period">{r.period}{r.status === "retired" ? `, ${s.retired}` : ""}</span></span></span>
+        <span class="title" style={`view-transition-name:r-${r.slug}`}>{r[lang].title}</span>
+        <span class="rule">{r[lang].rule}</span>
+        <span class="series">{r.examples.slice(0, 6).map((x) => <span>{x.name}</span>)}{r.examples.length > 6 && <span class="more">+{r.examples.length - 6}</span>}</span>
       </a>
     </li>
   ))}
 </ul>
 <style>
-  .rule-list { list-style: none; padding: 0; margin-top: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 0 2rem; }
-  @media (max-width: 560px) { .rule-list { grid-template-columns: 1fr; } }
-  .rule-list a { display: flex; gap: 1rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); text-decoration: none; height: 100%; }
-  .info { display: grid; gap: 0.35rem; }
-  .title { font: 400 1.7rem/1.1 var(--serif); }
-  :global(:lang(ja)) .title { font: 500 1.2rem/1.4 var(--sans); }
-  .rule { color: var(--ink-2); font-size: 0.92rem; }
-  .series { color: var(--ink-3); font-size: 0.75rem; }
+  .rule-list { list-style: none; padding: 0; margin-top: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); column-gap: 2.5rem; }
+  .rule-list a { display: grid; gap: 0.7rem; padding: 1.75rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; height: 100%; align-content: start; }
+  .who { display: flex; align-items: center; gap: 0.75rem; font-size: 0.88rem; font-weight: 600; }
+  .period { display: block; font-weight: 400; color: var(--ink-3); font-size: 0.8rem; }
+  .title { font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1.05; font-weight: 760; letter-spacing: -0.03em; font-variation-settings: "wdth" 106; }
+  :global(:lang(ja)) .title { font-size: 1.35rem; line-height: 1.4; letter-spacing: 0; }
+  .rule { color: var(--ink-2); font-size: 0.95rem; }
+  .series { display: flex; flex-wrap: wrap; gap: 0.2rem 0.55rem; font: italic 400 1rem/1.4 var(--serif); color: var(--ink-2); }
+  .series span + span::before { content: "›"; font-style: normal; color: var(--ink-3); margin-right: 0.55rem; }
+  .series .more { font-style: normal; font-family: var(--mono); font-size: 0.75rem; color: var(--ink-3); align-self: center; }
   .rule-list a:hover .title { color: var(--accent); }
 </style>

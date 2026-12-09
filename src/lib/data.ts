@@ -40,6 +40,14 @@ export interface Logo { file: string; source: "simple-icons" | "thebirthofwebsit
 
 const collator = new Intl.Collator("en", { sensitivity: "base" });
 export const entries: Entry[] = (namesJson as Entry[]).slice().sort((a, b) => collator.compare(a.name, b.name));
+/** Display-only file number, by A–Z position. */
+export const fileNo = new Map(entries.map((e, i) => [e.slug, String(i + 1).padStart(3, "0")]));
+
+/** Width axis for a name set in a fixed slot: short names stretch, long names condense. */
+export function wdthFor(name: string): number {
+  return Math.round(Math.min(125, Math.max(75, 133 - name.length * 5.5)));
+}
+
 export const rules: Rule[] = (rulesJson as Rule[]).slice().sort((a, b) => collator.compare(a.en.title, b.en.title));
 export const logos = logosJson as Record<string, Logo>;
 

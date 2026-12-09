@@ -1,7 +1,6 @@
 ---
 import Logo from "./Logo.astro";
-import PatternMarks from "./PatternMarks.astro";
-import { entries, rules, href, countryName, decade, letter, KINDS, PATTERNS, type Lang } from "../lib/data";
+import { entries, rules, href, countryName, decade, letter, fileNo, wdthFor, KINDS, PATTERNS, type Lang } from "../lib/data";
 import { t, KIND_LABEL, PATTERN } from "../lib/i18n";
 
 interface Props { lang: Lang }
@@ -18,43 +17,33 @@ const decades = [...decadeCounts.keys()].sort((a, b) => a - b);
 const letters = [..."#ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 const present = new Set(entries.map((e) => letter(e.name)));
 
-type Facet = { key: string; label: string; options: { value: string; label: string; count: number; mark?: string; title?: string }[] };
-const facets: Facet[] = [
-  { key: "kind", label: s.kind, options: KINDS.filter((k) => kindCounts.has(k)).map((k) => ({ value: k, label: KIND_LABEL[k][lang], count: kindCounts.get(k)! })) },
-  {
-    key: "pattern", label: s.pattern,
-    options: PATTERNS.filter((p) => patternCounts.has(p)).map((p) => ({ value: p, label: PATTERN[p][lang][0], count: patternCounts.get(p)!, mark: PATTERN[p].mark, title: PATTERN[p][lang][1] })),
-  },
-  { key: "country", label: s.country, options: countries.map((c) => ({ value: c, label: countryName(c, lang), count: countryCounts.get(c)! })) },
-  { key: "decade", label: s.decade, options: decades.map((d) => ({ value: String(d), label: `${d}s`, count: decadeCounts.get(d)! })) },
-];
-
-// Compact client index: search text in both languages so a Japanese reader can type "グーグル" or "googol".
+// Search text in both languages, so a Japanese reader can type "googol" or "ソニー".
 const index = entries.map((e) => ({
   s: e.slug,
   n: e.name,
-  y: e.year,
   m: e[lang].meaning,
+  y: e.year,
+  c: countryName(e.country, lang),
+  k: KIND_LABEL[e.kind][lang],
+  no: fileNo.get(e.slug),
   d: e.disputed ? 1 : 0,
   t: [e.name, e.formerly ?? "", e.en.meaning, e.en.origin, e.ja.meaning, e.ja.origin].join(" ").toLowerCase(),
 }));
-const rulesTeaser = rules.slice(0, 6);
+const first = entries.find((e) => !e.disputed) ?? entries[0];
+const counts = lang === "ja" ? `${entries.length} の名前と ${rules.length} の命名ルール` : `${entries.length} names and ${rules.length} naming rules`;
 ---
-<section class="hero wrap">
-  <div class="hero-copy">
-    <p class="eyebrow">{entries.length} {lang === "ja" ? "の名前" : "names"} · {rules.length} {lang === "ja" ? "の命名ルール" : "naming rules"}</p>
-    <h1>{lang === "ja" ? <>その名前は、<br />どこから来たのか。</> : <>Where the<br />names came from.</>}</h1>
-    <p class="lede">{s.tagline}</p>
+<section class="hero wrap" aria-labelledby="today-name">
+  <div class="hero-top">
+    <p class="lede">{s.tagline} <span class="muted">{counts}{lang === "ja" ? "。" : "."}</span></p>
+    <p class="hero-file num"><span>{s.ofTheDay}</span> <span id="today-no">{s.file} {fileNo.get(first.slug)}</span></p>
   </div>
-  <a class="today" id="today" href={href(lang, `/names/${entries[0].slug}/`)}>
-    <span class="eyebrow">{s.ofTheDay}</span>
-    {entries.map((e, i) => (
-      <span class="today-item" data-i={i} hidden={i !== 0}>
-        <Logo id={e.slug} name={e.name} size="4.5rem" brand />
-        <span class="today-name">{e.name}</span>
-        <span class="today-meaning">← {e[lang].meaning}</span>
-      </span>
-    ))}
+  <a class="today" id="today" href={href(lang, `/names/${first.slug}/`)}>
+    <span class="today-logo" id="today-logo"><Logo id={first.slug} name={first.name} size="clamp(4.5rem, 11vw, 9rem)" brand /></span>
+    <span class="today-name-slot"><span class="stamp today-name" id="today-name" data-fit="grow">{first.name}</span></span>
+    <span class="today-foot">
+      <span class="etymon today-meaning"><span class="arrow" aria-hidden="true">←</span><span class="redact" id="today-meaning">{first[lang].meaning}</span></span>
+      <span class="today-meta num" id="today-meta">{first.year} / {countryName(first.country, lang)} / {KIND_LABEL[first.kind][lang]}</span>
+    </span>
   </a>
 </section>
 
@@ -62,7 +51,7 @@ const rulesTeaser = rules.slice(0, 6);
   <div class="toolbar">
     <label class="search">
       <span class="visually-hidden">{s.search}</span>
-      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.5"/></svg>
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6"/></svg>
       <input id="q" type="search" placeholder={s.search} autocomplete="off" spellcheck="false" />
       <kbd>/</kbd>
     </label>
@@ -72,66 +61,75 @@ const rulesTeaser = rules.slice(0, 6);
       <button type="button" data-sort="new" aria-pressed="false">{s.sortNew}</button>
     </div>
     <div class="seg" role="group" aria-label="View">
-      <button type="button" data-view="grid" aria-pressed="true">{s.grid}</button>
-      <button type="button" data-view="table" aria-pressed="false">{s.table}</button>
+      <button type="button" data-view="grid" aria-pressed="true" title={s.grid}>
+        <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="0.5" y="0.5" width="5.5" height="5.5" fill="currentColor"/><rect x="8" y="0.5" width="5.5" height="5.5" fill="currentColor"/><rect x="0.5" y="8" width="5.5" height="5.5" fill="currentColor"/><rect x="8" y="8" width="5.5" height="5.5" fill="currentColor"/></svg>
+        <span class="visually-hidden">{s.grid}</span>
+      </button>
+      <button type="button" data-view="table" aria-pressed="false" title={s.table}>
+        <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="0" y="1" width="14" height="2" fill="currentColor"/><rect x="0" y="6" width="14" height="2" fill="currentColor"/><rect x="0" y="11" width="14" height="2" fill="currentColor"/></svg>
+        <span class="visually-hidden">{s.table}</span>
+      </button>
     </div>
-    <button type="button" class="btn" onclick="goRandom()" title={`${s.random} (r)`}>⤳ {s.random}</button>
+    <button type="button" class="btn" onclick="goRandom()" title={`${s.random} (r)`}>
+      <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="1.5" width="13" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="5.2" cy="5.2" r="1.2" fill="currentColor"/><circle cx="10.8" cy="10.8" r="1.2" fill="currentColor"/><circle cx="8" cy="8" r="1.2" fill="currentColor"/></svg>
+      {s.random}
+    </button>
   </div>
 
-  <div class="facets">
-    {facets.slice(0, 2).map((f) => (
-      <div class="facet" data-facet={f.key}>
-        <span class="facet-label eyebrow">{f.label}</span>
-        <div class="chips">
-          <button type="button" class="chip" data-value="" aria-pressed="true">{s.all}</button>
-          {f.options.map((o) => (
-            <button type="button" class="chip" data-value={o.value} aria-pressed="false" title={o.title}>
-              {o.mark && <b aria-hidden="true">{o.mark}</b>}{o.label}<span class="n">{o.count}</span>
-            </button>
-          ))}
-        </div>
-      </div>
+  <div class="tabs" data-facet="kind" role="group" aria-label={s.kind}>
+    <button type="button" class="tab" data-value="" aria-pressed="true">{s.all}<span class="n">{entries.length}</span></button>
+    {KINDS.filter((k) => kindCounts.has(k)).map((k) => (
+      <button type="button" class="tab" data-value={k} aria-pressed="false">{KIND_LABEL[k][lang]}<span class="n">{kindCounts.get(k)}</span></button>
     ))}
-    <details class="more" id="more-filters">
-      <summary class="eyebrow">{lang === "ja" ? "国・年代で絞り込む" : "Country & decade"}</summary>
-      {facets.slice(2).map((f) => (
-        <div class="facet" data-facet={f.key}>
-          <span class="facet-label eyebrow">{f.label}</span>
-          <div class="chips">
-            <button type="button" class="chip" data-value="" aria-pressed="true">{s.all}</button>
-            {f.options.map((o) => (
-              <button type="button" class="chip" data-value={o.value} aria-pressed="false">{o.label}<span class="n">{o.count}</span></button>
-            ))}
-          </div>
-        </div>
-      ))}
-    </details>
   </div>
+
+  <div class="facet" data-facet="pattern" role="group" aria-label={s.pattern}>
+    <button type="button" class="chip" data-value="" aria-pressed="true">{lang === "ja" ? "すべてのパターン" : "Any pattern"}</button>
+    {PATTERNS.filter((p) => patternCounts.has(p)).map((p) => (
+      <button type="button" class="chip" data-value={p} aria-pressed="false" title={PATTERN[p][lang][1]}>
+        <span class="mk" aria-hidden="true">{PATTERN[p].mark}</span>{PATTERN[p][lang][0]}<span class="n">{patternCounts.get(p)}</span>
+      </button>
+    ))}
+  </div>
+
+  <details class="more" id="more-filters">
+    <summary>{lang === "ja" ? "国と年代で絞り込む" : "Filter by country and decade"}</summary>
+    <div class="facet" data-facet="country" role="group" aria-label={s.country}>
+      <button type="button" class="chip" data-value="" aria-pressed="true">{lang === "ja" ? "すべての国" : "Any country"}</button>
+      {countries.map((c) => <button type="button" class="chip" data-value={c} aria-pressed="false">{countryName(c, lang)}<span class="n">{countryCounts.get(c)}</span></button>)}
+    </div>
+    <div class="facet" data-facet="decade" role="group" aria-label={s.decade}>
+      <button type="button" class="chip" data-value="" aria-pressed="true">{lang === "ja" ? "すべての年代" : "Any decade"}</button>
+      {decades.map((d) => <button type="button" class="chip" data-value={String(d)} aria-pressed="false">{d}s<span class="n">{decadeCounts.get(d)}</span></button>)}
+    </div>
+  </details>
 
   <div class="status">
-    <p id="count" class="mono" aria-live="polite">{s.results(entries.length)}</p>
+    <p id="count" aria-live="polite">{s.results(entries.length)}</p>
     <button type="button" id="clear" class="linkish" hidden>{s.clear}</button>
   </div>
 
   <div class="results-wrap">
     <nav class="rail" aria-label="A–Z">
-      {letters.map((l) => (
-        present.has(l) ? <a href={`#letter-${l === "#" ? "0" : l}`} data-letter={l}>{l}</a> : <span aria-hidden="true">{l}</span>
-      ))}
+      {letters.map((l) => (present.has(l) ? <a href={`#letter-${l === "#" ? "0" : l}`} data-letter={l}>{l}</a> : <span aria-hidden="true">{l}</span>))}
     </nav>
     <ol id="results" class="results grid">
       {letters.filter((l) => present.has(l)).map((l) => (
         <>
-          <li class="letter-head" id={`letter-${l === "#" ? "0" : l}`} data-letter={l}><span>{l}</span></li>
+          <li class="letter-head" id={`letter-${l === "#" ? "0" : l}`} data-letter={l} aria-hidden="true"><span>{l}</span></li>
           {entries.filter((e) => letter(e.name) === l).map((e) => (
-            <li class="card" data-slug={e.slug} data-kind={e.kind} data-country={e.country} data-decade={decade(e.year)} data-pattern={e.patterns.join(" ")} data-year={e.year} data-letter={l}>
+            <li class="tile" data-slug={e.slug} data-kind={e.kind} data-country={e.country} data-decade={decade(e.year)} data-pattern={e.patterns.join(" ")} data-year={e.year} data-letter={l}>
               <a href={href(lang, `/names/${e.slug}/`)}>
-                <Logo id={e.slug} name={e.name} />
-                <span class="card-body">
-                  <span class="card-name">{e.name}{e.disputed && <span class="dagger" title={s.disputed}>†</span>}</span>
-                  <span class="card-meta mono">{e.year} · {countryName(e.country, lang)} · {KIND_LABEL[e.kind][lang]}</span>
-                  <span class="card-meaning">{e[lang].meaning}</span>
-                  <span class="card-patterns"><PatternMarks patterns={e.patterns} lang={lang} /></span>
+                <span class="plate">
+                  <span class="plate-no num">{fileNo.get(e.slug)}</span>
+                  <span class="plate-year num">{e.year}</span>
+                  <Logo id={e.slug} name={e.name} />
+                  {e.disputed && <span class="plate-flag" title={s.disputedNote}>{s.disputed}</span>}
+                </span>
+                <span class="tile-body">
+                  <span class="stamp tile-name" style={`--wdth:${wdthFor(e.name)};view-transition-name:n-${e.slug}`}>{e.name}</span>
+                  <span class="tile-meaning">{e[lang].meaning}</span>
+                  <span class="tile-meta"><span>{countryName(e.country, lang)}</span><span>{e.patterns.map((p) => PATTERN[p][lang][0]).join(", ")}</span></span>
                 </span>
               </a>
             </li>
@@ -143,18 +141,19 @@ const rulesTeaser = rules.slice(0, 6);
   </div>
 </section>
 
-<section class="rules-teaser wrap">
+<section class="rules-teaser wrap" aria-labelledby="rules-h">
   <div class="teaser-head">
-    <h2>{s.rules}</h2>
-    <a href={href(lang, "/rules/")} class="mono">{lang === "ja" ? `${rules.length} 件すべて →` : `All ${rules.length} →`}</a>
+    <h2 id="rules-h">{s.rules}</h2>
+    <p>{s.rulesIntro}</p>
+    <a class="btn" href={href(lang, "/rules/")}>{lang === "ja" ? `${rules.length} 件をすべて見る` : `See all ${rules.length}`}</a>
   </div>
-  <ul>
-    {rulesTeaser.map((r) => (
+  <ul class="rule-strip">
+    {rules.slice(0, 8).map((r) => (
       <li>
         <a href={href(lang, `/rules/${r.slug}/`)}>
-          <span class="eyebrow">{r.owner} · {r.period}</span>
-          <span class="teaser-title">{r[lang].title}</span>
-          <span class="teaser-series">{r.examples.slice(0, 5).map((x) => x.name).join(" → ")} …</span>
+          <Logo id={r.logo} name={r.owner} size="2.25rem" />
+          <span class="rs-title">{r[lang].title}</span>
+          <span class="rs-series">{r.examples.slice(0, 4).map((x) => <span>{x.name}</span>)}</span>
         </a>
       </li>
     ))}
@@ -162,11 +161,13 @@ const rulesTeaser = rules.slice(0, 6);
 </section>
 
 <script is:inline type="application/json" id="index-data" set:html={JSON.stringify(index)} />
-<script is:inline define:vars={{ resultsLabel: { en: ["name", "names"], ja: ["件", "件"] }[lang], lang }}>
+<script is:inline define:vars={{ lang, fileLabel: s.file }}>
+  // Runs after the layout's palette (which holds the logo templates) is parsed.
+  document.addEventListener("DOMContentLoaded", () => {
   const data = JSON.parse(document.getElementById("index-data").textContent);
   const text = new Map(data.map((d) => [d.s, d.t]));
   const list = document.getElementById("results");
-  const cards = [...list.querySelectorAll(".card")];
+  const cards = [...list.querySelectorAll(".tile")];
   const heads = [...list.querySelectorAll(".letter-head")];
   const original = [...list.children];
   const q = document.getElementById("q");
@@ -176,13 +177,30 @@ const rulesTeaser = rules.slice(0, 6);
   const facetKeys = ["kind", "pattern", "country", "decade"];
   const state = { q: "", sort: "az", view: "grid", kind: "", pattern: "", country: "", decade: "" };
 
-  // Name of the day: same pick for everyone on a given UTC day.
-  const day = Math.floor(Date.now() / 86400000);
-  const pool = data.map((d, i) => (d.d ? -1 : i)).filter((i) => i >= 0);
-  const pick = pool[(day * 2654435761) % pool.length];
-  const today = document.getElementById("today");
-  today.href = today.href.replace(/names\/[^/]+\/$/, `names/${data[pick].s}/`);
-  for (const el of today.querySelectorAll(".today-item")) el.hidden = Number(el.dataset.i) !== pick;
+  // Name of the day: the same undisputed entry for everyone on a given UTC day.
+  const pool = data.filter((d) => !d.d);
+  const today = pool[(Math.floor(Date.now() / 86400000) * 2654435761) % pool.length];
+  const heroLink = document.getElementById("today");
+  if (!heroLink.href.endsWith(`/names/${today.s}/`)) {
+    heroLink.href = heroLink.href.replace(/names\/[^/]+\/$/, `names/${today.s}/`);
+    document.getElementById("today-name").textContent = today.n;
+    document.getElementById("today-meaning").textContent = today.m;
+    document.getElementById("today-meta").textContent = `${today.y} / ${today.c} / ${today.k}`;
+    document.getElementById("today-no").textContent = `${fileLabel} ${today.no}`;
+    const tpl = document.getElementById("pal-logos").content.querySelector(`[data-k="${CSS.escape(today.s)}"] .logo`);
+    if (tpl) {
+      const logo = tpl.cloneNode(true);
+      logo.style.setProperty("--size", "clamp(4.5rem, 11vw, 9rem)");
+      document.getElementById("today-logo").replaceChildren(logo);
+    }
+  }
+  // The hero name and the tile share a transition name, so opening it morphs the stamp.
+  const twin = cards.find((c) => c.dataset.slug === today.s)?.querySelector(".tile-name");
+  if (twin) twin.style.viewTransitionName = "none";
+  document.getElementById("today-name").style.viewTransitionName = `n-${today.s}`;
+  document.fonts.ready.then(() => window.fitAll?.());
+  // One orchestrated moment: the meaning is declassified once the page settles.
+  requestAnimationFrame(() => setTimeout(() => document.querySelector(".hero").classList.add("revealed"), 450));
 
   const params = new URLSearchParams(location.search);
   for (const k of Object.keys(state)) if (params.get(k)) state[k] = params.get(k);
@@ -192,9 +210,8 @@ const rulesTeaser = rules.slice(0, 6);
 
   const matches = (card, except) => {
     if (state.q) {
-      const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
       const hay = text.get(card.dataset.slug);
-      if (!words.every((w) => hay.includes(w))) return false;
+      if (!state.q.toLowerCase().split(/\s+/).filter(Boolean).every((w) => hay.includes(w))) return false;
     }
     for (const k of facetKeys) {
       if (k === except || !state[k]) continue;
@@ -211,47 +228,43 @@ const rulesTeaser = rules.slice(0, 6);
       c.hidden = !ok;
       if (ok) shown++;
     }
-    // Facet counts reflect every other active filter, like Fonts In Use.
+    // Facet counts reflect every other active filter, so a dead end shows before it is clicked.
     for (const k of facetKeys) {
       const counts = new Map();
+      let total = 0;
       for (const c of cards) {
         if (!matches(c, k)) continue;
+        total++;
         for (const v of k === "pattern" ? c.dataset.pattern.split(" ") : [c.dataset[k]]) counts.set(v, (counts.get(v) ?? 0) + 1);
       }
-      for (const chip of document.querySelectorAll(`[data-facet="${k}"] .chip`)) {
+      for (const chip of document.querySelectorAll(`[data-facet="${k}"] [data-value]`)) {
         const v = chip.dataset.value;
         chip.setAttribute("aria-pressed", String(state[k] === v));
-        if (!v) continue;
-        const n = counts.get(v) ?? 0;
-        chip.querySelector(".n").textContent = n;
-        chip.disabled = n === 0 && state[k] !== v;
+        const n = v ? counts.get(v) ?? 0 : total;
+        const nEl = chip.querySelector(".n");
+        if (nEl) nEl.textContent = n;
+        if (v) chip.disabled = n === 0 && state[k] !== v;
       }
     }
-    // Order
-    let ordered = original;
-    if (state.sort !== "az") {
-      ordered = cards.slice().sort((a, b) => (Number(a.dataset.year) - Number(b.dataset.year)) * (state.sort === "old" ? 1 : -1));
-    }
-    list.replaceChildren(...ordered);
-    // Letter groups only help when browsing everything; a filtered list reads better packed.
     const filtered = state.q || facetKeys.some((k) => state[k]);
     const grouped = state.sort === "az" && !filtered;
-    for (const h of heads) {
-      h.hidden = !grouped || !cards.some((c) => !c.hidden && c.dataset.letter === h.dataset.letter);
-    }
-    for (const a of document.querySelectorAll(".rail a")) {
-      const has = grouped && cards.some((c) => !c.hidden && c.dataset.letter === a.dataset.letter);
+    const ordered = state.sort === "az" ? original
+      : cards.slice().sort((a, b) => (a.dataset.year - b.dataset.year) * (state.sort === "old" ? 1 : -1));
+    list.replaceChildren(...ordered);
+    for (const h of heads) h.hidden = !grouped || !cards.some((c) => !c.hidden && c.dataset.letter === h.dataset.letter);
+    const rail = document.querySelector(".rail");
+    rail.hidden = !grouped;
+    for (const a of rail.querySelectorAll("a")) {
+      const has = cards.some((c) => !c.hidden && c.dataset.letter === a.dataset.letter);
       a.classList.toggle("off", !has);
       a.tabIndex = has ? 0 : -1;
     }
-    document.querySelector(".rail").hidden = !grouped;
     list.className = `results ${state.view}`;
     for (const b of document.querySelectorAll("[data-sort]")) b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort));
     for (const b of document.querySelectorAll("[data-view]")) b.setAttribute("aria-pressed", String(b.dataset.view === state.view));
-    countEl.textContent = lang === "ja" ? `${shown} 件` : `${shown} ${shown === 1 ? resultsLabel[0] : resultsLabel[1]}`;
+    countEl.textContent = lang === "ja" ? `${shown} 件` : `${shown} ${shown === 1 ? "name" : "names"}`;
     nothing.hidden = shown > 0;
     clear.hidden = !filtered;
-    // URL state: shareable, back button friendly.
     const p = new URLSearchParams();
     for (const [k, v] of Object.entries(state)) if (v && !(k === "sort" && v === "az") && !(k === "view" && v === "grid")) p.set(k, v);
     const url = `${location.pathname}${p.size ? `?${p}` : ""}${location.hash}`;
@@ -259,17 +272,14 @@ const rulesTeaser = rules.slice(0, 6);
   }
 
   let timer;
-  q.addEventListener("input", () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => { state.q = q.value.trim(); render(); }, 60);
-  });
+  q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { state.q = q.value.trim(); render(); }, 60); });
   q.addEventListener("keydown", (e) => {
     if (e.key === "Escape") { q.value = ""; state.q = ""; render(); q.blur(); }
     if (e.key === "Enter") { const first = cards.find((c) => !c.hidden); if (first) location.href = first.querySelector("a").href; }
   });
   for (const f of document.querySelectorAll("[data-facet]")) {
     f.addEventListener("click", (e) => {
-      const chip = e.target.closest(".chip");
+      const chip = e.target.closest("[data-value]");
       if (!chip) return;
       const k = f.dataset.facet;
       state[k] = state[k] === chip.dataset.value ? "" : chip.dataset.value;
@@ -280,117 +290,132 @@ const rulesTeaser = rules.slice(0, 6);
   for (const b of document.querySelectorAll("[data-view]")) b.addEventListener("click", () => { state.view = b.dataset.view; render(); });
   clear.addEventListener("click", () => { for (const k of facetKeys) state[k] = ""; state.q = ""; q.value = ""; render(); });
   render();
+  });
 </script>
 
 <style>
-  .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: end; padding-block: 2.75rem 2.5rem; }
-  .hero h1 { font: 400 clamp(3rem, 8vw, 6.5rem)/0.92 var(--serif); letter-spacing: -0.03em; margin-top: 1rem; }
-  :global(:lang(ja)) .hero h1 { font-family: var(--sans); font-weight: 500; font-size: clamp(2.2rem, 5.5vw, 4.25rem); line-height: 1.15; letter-spacing: -0.02em; }
-  .lede { color: var(--ink-2); font-size: 1.1rem; max-width: 40ch; margin: 1.25rem 0 0; }
-  .today {
-    display: block; text-decoration: none; border: 1px solid var(--ink); border-radius: var(--radius);
-    padding: 1.25rem 1.25rem 1.5rem; background: var(--paper-2); transition: transform 0.2s ease;
+  /* Hero: the name of the day, stamped edge to edge. */
+  .hero { padding-block: clamp(1.75rem, 4vw, 3rem) clamp(2.5rem, 5vw, 4rem); }
+  .hero-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem 2rem; flex-wrap: wrap; padding-bottom: 1.25rem; border-bottom: 1px solid var(--ink); }
+  .lede { margin: 0; max-width: 52ch; font-size: 1.05rem; }
+  .lede .muted { color: var(--ink-2); }
+  .hero-file { margin: 0; display: flex; gap: 1rem; }
+  .hero-file span:last-child { color: var(--accent); }
+  .today { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 clamp(1rem, 3vw, 2.5rem); align-items: end; padding-top: clamp(1.5rem, 4vw, 3rem); text-decoration: none; }
+  .today-logo { grid-row: 1 / 3; align-self: start; padding-top: 0.6rem; }
+  .today-name-slot { min-width: 0; }
+  .today-name { display: inline-block; font-size: clamp(4.5rem, 15vw, 15rem); transition: color 0.2s ease; }
+  .today-foot { grid-column: 2; display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem 1.5rem; flex-wrap: wrap; padding-top: 1.1rem; }
+  .today-meaning { font-size: clamp(1.25rem, 2.4vw, 2rem); line-height: 1.25; max-width: 40ch; }
+  :global(:lang(ja)) .today-meaning { font-size: clamp(1.05rem, 2vw, 1.5rem); line-height: 1.5; }
+  .today-meta { white-space: nowrap; }
+  .redact { position: relative; }
+  .redact::after {
+    content: ""; position: absolute; inset: 0.08em -0.2em 0; background: var(--redact);
+    transform-origin: right; transition: transform 0.75s cubic-bezier(0.7, 0, 0.2, 1);
   }
-  .today:hover { transform: translateY(-2px); }
-  .today-item { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; align-items: center; margin-top: 1rem; }
-  .today-item[hidden] { display: none; }
-  .today-item :global(.logo) { grid-row: span 2; }
-  .today-name { font: 400 2.6rem/1 var(--serif); letter-spacing: -0.01em; }
-  .today-meaning { color: var(--ink-2); font-size: 0.95rem; }
-  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2.5rem 2rem; } }
+  .hero:global(.revealed) .redact::after { transform: scaleX(0); }
+  .today:hover .today-name { color: var(--accent); }
+  @media (prefers-reduced-motion: reduce) { .redact::after { display: none; } }
+  @media (max-width: 640px) {
+    .today { grid-template-columns: minmax(0, 1fr); }
+    .today-logo { grid-row: auto; padding: 0 0 1rem; }
+    .today-foot { grid-column: 1; }
+  }
 
-  .toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; padding-block: 1.25rem; border-top: 1px solid var(--ink); }
-  .search {
-    flex: 1 1 18rem; display: flex; align-items: center; gap: 0.6rem;
-    border: 1px solid var(--line); border-radius: var(--radius); padding: 0 0.75rem; background: var(--plate);
-  }
-  :global([data-theme="dark"]) .search { background: var(--paper-2); }
+  /* Toolbar */
+  .browser { border-top: 1px solid var(--rule); padding-top: 1.5rem; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+  .search { flex: 1 1 20rem; display: flex; align-items: center; gap: 0.65rem; border: 1px solid var(--rule); border-radius: 999px; padding: 0 0.6rem 0 1rem; background: var(--surface); }
   .search:focus-within { border-color: var(--ink); }
   .search svg { color: var(--ink-3); flex: none; }
-  .search input { flex: 1; border: 0; background: transparent; padding: 0.7rem 0; outline: none; min-width: 0; }
-  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius); }
-  .seg button { border: 0; background: transparent; padding: 0.45rem 0.7rem; font-size: 0.82rem; cursor: pointer; color: var(--ink-2); }
-  .seg button + button { border-left: 1px solid var(--line); }
-  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .search input { flex: 1; border: 0; background: transparent; padding: 0.7rem 0; outline: none; min-width: 0; font-size: 0.98rem; }
+  .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; padding: 2px; background: var(--surface); }
+  .seg button { display: inline-flex; align-items: center; border: 0; background: transparent; padding: 0.45rem 0.8rem; font-size: 0.82rem; cursor: pointer; color: var(--ink-2); border-radius: 999px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 
-  .facets { display: grid; gap: 0.6rem; padding-bottom: 1rem; }
-  .more { display: grid; gap: 0.6rem; }
-  .more summary { cursor: pointer; padding: 0.3rem 0; list-style: none; width: max-content; }
+  .tabs { display: flex; gap: 1.6rem; margin-top: 1.5rem; border-bottom: 1px solid var(--rule); overflow-x: auto; }
+  .tab { border: 0; background: none; padding: 0.6rem 0; font-size: 0.95rem; cursor: pointer; color: var(--ink-2); display: inline-flex; gap: 0.4rem; align-items: baseline; white-space: nowrap; box-shadow: inset 0 -2px 0 transparent; }
+  .tab .n { font: 400 0.68rem/1 var(--mono); color: var(--ink-3); }
+  .tab:hover:not(:disabled) { color: var(--ink); }
+  .tab[aria-pressed="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
+  .tab:disabled { opacity: 0.35; cursor: default; }
+  .facet { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 1rem; }
+  .more { margin-top: 0.75rem; }
+  .more summary { cursor: pointer; font-size: 0.85rem; color: var(--ink-2); list-style: none; width: max-content; padding-block: 0.25rem; }
   .more summary::-webkit-details-marker { display: none; }
-  .more summary::before { content: "+ "; color: var(--accent); }
-  .more[open] summary::before { content: "− "; }
-  .more[open] { gap: 0.6rem; }
-  .more .facet { margin-top: 0.6rem; }
-  .facet { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; align-items: baseline; }
-  .facet-label { padding-top: 0.45rem; }
-  .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
-  .chip {
-    display: inline-flex; align-items: baseline; gap: 0.35rem;
-    border: 1px solid var(--line); background: transparent; border-radius: 999px;
-    padding: 0.22rem 0.65rem; font-size: 0.8rem; cursor: pointer; color: var(--ink);
-  }
-  .chip b { font: 500 0.78rem/1 var(--mono); color: var(--accent); }
-  .chip .n { font: 400 0.7rem/1 var(--mono); color: var(--ink-3); }
-  .chip:hover:not(:disabled) { border-color: var(--ink-3); }
-  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .chip[aria-pressed="true"] b, .chip[aria-pressed="true"] .n { color: inherit; }
-  .chip:disabled { opacity: 0.35; cursor: default; }
-  @media (max-width: 720px) {
-    .facet { grid-template-columns: 1fr; gap: 0.35rem; }
-    .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.25rem; }
-    .chip { flex: none; }
-  }
+  .more summary::before { content: "+"; display: inline-block; width: 1em; color: var(--accent); font-weight: 700; }
+  .more[open] summary::before { content: "−"; }
+  @media (max-width: 720px) { .facet { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.3rem; } }
+  .status { display: flex; gap: 1rem; align-items: baseline; margin-top: 1.5rem; font-size: 0.85rem; color: var(--ink-2); }
+  .status p { margin: 0; }
 
-  .status { display: flex; gap: 1rem; align-items: baseline; border-top: 1px solid var(--line); padding-top: 0.75rem; }
-  .status p { margin: 0; color: var(--ink-2); }
-  .linkish { border: 0; background: none; padding: 0; text-decoration: underline; color: var(--accent); cursor: pointer; font-size: 0.85rem; }
-
-  .results-wrap { display: grid; grid-template-columns: 1.5rem 1fr; gap: 1.5rem; margin-top: 1rem; }
-  .rail { position: sticky; top: 4.5rem; align-self: start; display: grid; gap: 0.05rem; font: 500 0.7rem/1.45 var(--mono); text-align: center; }
-  .rail a { text-decoration: none; color: var(--ink); }
+  /* Results */
+  .results-wrap { display: grid; grid-template-columns: 1.25rem minmax(0, 1fr); gap: 1.5rem; margin-top: 0.5rem; }
+  .rail { position: sticky; top: 5rem; align-self: start; display: grid; font: 400 0.66rem/1.55 var(--mono); text-align: center; }
+  .rail a { text-decoration: none; }
   .rail a:hover { color: var(--accent); }
-  .rail span, .rail a.off { color: var(--line); pointer-events: none; }
+  .rail span, .rail a.off { color: var(--rule); pointer-events: none; }
   .rail[hidden] { display: none; }
-  .results-wrap:has(.rail[hidden]) { grid-template-columns: 1fr; }
-  @media (max-width: 720px) { .results-wrap { grid-template-columns: 1fr; } .rail { display: none; } }
-
+  .results-wrap:has(.rail[hidden]) { grid-template-columns: minmax(0, 1fr); }
+  @media (max-width: 720px) { .results-wrap { grid-template-columns: minmax(0, 1fr); } .rail { display: none; } }
   .results { list-style: none; margin: 0; padding: 0; }
   .results [hidden] { display: none !important; }
-  .results.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 1.5rem; }
-  .letter-head { grid-column: 1 / -1; padding: 1.75rem 0 0.4rem; border-bottom: 1px solid var(--ink); scroll-margin-top: 4.5rem; }
-  .letter-head span { font: 400 2rem/1 var(--serif); }
-  .card a { display: flex; gap: 0.9rem; padding: 1rem 0; border-bottom: 1px solid var(--line); text-decoration: none; height: 100%; }
-  .card a:hover .card-name { color: var(--accent); }
-  .card-body { display: grid; gap: 0.2rem; min-width: 0; }
-  .card-name { font: 400 1.45rem/1.1 var(--serif); letter-spacing: -0.005em; }
-  .dagger { color: var(--accent); font-size: 0.9em; margin-left: 0.15em; }
-  .card-meta { color: var(--ink-3); font-size: 0.72rem; }
-  .card-meaning { font-size: 0.9rem; color: var(--ink-2); }
-  .card-patterns { margin-top: 0.15rem; }
 
-  .results.table .letter-head { padding-top: 1.25rem; }
-  .results.table .card a { display: grid; grid-template-columns: 1.75rem 11rem 1fr; align-items: center; gap: 1rem; padding: 0.45rem 0; }
-  .results.table .card :global(.logo) { --size: 1.75rem !important; }
-  .results.table .card-body { display: contents; }
-  .results.table .card-name { font-size: 1.1rem; }
-  .results.table .card-meta { grid-column: 2; grid-row: 2; display: none; }
-  .results.table .card-meaning { grid-column: 3; }
-  .results.table .card-patterns { display: none; }
-  @media (min-width: 900px) {
-    .results.table .card a { grid-template-columns: 1.75rem 11rem 12rem 1fr; }
-    .results.table .card-meta { display: block; grid-row: auto; grid-column: 3; }
-    .results.table .card-meaning { grid-column: 4; }
+  .results.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); gap: 2.25rem 1.25rem; }
+  .letter-head { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; margin-top: 1rem; scroll-margin-top: 5rem; }
+  .letter-head span { font: 780 2.4rem/1 var(--sans); font-variation-settings: "wdth" 125; letter-spacing: -0.03em; }
+  .letter-head::after { content: ""; flex: 1; height: 1px; background: var(--ink); }
+  .tile a { display: grid; gap: 0.8rem; text-decoration: none; }
+  .plate {
+    position: relative; aspect-ratio: 5 / 4; display: grid; place-items: center;
+    background: var(--surface); border-radius: 10px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 7%, transparent);
+    transition: background-color 0.2s ease;
+  }
+  .plate :global(.logo) { --size: 46%; width: auto; height: 46%; aspect-ratio: 1; border-radius: 16%; }
+  .plate-no, .plate-year { position: absolute; top: 0.75rem; }
+  .plate-no { left: 0.85rem; }
+  .plate-year { right: 0.85rem; }
+  .plate-flag { position: absolute; left: 0.85rem; bottom: 0.7rem; font-size: 0.72rem; font-weight: 600; color: var(--accent); }
+  .tile a:hover .plate { background: var(--plate); }
+  :global([data-theme="dark"]) .tile a:hover .plate { background: #1d1e1a; }
+  .tile-body { display: grid; gap: 0.3rem; min-width: 0; }
+  .tile-name { font-size: 1.85rem; overflow: hidden; text-overflow: ellipsis; padding-bottom: 0.06em; }
+  .tile a:hover .tile-name { color: var(--accent); }
+  .tile-meaning { font-size: 0.9rem; line-height: 1.45; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tile-meta { display: flex; justify-content: space-between; gap: 0.75rem; font-size: 0.74rem; color: var(--ink-3); }
+  .tile-meta span:last-child { text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  /* Table: dense one-line rows */
+  .results.table { display: grid; }
+  .results.table .letter-head span { font-size: 1.4rem; }
+  .results.table .tile a { grid-template-columns: 2.5rem minmax(9rem, 14rem) minmax(0, 1fr) auto; align-items: center; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }
+  .results.table .plate { aspect-ratio: 1; width: 2.5rem; border-radius: 7px; }
+  .results.table .plate-no, .results.table .plate-year, .results.table .plate-flag { display: none; }
+  .results.table .plate :global(.logo) { height: 64%; }
+  .results.table .tile-body { display: contents; }
+  .results.table .tile-name { font-size: 1.2rem; }
+  .results.table .tile-meaning { -webkit-line-clamp: 1; }
+  .results.table .tile-meta { min-width: 16rem; }
+  @media (max-width: 760px) {
+    .results.table .tile a { grid-template-columns: 2.5rem minmax(0, 1fr); }
+    .results.table .tile-meaning, .results.table .tile-meta { grid-column: 2; }
+    .results.table .tile-meta { min-width: 0; }
   }
   .nothing { color: var(--ink-2); padding: 3rem 0; }
 
-  .rules-teaser { margin-top: 5rem; }
-  .teaser-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--ink); padding-bottom: 0.5rem; }
-  .teaser-head h2 { font: 400 2.25rem/1 var(--serif); }
-  .rules-teaser ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 0 1.5rem; }
-  .rules-teaser li a { display: grid; gap: 0.35rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
-  .teaser-title { font: 400 1.4rem/1.15 var(--serif); }
-  :global(:lang(ja)) .teaser-title, :global(:lang(ja)) .today-meaning { font-family: var(--sans); }
-  :global(:lang(ja)) .teaser-title { font-size: 1.1rem; font-weight: 500; }
-  .teaser-series { font: 400 0.78rem/1.5 var(--mono); color: var(--ink-2); }
-  .rules-teaser li a:hover .teaser-title { color: var(--accent); }
+  /* Rules teaser */
+  .rules-teaser { margin-top: 6rem; }
+  .teaser-head { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem 2rem; align-items: end; padding-bottom: 1.25rem; border-bottom: 1px solid var(--ink); }
+  .teaser-head h2 { font-size: clamp(2.2rem, 5vw, 3.75rem); line-height: 0.9; font-weight: 780; letter-spacing: -0.035em; font-variation-settings: "wdth" 112; }
+  :global(:lang(ja)) .teaser-head h2 { line-height: 1.1; }
+  .teaser-head p { margin: 0; color: var(--ink-2); max-width: 46ch; }
+  @media (max-width: 760px) { .teaser-head { grid-template-columns: 1fr; } .teaser-head .btn { justify-self: start; } }
+  .rule-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); column-gap: 1.5rem; }
+  .rule-strip a { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.35rem 0.9rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; height: 100%; }
+  .rule-strip :global(.logo) { grid-row: span 2; }
+  .rs-title { font-weight: 650; font-size: 1.02rem; line-height: 1.3; }
+  .rule-strip a:hover .rs-title { color: var(--accent); }
+  .rs-series { display: flex; flex-wrap: wrap; gap: 0.15rem 0.5rem; font: italic 400 0.9rem/1.4 var(--serif); color: var(--ink-2); }
+  .rs-series span + span::before { content: "›"; font-style: normal; color: var(--ink-3); margin-right: 0.5rem; }
 </style>

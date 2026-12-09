@@ -1,6 +1,6 @@
 ---
-// Loaded only on Japanese pages: Astro bundles CSS per page, so English pages never fetch the JP font.
-// The fontsource CSS is split by unicode-range, so the browser only downloads the slices it needs.
-import "@fontsource/ibm-plex-sans-jp/400.css";
-import "@fontsource/ibm-plex-sans-jp/500.css";
+// Loaded only on Japanese pages: Astro bundles CSS per page, so English pages never fetch Japanese fonts.
+// Both are split by unicode-range, so the browser only downloads the slices a page uses.
+import "@fontsource-variable/noto-sans-jp/wght.css";
+import "@fontsource/zen-old-mincho/400.css";
 ---

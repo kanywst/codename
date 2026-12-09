@@ -16,10 +16,11 @@
     "logos": "node scripts/logos.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.2",
-    "@fontsource/ibm-plex-sans": "^5.3.1",
-    "@fontsource/ibm-plex-sans-jp": "^5.3.2",
-    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/noto-sans-jp": "^5.3.2",
+    "@fontsource/zen-old-mincho": "^5.3.2",
     "astro": "^7.4.14",
     "simple-icons": "^16.40.0"
   },
