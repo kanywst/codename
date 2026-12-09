@@ -1,0 +1,396 @@
+---
+import Logo from "./Logo.astro";
+import PatternMarks from "./PatternMarks.astro";
+import { entries, rules, href, countryName, decade, letter, KINDS, PATTERNS, type Lang } from "../lib/data";
+import { t, KIND_LABEL, PATTERN } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+
+const count = <T,>(vals: T[]) => vals.reduce((m, v) => m.set(v, (m.get(v) ?? 0) + 1), new Map<T, number>());
+const kindCounts = count(entries.map((e) => e.kind));
+const patternCounts = count(entries.flatMap((e) => e.patterns));
+const countryCounts = count(entries.map((e) => e.country));
+const decadeCounts = count(entries.map((e) => decade(e.year)));
+const countries = [...countryCounts.keys()].sort((a, b) => countryCounts.get(b)! - countryCounts.get(a)! || a.localeCompare(b));
+const decades = [...decadeCounts.keys()].sort((a, b) => a - b);
+const letters = [..."#ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+const present = new Set(entries.map((e) => letter(e.name)));
+
+type Facet = { key: string; label: string; options: { value: string; label: string; count: number; mark?: string; title?: string }[] };
+const facets: Facet[] = [
+  { key: "kind", label: s.kind, options: KINDS.filter((k) => kindCounts.has(k)).map((k) => ({ value: k, label: KIND_LABEL[k][lang], count: kindCounts.get(k)! })) },
+  {
+    key: "pattern", label: s.pattern,
+    options: PATTERNS.filter((p) => patternCounts.has(p)).map((p) => ({ value: p, label: PATTERN[p][lang][0], count: patternCounts.get(p)!, mark: PATTERN[p].mark, title: PATTERN[p][lang][1] })),
+  },
+  { key: "country", label: s.country, options: countries.map((c) => ({ value: c, label: countryName(c, lang), count: countryCounts.get(c)! })) },
+  { key: "decade", label: s.decade, options: decades.map((d) => ({ value: String(d), label: `${d}s`, count: decadeCounts.get(d)! })) },
+];
+
+// Compact client index: search text in both languages so a Japanese reader can type "グーグル" or "googol".
+const index = entries.map((e) => ({
+  s: e.slug,
+  n: e.name,
+  y: e.year,
+  m: e[lang].meaning,
+  d: e.disputed ? 1 : 0,
+  t: [e.name, e.formerly ?? "", e.en.meaning, e.en.origin, e.ja.meaning, e.ja.origin].join(" ").toLowerCase(),
+}));
+const rulesTeaser = rules.slice(0, 6);
+---
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="eyebrow">{entries.length} {lang === "ja" ? "の名前" : "names"} · {rules.length} {lang === "ja" ? "の命名ルール" : "naming rules"}</p>
+    <h1>{lang === "ja" ? <>その名前は、<br />どこから来たのか。</> : <>Where the<br />names came from.</>}</h1>
+    <p class="lede">{s.tagline}</p>
+  </div>
+  <a class="today" id="today" href={href(lang, `/names/${entries[0].slug}/`)}>
+    <span class="eyebrow">{s.ofTheDay}</span>
+    {entries.map((e, i) => (
+      <span class="today-item" data-i={i} hidden={i !== 0}>
+        <Logo id={e.slug} name={e.name} size="4.5rem" brand />
+        <span class="today-name">{e.name}</span>
+        <span class="today-meaning">← {e[lang].meaning}</span>
+      </span>
+    ))}
+  </a>
+</section>
+
+<section class="browser wrap" aria-label={s.names}>
+  <div class="toolbar">
+    <label class="search">
+      <span class="visually-hidden">{s.search}</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.5"/></svg>
+      <input id="q" type="search" placeholder={s.search} autocomplete="off" spellcheck="false" />
+      <kbd>/</kbd>
+    </label>
+    <div class="seg" role="group" aria-label={s.sort}>
+      <button type="button" data-sort="az" aria-pressed="true">{s.sortAZ}</button>
+      <button type="button" data-sort="old" aria-pressed="false">{s.sortOld}</button>
+      <button type="button" data-sort="new" aria-pressed="false">{s.sortNew}</button>
+    </div>
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" data-view="grid" aria-pressed="true">{s.grid}</button>
+      <button type="button" data-view="table" aria-pressed="false">{s.table}</button>
+    </div>
+    <button type="button" class="btn" onclick="goRandom()" title={`${s.random} (r)`}>⤳ {s.random}</button>
+  </div>
+
+  <div class="facets">
+    {facets.slice(0, 2).map((f) => (
+      <div class="facet" data-facet={f.key}>
+        <span class="facet-label eyebrow">{f.label}</span>
+        <div class="chips">
+          <button type="button" class="chip" data-value="" aria-pressed="true">{s.all}</button>
+          {f.options.map((o) => (
+            <button type="button" class="chip" data-value={o.value} aria-pressed="false" title={o.title}>
+              {o.mark && <b aria-hidden="true">{o.mark}</b>}{o.label}<span class="n">{o.count}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+    ))}
+    <details class="more" id="more-filters">
+      <summary class="eyebrow">{lang === "ja" ? "国・年代で絞り込む" : "Country & decade"}</summary>
+      {facets.slice(2).map((f) => (
+        <div class="facet" data-facet={f.key}>
+          <span class="facet-label eyebrow">{f.label}</span>
+          <div class="chips">
+            <button type="button" class="chip" data-value="" aria-pressed="true">{s.all}</button>
+            {f.options.map((o) => (
+              <button type="button" class="chip" data-value={o.value} aria-pressed="false">{o.label}<span class="n">{o.count}</span></button>
+            ))}
+          </div>
+        </div>
+      ))}
+    </details>
+  </div>
+
+  <div class="status">
+    <p id="count" class="mono" aria-live="polite">{s.results(entries.length)}</p>
+    <button type="button" id="clear" class="linkish" hidden>{s.clear}</button>
+  </div>
+
+  <div class="results-wrap">
+    <nav class="rail" aria-label="A–Z">
+      {letters.map((l) => (
+        present.has(l) ? <a href={`#letter-${l === "#" ? "0" : l}`} data-letter={l}>{l}</a> : <span aria-hidden="true">{l}</span>
+      ))}
+    </nav>
+    <ol id="results" class="results grid">
+      {letters.filter((l) => present.has(l)).map((l) => (
+        <>
+          <li class="letter-head" id={`letter-${l === "#" ? "0" : l}`} data-letter={l}><span>{l}</span></li>
+          {entries.filter((e) => letter(e.name) === l).map((e) => (
+            <li class="card" data-slug={e.slug} data-kind={e.kind} data-country={e.country} data-decade={decade(e.year)} data-pattern={e.patterns.join(" ")} data-year={e.year} data-letter={l}>
+              <a href={href(lang, `/names/${e.slug}/`)}>
+                <Logo id={e.slug} name={e.name} />
+                <span class="card-body">
+                  <span class="card-name">{e.name}{e.disputed && <span class="dagger" title={s.disputed}>†</span>}</span>
+                  <span class="card-meta mono">{e.year} · {countryName(e.country, lang)} · {KIND_LABEL[e.kind][lang]}</span>
+                  <span class="card-meaning">{e[lang].meaning}</span>
+                  <span class="card-patterns"><PatternMarks patterns={e.patterns} lang={lang} /></span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </>
+      ))}
+    </ol>
+    <p id="nothing" class="nothing" hidden>{s.nothing}</p>
+  </div>
+</section>
+
+<section class="rules-teaser wrap">
+  <div class="teaser-head">
+    <h2>{s.rules}</h2>
+    <a href={href(lang, "/rules/")} class="mono">{lang === "ja" ? `${rules.length} 件すべて →` : `All ${rules.length} →`}</a>
+  </div>
+  <ul>
+    {rulesTeaser.map((r) => (
+      <li>
+        <a href={href(lang, `/rules/${r.slug}/`)}>
+          <span class="eyebrow">{r.owner} · {r.period}</span>
+          <span class="teaser-title">{r[lang].title}</span>
+          <span class="teaser-series">{r.examples.slice(0, 5).map((x) => x.name).join(" → ")} …</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<script is:inline type="application/json" id="index-data" set:html={JSON.stringify(index)} />
+<script is:inline define:vars={{ resultsLabel: { en: ["name", "names"], ja: ["件", "件"] }[lang], lang }}>
+  const data = JSON.parse(document.getElementById("index-data").textContent);
+  const text = new Map(data.map((d) => [d.s, d.t]));
+  const list = document.getElementById("results");
+  const cards = [...list.querySelectorAll(".card")];
+  const heads = [...list.querySelectorAll(".letter-head")];
+  const original = [...list.children];
+  const q = document.getElementById("q");
+  const countEl = document.getElementById("count");
+  const nothing = document.getElementById("nothing");
+  const clear = document.getElementById("clear");
+  const facetKeys = ["kind", "pattern", "country", "decade"];
+  const state = { q: "", sort: "az", view: "grid", kind: "", pattern: "", country: "", decade: "" };
+
+  // Name of the day: same pick for everyone on a given UTC day.
+  const day = Math.floor(Date.now() / 86400000);
+  const pool = data.map((d, i) => (d.d ? -1 : i)).filter((i) => i >= 0);
+  const pick = pool[(day * 2654435761) % pool.length];
+  const today = document.getElementById("today");
+  today.href = today.href.replace(/names\/[^/]+\/$/, `names/${data[pick].s}/`);
+  for (const el of today.querySelectorAll(".today-item")) el.hidden = Number(el.dataset.i) !== pick;
+
+  const params = new URLSearchParams(location.search);
+  for (const k of Object.keys(state)) if (params.get(k)) state[k] = params.get(k);
+  q.value = state.q;
+  if (state.country || state.decade) document.getElementById("more-filters").open = true;
+  if (params.get("focus")) q.focus();
+
+  const matches = (card, except) => {
+    if (state.q) {
+      const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      const hay = text.get(card.dataset.slug);
+      if (!words.every((w) => hay.includes(w))) return false;
+    }
+    for (const k of facetKeys) {
+      if (k === except || !state[k]) continue;
+      const v = card.dataset[k];
+      if (k === "pattern" ? !v.split(" ").includes(state[k]) : v !== state[k]) return false;
+    }
+    return true;
+  };
+
+  function render() {
+    let shown = 0;
+    for (const c of cards) {
+      const ok = matches(c);
+      c.hidden = !ok;
+      if (ok) shown++;
+    }
+    // Facet counts reflect every other active filter, like Fonts In Use.
+    for (const k of facetKeys) {
+      const counts = new Map();
+      for (const c of cards) {
+        if (!matches(c, k)) continue;
+        for (const v of k === "pattern" ? c.dataset.pattern.split(" ") : [c.dataset[k]]) counts.set(v, (counts.get(v) ?? 0) + 1);
+      }
+      for (const chip of document.querySelectorAll(`[data-facet="${k}"] .chip`)) {
+        const v = chip.dataset.value;
+        chip.setAttribute("aria-pressed", String(state[k] === v));
+        if (!v) continue;
+        const n = counts.get(v) ?? 0;
+        chip.querySelector(".n").textContent = n;
+        chip.disabled = n === 0 && state[k] !== v;
+      }
+    }
+    // Order
+    let ordered = original;
+    if (state.sort !== "az") {
+      ordered = cards.slice().sort((a, b) => (Number(a.dataset.year) - Number(b.dataset.year)) * (state.sort === "old" ? 1 : -1));
+    }
+    list.replaceChildren(...ordered);
+    // Letter groups only help when browsing everything; a filtered list reads better packed.
+    const filtered = state.q || facetKeys.some((k) => state[k]);
+    const grouped = state.sort === "az" && !filtered;
+    for (const h of heads) {
+      h.hidden = !grouped || !cards.some((c) => !c.hidden && c.dataset.letter === h.dataset.letter);
+    }
+    for (const a of document.querySelectorAll(".rail a")) {
+      const has = grouped && cards.some((c) => !c.hidden && c.dataset.letter === a.dataset.letter);
+      a.classList.toggle("off", !has);
+      a.tabIndex = has ? 0 : -1;
+    }
+    document.querySelector(".rail").hidden = !grouped;
+    list.className = `results ${state.view}`;
+    for (const b of document.querySelectorAll("[data-sort]")) b.setAttribute("aria-pressed", String(b.dataset.sort === state.sort));
+    for (const b of document.querySelectorAll("[data-view]")) b.setAttribute("aria-pressed", String(b.dataset.view === state.view));
+    countEl.textContent = lang === "ja" ? `${shown} 件` : `${shown} ${shown === 1 ? resultsLabel[0] : resultsLabel[1]}`;
+    nothing.hidden = shown > 0;
+    clear.hidden = !filtered;
+    // URL state: shareable, back button friendly.
+    const p = new URLSearchParams();
+    for (const [k, v] of Object.entries(state)) if (v && !(k === "sort" && v === "az") && !(k === "view" && v === "grid")) p.set(k, v);
+    const url = `${location.pathname}${p.size ? `?${p}` : ""}${location.hash}`;
+    if (url !== `${location.pathname}${location.search}${location.hash}`) history.replaceState(null, "", url);
+  }
+
+  let timer;
+  q.addEventListener("input", () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { state.q = q.value.trim(); render(); }, 60);
+  });
+  q.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { q.value = ""; state.q = ""; render(); q.blur(); }
+    if (e.key === "Enter") { const first = cards.find((c) => !c.hidden); if (first) location.href = first.querySelector("a").href; }
+  });
+  for (const f of document.querySelectorAll("[data-facet]")) {
+    f.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      const k = f.dataset.facet;
+      state[k] = state[k] === chip.dataset.value ? "" : chip.dataset.value;
+      render();
+    });
+  }
+  for (const b of document.querySelectorAll("[data-sort]")) b.addEventListener("click", () => { state.sort = b.dataset.sort; render(); });
+  for (const b of document.querySelectorAll("[data-view]")) b.addEventListener("click", () => { state.view = b.dataset.view; render(); });
+  clear.addEventListener("click", () => { for (const k of facetKeys) state[k] = ""; state.q = ""; q.value = ""; render(); });
+  render();
+</script>
+
+<style>
+  .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: end; padding-block: 2.75rem 2.5rem; }
+  .hero h1 { font: 400 clamp(3rem, 8vw, 6.5rem)/0.92 var(--serif); letter-spacing: -0.03em; margin-top: 1rem; }
+  :global(:lang(ja)) .hero h1 { font-family: var(--sans); font-weight: 500; font-size: clamp(2.2rem, 5.5vw, 4.25rem); line-height: 1.15; letter-spacing: -0.02em; }
+  .lede { color: var(--ink-2); font-size: 1.1rem; max-width: 40ch; margin: 1.25rem 0 0; }
+  .today {
+    display: block; text-decoration: none; border: 1px solid var(--ink); border-radius: var(--radius);
+    padding: 1.25rem 1.25rem 1.5rem; background: var(--paper-2); transition: transform 0.2s ease;
+  }
+  .today:hover { transform: translateY(-2px); }
+  .today-item { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; align-items: center; margin-top: 1rem; }
+  .today-item[hidden] { display: none; }
+  .today-item :global(.logo) { grid-row: span 2; }
+  .today-name { font: 400 2.6rem/1 var(--serif); letter-spacing: -0.01em; }
+  .today-meaning { color: var(--ink-2); font-size: 0.95rem; }
+  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2.5rem 2rem; } }
+
+  .toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; padding-block: 1.25rem; border-top: 1px solid var(--ink); }
+  .search {
+    flex: 1 1 18rem; display: flex; align-items: center; gap: 0.6rem;
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 0 0.75rem; background: var(--plate);
+  }
+  :global([data-theme="dark"]) .search { background: var(--paper-2); }
+  .search:focus-within { border-color: var(--ink); }
+  .search svg { color: var(--ink-3); flex: none; }
+  .search input { flex: 1; border: 0; background: transparent; padding: 0.7rem 0; outline: none; min-width: 0; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius); }
+  .seg button { border: 0; background: transparent; padding: 0.45rem 0.7rem; font-size: 0.82rem; cursor: pointer; color: var(--ink-2); }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+  .facets { display: grid; gap: 0.6rem; padding-bottom: 1rem; }
+  .more { display: grid; gap: 0.6rem; }
+  .more summary { cursor: pointer; padding: 0.3rem 0; list-style: none; width: max-content; }
+  .more summary::-webkit-details-marker { display: none; }
+  .more summary::before { content: "+ "; color: var(--accent); }
+  .more[open] summary::before { content: "− "; }
+  .more[open] { gap: 0.6rem; }
+  .more .facet { margin-top: 0.6rem; }
+  .facet { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; align-items: baseline; }
+  .facet-label { padding-top: 0.45rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .chip {
+    display: inline-flex; align-items: baseline; gap: 0.35rem;
+    border: 1px solid var(--line); background: transparent; border-radius: 999px;
+    padding: 0.22rem 0.65rem; font-size: 0.8rem; cursor: pointer; color: var(--ink);
+  }
+  .chip b { font: 500 0.78rem/1 var(--mono); color: var(--accent); }
+  .chip .n { font: 400 0.7rem/1 var(--mono); color: var(--ink-3); }
+  .chip:hover:not(:disabled) { border-color: var(--ink-3); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .chip[aria-pressed="true"] b, .chip[aria-pressed="true"] .n { color: inherit; }
+  .chip:disabled { opacity: 0.35; cursor: default; }
+  @media (max-width: 720px) {
+    .facet { grid-template-columns: 1fr; gap: 0.35rem; }
+    .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.25rem; }
+    .chip { flex: none; }
+  }
+
+  .status { display: flex; gap: 1rem; align-items: baseline; border-top: 1px solid var(--line); padding-top: 0.75rem; }
+  .status p { margin: 0; color: var(--ink-2); }
+  .linkish { border: 0; background: none; padding: 0; text-decoration: underline; color: var(--accent); cursor: pointer; font-size: 0.85rem; }
+
+  .results-wrap { display: grid; grid-template-columns: 1.5rem 1fr; gap: 1.5rem; margin-top: 1rem; }
+  .rail { position: sticky; top: 4.5rem; align-self: start; display: grid; gap: 0.05rem; font: 500 0.7rem/1.45 var(--mono); text-align: center; }
+  .rail a { text-decoration: none; color: var(--ink); }
+  .rail a:hover { color: var(--accent); }
+  .rail span, .rail a.off { color: var(--line); pointer-events: none; }
+  .rail[hidden] { display: none; }
+  .results-wrap:has(.rail[hidden]) { grid-template-columns: 1fr; }
+  @media (max-width: 720px) { .results-wrap { grid-template-columns: 1fr; } .rail { display: none; } }
+
+  .results { list-style: none; margin: 0; padding: 0; }
+  .results [hidden] { display: none !important; }
+  .results.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 1.5rem; }
+  .letter-head { grid-column: 1 / -1; padding: 1.75rem 0 0.4rem; border-bottom: 1px solid var(--ink); scroll-margin-top: 4.5rem; }
+  .letter-head span { font: 400 2rem/1 var(--serif); }
+  .card a { display: flex; gap: 0.9rem; padding: 1rem 0; border-bottom: 1px solid var(--line); text-decoration: none; height: 100%; }
+  .card a:hover .card-name { color: var(--accent); }
+  .card-body { display: grid; gap: 0.2rem; min-width: 0; }
+  .card-name { font: 400 1.45rem/1.1 var(--serif); letter-spacing: -0.005em; }
+  .dagger { color: var(--accent); font-size: 0.9em; margin-left: 0.15em; }
+  .card-meta { color: var(--ink-3); font-size: 0.72rem; }
+  .card-meaning { font-size: 0.9rem; color: var(--ink-2); }
+  .card-patterns { margin-top: 0.15rem; }
+
+  .results.table .letter-head { padding-top: 1.25rem; }
+  .results.table .card a { display: grid; grid-template-columns: 1.75rem 11rem 1fr; align-items: center; gap: 1rem; padding: 0.45rem 0; }
+  .results.table .card :global(.logo) { --size: 1.75rem !important; }
+  .results.table .card-body { display: contents; }
+  .results.table .card-name { font-size: 1.1rem; }
+  .results.table .card-meta { grid-column: 2; grid-row: 2; display: none; }
+  .results.table .card-meaning { grid-column: 3; }
+  .results.table .card-patterns { display: none; }
+  @media (min-width: 900px) {
+    .results.table .card a { grid-template-columns: 1.75rem 11rem 12rem 1fr; }
+    .results.table .card-meta { display: block; grid-row: auto; grid-column: 3; }
+    .results.table .card-meaning { grid-column: 4; }
+  }
+  .nothing { color: var(--ink-2); padding: 3rem 0; }
+
+  .rules-teaser { margin-top: 5rem; }
+  .teaser-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--ink); padding-bottom: 0.5rem; }
+  .teaser-head h2 { font: 400 2.25rem/1 var(--serif); }
+  .rules-teaser ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 0 1.5rem; }
+  .rules-teaser li a { display: grid; gap: 0.35rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .teaser-title { font: 400 1.4rem/1.15 var(--serif); }
+  :global(:lang(ja)) .teaser-title, :global(:lang(ja)) .today-meaning { font-family: var(--sans); }
+  :global(:lang(ja)) .teaser-title { font-size: 1.1rem; font-weight: 500; }
+  .teaser-series { font: 400 0.78rem/1.5 var(--mono); color: var(--ink-2); }
+  .rules-teaser li a:hover .teaser-title { color: var(--accent); }
+</style>

@@ -1,0 +1,40 @@
+---
+import Logo from "./Logo.astro";
+import { rules, href, type Lang } from "../lib/data";
+import { t } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+---
+<header class="page-head wrap">
+  <p class="eyebrow">{rules.length} {lang === "ja" ? "件" : "conventions"}</p>
+  <h1>{s.rules}</h1>
+  <p>{s.rulesIntro}</p>
+</header>
+<ul class="rule-list wrap">
+  {rules.map((r) => (
+    <li>
+      <a href={href(lang, `/rules/${r.slug}/`)}>
+        <Logo id={r.logo} name={r.owner} size="2.75rem" />
+        <span class="info">
+          <span class="eyebrow">{r.owner} · {r.period} · {r.status === "active" ? s.active : s.retired}</span>
+          <span class="title">{r[lang].title}</span>
+          <span class="rule">{r[lang].rule}</span>
+          <span class="series mono">{r.examples.slice(0, 6).map((x) => x.name).join(" → ")}{r.examples.length > 6 ? " …" : ""}</span>
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>
+<style>
+  .rule-list { list-style: none; padding: 0; margin-top: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 0 2rem; }
+  @media (max-width: 560px) { .rule-list { grid-template-columns: 1fr; } }
+  .rule-list a { display: flex; gap: 1rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); text-decoration: none; height: 100%; }
+  .info { display: grid; gap: 0.35rem; }
+  .title { font: 400 1.7rem/1.1 var(--serif); }
+  :global(:lang(ja)) .title { font: 500 1.2rem/1.4 var(--sans); }
+  .rule { color: var(--ink-2); font-size: 0.92rem; }
+  .series { color: var(--ink-3); font-size: 0.75rem; }
+  .rule-list a:hover .title { color: var(--accent); }
+</style>

@@ -1,0 +1,148 @@
+---
+import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-500.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
+import "../styles/global.css";
+import JaFonts from "../components/JaFonts.astro";
+import { entries, href, asset, type Lang } from "../lib/data";
+import { t } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+  /** Language-neutral path of this page, e.g. "/names/google/". */
+  path: string;
+  title?: string;
+  description?: string;
+  nav?: "names" | "rules" | "patterns" | "about";
+  jsonld?: Record<string, unknown>;
+}
+const { lang, path, title, description, nav, jsonld } = Astro.props;
+const s = t(lang);
+const fullTitle = title ? `${title} · ${s.siteName}` : `${s.siteName} — ${s.tagline}`;
+const desc = description ?? s.tagline;
+const site = Astro.site?.toString().replace(/\/$/, "") ?? "";
+const url = (l: Lang) => `${site}${href(l, path)}`;
+const other: Lang = lang === "en" ? "ja" : "en";
+const slugs = entries.map((e) => e.slug);
+const navItems = [
+  ["names", "/", s.names],
+  ["rules", "/rules/", s.rules],
+  ["patterns", "/patterns/", s.patterns],
+  ["about", "/about/", s.about],
+] as const;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={url(lang)} />
+    <link rel="alternate" hreflang="en" href={url("en")} />
+    <link rel="alternate" hreflang="ja" href={url("ja")} />
+    <link rel="alternate" hreflang="x-default" href={url("en")} />
+    <link rel="icon" href={asset("/favicon.svg")} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Codename" />
+    <meta property="og:title" content={title ?? s.siteName} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={url(lang)} />
+    <meta property="og:image" content={`${site}${asset("/og.png")}`} />
+    <meta property="og:locale" content={lang === "ja" ? "ja_JP" : "en_US"} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141310" media="(prefers-color-scheme: dark)" />
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    <script is:inline>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+    {lang === "ja" && <JaFonts />}
+  </head>
+  <body>
+    <a class="visually-hidden" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href={href(lang, "/")}>Codename<span>.</span></a>
+        <nav class="nav" aria-label="Primary">
+          {navItems.map(([key, p, label]) => (
+            <a href={href(lang, p)} aria-current={nav === key ? "page" : undefined}>{label}</a>
+          ))}
+        </nav>
+        <div class="header-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <a href={href("en", path)} hreflang="en" lang="en" aria-current={lang === "en" ? "true" : undefined} data-lang="en">English</a>
+            <a href={href("ja", path)} hreflang="ja" lang="ja" aria-current={lang === "ja" ? "true" : undefined} data-lang="ja">日本語</a>
+          </div>
+          <button class="icon-btn" type="button" id="theme-toggle" aria-label={s.kTheme} title={`${s.kTheme} (d)`}>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
+          </button>
+          <button class="icon-btn" type="button" id="help-open" aria-label={s.shortcuts} title={`${s.shortcuts} (?)`}>?</button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{s.footer}</p>
+        <p class="mono">
+          <a href="https://github.com/0-draft/codename">GitHub</a> ·
+          <a href={href(other, path)} hreflang={other}>{other === "ja" ? "日本語" : "English"}</a>
+        </p>
+      </div>
+    </footer>
+    <dialog id="help">
+      <h2>{s.shortcuts}</h2>
+      <dl>
+        <dt><kbd>/</kbd> <kbd>⌘K</kbd></dt><dd>{s.kSearch}</dd>
+        <dt><kbd>r</kbd></dt><dd>{s.kRandom}</dd>
+        <dt><kbd>d</kbd></dt><dd>{s.kTheme}</dd>
+        <dt><kbd>?</kbd></dt><dd>{s.kHelp}</dd>
+      </dl>
+      <form method="dialog"><button class="btn">{s.close}</button></form>
+    </dialog>
+    <script is:inline define:vars={{ slugs, namesBase: href(lang, "/names/"), indexHref: href(lang, "/") }}>
+      const root = document.documentElement;
+      document.getElementById("theme-toggle").addEventListener("click", toggleTheme);
+      function toggleTheme() {
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        localStorage.setItem("theme", next);
+      }
+      const help = document.getElementById("help");
+      document.getElementById("help-open").addEventListener("click", () => help.showModal());
+      for (const a of document.querySelectorAll("[data-lang]")) {
+        a.addEventListener("click", () => localStorage.setItem("lang", a.dataset.lang));
+      }
+      window.goRandom = () => {
+        const here = location.pathname.split("/").filter(Boolean).pop();
+        let pick;
+        do pick = slugs[Math.floor(Math.random() * slugs.length)];
+        while (slugs.length > 1 && pick === here);
+        location.href = `${namesBase}${pick}/`;
+      };
+      document.addEventListener("keydown", (e) => {
+        const typing = e.target.closest("input, textarea, select, [contenteditable]");
+        if ((e.key === "k" && (e.metaKey || e.ctrlKey)) || (e.key === "/" && !typing)) {
+          const box = document.getElementById("q");
+          e.preventDefault();
+          if (box) { box.focus(); box.select(); } else location.href = `${indexHref}?focus=1`;
+          return;
+        }
+        if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === "r") window.goRandom();
+        else if (e.key === "d") toggleTheme();
+        else if (e.key === "?") help.showModal();
+      });
+    </script>
+  </body>
+</html>

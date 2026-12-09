@@ -1,0 +1,22 @@
+---
+import { logos, asset } from "../lib/data";
+
+interface Props { id: string; name: string; size?: string; brand?: boolean }
+const { id, name, size, brand = false } = Astro.props;
+const logo = logos[id];
+const style = [size && `--size:${size}`, logo?.hex && `--brand:${logo.hex}`].filter(Boolean).join(";");
+const src = logo ? asset(`/logos/${logo.file}`) : "";
+---
+{logo?.source === "simple-icons" ? (
+  <span class:list={["logo", { "is-brand": brand }]} style={style}>
+    <span class="glyph" style={`--src:url('${src}')`} role="img" aria-label={`${name} logo`}></span>
+  </span>
+) : logo ? (
+  <span class="logo raster" style={style}>
+    <img src={src} alt={`${name} logo`} loading="lazy" decoding="async" width="64" height="64" />
+  </span>
+) : (
+  <span class="logo" style={style} aria-hidden="true">
+    <span class="monogram">{name.charAt(0)}</span>
+  </span>
+)}

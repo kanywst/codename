@@ -1,0 +1,8 @@
+---
+import Base from "../../../layouts/Base.astro";
+import PatternsPage from "../../../components/PatternsPage.astro";
+import { t } from "../../../lib/i18n";
+---
+<Base lang="ja" path="/patterns/" title={t("ja").patterns} description={t("ja").patternsIntro} nav="patterns">
+  <PatternsPage lang="ja" />
+</Base>

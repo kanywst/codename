@@ -1,0 +1,20 @@
+---
+import Base from "../../layouts/Base.astro";
+import EntryPage from "../../components/EntryPage.astro";
+import { entries, type Entry } from "../../lib/data";
+
+export function getStaticPaths() {
+  return entries.map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+}
+const { entry } = Astro.props as { entry: Entry };
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  name: entry.name,
+  description: entry.en.meaning,
+  inDefinedTermSet: "Codename",
+};
+---
+<Base lang="en" path={`/names/${entry.slug}/`} title={entry.name} description={`${entry.name}: ${entry.en.meaning}`} nav="names" jsonld={jsonld}>
+  <EntryPage entry={entry} lang="en" />
+</Base>

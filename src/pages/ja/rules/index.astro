@@ -1,0 +1,8 @@
+---
+import Base from "../../../layouts/Base.astro";
+import RulesIndex from "../../../components/RulesIndex.astro";
+import { t } from "../../../lib/i18n";
+---
+<Base lang="ja" path="/rules/" title={t("ja").rules} description={t("ja").rulesIntro} nav="rules">
+  <RulesIndex lang="ja" />
+</Base>

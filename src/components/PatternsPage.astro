@@ -1,0 +1,49 @@
+---
+import Logo from "./Logo.astro";
+import { entries, href, PATTERNS, type Lang } from "../lib/data";
+import { t, PATTERN } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t(lang);
+const groups = PATTERNS.map((p) => ({ p, list: entries.filter((e) => e.patterns.includes(p)) })).filter((g) => g.list.length);
+---
+<header class="page-head wrap">
+  <p class="eyebrow">{groups.length} {lang === "ja" ? "種類" : "patterns"}</p>
+  <h1>{s.patterns}</h1>
+  <p>{s.patternsIntro}</p>
+</header>
+<div class="wrap patterns">
+  {groups.map(({ p, list }) => (
+    <section id={p}>
+      <div class="p-head">
+        <span class="p-mark" aria-hidden="true">{PATTERN[p].mark}</span>
+        <div>
+          <h2>{PATTERN[p][lang][0]}</h2>
+          <p>{PATTERN[p][lang][1]}</p>
+        </div>
+        <a class="mono" href={`${href(lang, "/")}?pattern=${p}`}>{s.entriesOfPattern(list.length)} →</a>
+      </div>
+      <ul>
+        {list.slice(0, 12).map((e) => (
+          <li><a href={href(lang, `/names/${e.slug}/`)} title={e[lang].meaning}><Logo id={e.slug} name={e.name} size="1.6rem" /> {e.name}</a></li>
+        ))}
+        {list.length > 12 && <li class="more"><a href={`${href(lang, "/")}?pattern=${p}`}>+{list.length - 12}</a></li>}
+      </ul>
+    </section>
+  ))}
+</div>
+<style>
+  .patterns section { padding: 1.75rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 4.5rem; }
+  .p-head { display: grid; grid-template-columns: 3.5rem 1fr auto; gap: 1rem; align-items: start; }
+  .p-mark { font: 400 2.4rem/1 var(--mono); color: var(--accent); text-align: center; }
+  .p-head h2 { font: 400 1.9rem/1.1 var(--serif); }
+  :global(:lang(ja)) .p-head h2 { font: 500 1.3rem/1.4 var(--sans); }
+  .p-head p { margin: 0.25rem 0 0; color: var(--ink-2); }
+  .patterns ul { list-style: none; margin: 1rem 0 0 4.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .patterns li a { display: inline-flex; align-items: center; gap: 0.45rem; border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.75rem 0.2rem 0.25rem; text-decoration: none; font-size: 0.88rem; }
+  .patterns li a :global(.logo) { border-radius: 50%; border: 0; }
+  .patterns li a:hover { border-color: var(--ink-3); }
+  .patterns li.more a { padding: 0.2rem 0.75rem; color: var(--ink-2); }
+  @media (max-width: 640px) { .p-head { grid-template-columns: 2.5rem 1fr; } .p-head > a { grid-column: 2; } .patterns ul { margin-left: 0; } }
+</style>

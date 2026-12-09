@@ -1,0 +1,13 @@
+---
+import Base from "../../layouts/Base.astro";
+import RulePage from "../../components/RulePage.astro";
+import { rules, type Rule } from "../../lib/data";
+
+export function getStaticPaths() {
+  return rules.map((rule) => ({ params: { slug: rule.slug }, props: { rule } }));
+}
+const { rule } = Astro.props as { rule: Rule };
+---
+<Base lang="en" path={`/rules/${rule.slug}/`} title={rule.en.title} description={rule.en.rule} nav="rules">
+  <RulePage rule={rule} lang="en" />
+</Base>
