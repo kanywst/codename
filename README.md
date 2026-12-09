@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/kanywst/codename/actions/workflows/ci.yml/badge.svg)](https://github.com/kanywst/codename/actions/workflows/ci.yml)
 
-Where the names of famous companies, products and open-source projects come from, and the rules behind release codenames. English and Japanese.
+Where the names of famous companies, products and open-source projects come from, and the rules behind release codenames.
 
 **[kanywst.github.io/codename](https://kanywst.github.io/codename/)**
 
