@@ -1,0 +1,1248 @@
+[
+  {
+    "slug": "android-desserts",
+    "name": "Android dessert codenames",
+    "owner": "Google",
+    "logo": "android",
+    "period": "2009–2019",
+    "status": "retired",
+    "en": {
+      "title": "Android dessert codenames",
+      "rule": "Each major release was named after a sweet treat, with initials running in alphabetical order from C (Cupcake) to P (Pie).",
+      "story": "Starting with Android 1.5 Cupcake, every major version got a public dessert name in alphabetical order. In August 2019 Google announced that the next release would simply be Android 10, saying the names weren't always understood by everyone in the global community (L and R sound alike in some languages, and pie isn't a dessert everywhere). Dessert names lived on internally: Quince Tart (10), Red Velvet Cake (11), Snow Cone (12), Tiramisu (13), Upside Down Cake (14), Vanilla Ice Cream (15), and the alphabet restarted with Baklava (16)."
+    },
+    "ja": {
+      "title": "Android のお菓子コードネーム",
+      "rule": "メジャーリリースごとにお菓子の名前を付け、頭文字は C (Cupcake) から P (Pie) までアルファベット順に進む。",
+      "story": "Android 1.5 Cupcake から、メジャーバージョンには毎回アルファベット順のお菓子の名前が公式に付いた。2019 年 8 月、Google は次のリリースを単に Android 10 と呼ぶと発表した。理由は、名前が世界中の利用者に通じるとは限らないことだった (言語によっては L と R の発音が区別しにくく、Pie がデザートではない地域もある)。お菓子の名前は社内コードネームとして残り、Quince Tart (10)、Red Velvet Cake (11)、Snow Cone (12)、Tiramisu (13)、Upside Down Cake (14)、Vanilla Ice Cream (15) と続いたあと、Baklava (16) でアルファベットが一周した。"
+    },
+    "examples": [
+      {
+        "name": "Cupcake",
+        "label": "1.5"
+      },
+      {
+        "name": "Donut",
+        "label": "1.6"
+      },
+      {
+        "name": "Eclair",
+        "label": "2.0"
+      },
+      {
+        "name": "Froyo",
+        "label": "2.2"
+      },
+      {
+        "name": "Gingerbread",
+        "label": "2.3"
+      },
+      {
+        "name": "Honeycomb",
+        "label": "3.0 (for tablets)"
+      },
+      {
+        "name": "Ice Cream Sandwich",
+        "label": "4.0"
+      },
+      {
+        "name": "Jelly Bean",
+        "label": "4.1"
+      },
+      {
+        "name": "KitKat",
+        "label": "4.4"
+      },
+      {
+        "name": "Lollipop",
+        "label": "5.0"
+      },
+      {
+        "name": "Marshmallow",
+        "label": "6.0"
+      },
+      {
+        "name": "Nougat",
+        "label": "7.0"
+      },
+      {
+        "name": "Oreo",
+        "label": "8.0"
+      },
+      {
+        "name": "Pie",
+        "label": "9"
+      },
+      {
+        "name": "Quince Tart",
+        "label": "10 (internal only)"
+      },
+      {
+        "name": "Baklava",
+        "label": "16 (internal only)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Android version history - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Android_version_history"
+      },
+      {
+        "title": "Here's why Google is dropping dessert names w/ 'Android 10' - 9to5Google",
+        "url": "https://9to5google.com/2019/08/22/android-10-dessert-name/"
+      }
+    ]
+  },
+  {
+    "slug": "macos-cats-and-california",
+    "name": "macOS big cats, then California places",
+    "owner": "Apple",
+    "logo": "apple",
+    "period": "2002–",
+    "status": "active",
+    "en": {
+      "title": "macOS: big cats, then California",
+      "rule": "Mac OS X releases were named after big cats up to 10.8; from 10.9 onward each release is named after a place in California.",
+      "story": "Cheetah (10.0) and Puma (10.1) were internal codenames; after the Jaguar codename leaked to the press, Apple used the cat names in marketing from 10.2. The cats ran out with Mountain Lion (10.8), and 10.9 was named Mavericks after a California surf spot, starting a theme of California places. Version numbers later jumped to the year after release (macOS 26 Tahoe), but the place names continue."
+    },
+    "ja": {
+      "title": "macOS: ネコ科の猛獣から California の地名へ",
+      "rule": "Mac OS X は 10.8 までネコ科の大型獣の名前を使い、10.9 以降は California の地名を付けている。",
+      "story": "Cheetah (10.0) と Puma (10.1) は社内コードネームにすぎなかったが、Jaguar の名がメディアに知られたのを機に、10.2 から Apple はネコ科の名前を宣伝に使うようになった。Mountain Lion (10.8) で猛獣路線は終わり、10.9 は California のサーフスポットにちなむ Mavericks になって、ここから California の地名シリーズが始まった。のちにバージョン番号はリリース翌年の西暦に変わった (macOS 26 Tahoe) が、地名の命名は続いている。"
+    },
+    "examples": [
+      {
+        "name": "Jaguar",
+        "label": "10.2"
+      },
+      {
+        "name": "Panther",
+        "label": "10.3"
+      },
+      {
+        "name": "Tiger",
+        "label": "10.4"
+      },
+      {
+        "name": "Leopard",
+        "label": "10.5"
+      },
+      {
+        "name": "Snow Leopard",
+        "label": "10.6"
+      },
+      {
+        "name": "Lion",
+        "label": "10.7"
+      },
+      {
+        "name": "Mountain Lion",
+        "label": "10.8"
+      },
+      {
+        "name": "Mavericks",
+        "label": "10.9"
+      },
+      {
+        "name": "Yosemite",
+        "label": "10.10"
+      },
+      {
+        "name": "El Capitan",
+        "label": "10.11"
+      },
+      {
+        "name": "Sierra",
+        "label": "10.12"
+      },
+      {
+        "name": "Catalina",
+        "label": "10.15"
+      },
+      {
+        "name": "Big Sur",
+        "label": "11"
+      },
+      {
+        "name": "Sequoia",
+        "label": "15"
+      },
+      {
+        "name": "Tahoe",
+        "label": "26"
+      },
+      {
+        "name": "Golden Gate",
+        "label": "27"
+      }
+    ],
+    "sources": [
+      {
+        "title": "macOS version history - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MacOS_version_history"
+      },
+      {
+        "title": "Apple Announces macOS Golden Gate Release Date - MacRumors",
+        "url": "https://www.macrumors.com/2026/09/10/macos-27-golden-gate-release-date/"
+      }
+    ]
+  },
+  {
+    "slug": "ubuntu-adjective-animal",
+    "name": "Ubuntu alliterative adjective + animal",
+    "owner": "Canonical",
+    "logo": "ubuntu",
+    "period": "2004–",
+    "status": "active",
+    "en": {
+      "title": "Ubuntu's alliterative animals",
+      "rule": "Each release is an adjective plus an animal sharing the same first letter, and the letters advance alphabetically with every release.",
+      "story": "The first releases, Warty Warthog and Hoary Hedgehog, were out of sequence; from Breezy Badger and Dapper Drake on, each release took the next letter. After Zesty Zapus (17.04) the alphabet rolled over to Artful Aardvark (17.10). The animals include mythical creatures such as the Wily Werewolf and the Mantic Minotaur, and releases are often called by the adjective alone (\"Jammy\", \"Noble\")."
+    },
+    "ja": {
+      "title": "Ubuntu の頭韻アニマル",
+      "rule": "形容詞と動物を同じ頭文字でそろえ、リリースごとに頭文字をアルファベット順に 1 つ進める。",
+      "story": "最初の Warty Warthog と Hoary Hedgehog は順番の外にあり、Breezy Badger、Dapper Drake からは毎回次の文字を使うようになった。Zesty Zapus (17.04) で Z まで行き、Artful Aardvark (17.10) で A に戻った。Wily Werewolf や Mantic Minotaur のように架空の生き物も混じり、普段は「Jammy」「Noble」のように形容詞だけで呼ばれることが多い。"
+    },
+    "examples": [
+      {
+        "name": "Warty Warthog",
+        "label": "4.10"
+      },
+      {
+        "name": "Hoary Hedgehog",
+        "label": "5.04"
+      },
+      {
+        "name": "Breezy Badger",
+        "label": "5.10"
+      },
+      {
+        "name": "Dapper Drake",
+        "label": "6.06 LTS"
+      },
+      {
+        "name": "Edgy Eft",
+        "label": "6.10"
+      },
+      {
+        "name": "Hardy Heron",
+        "label": "8.04 LTS"
+      },
+      {
+        "name": "Lucid Lynx",
+        "label": "10.04 LTS"
+      },
+      {
+        "name": "Precise Pangolin",
+        "label": "12.04 LTS"
+      },
+      {
+        "name": "Trusty Tahr",
+        "label": "14.04 LTS"
+      },
+      {
+        "name": "Xenial Xerus",
+        "label": "16.04 LTS"
+      },
+      {
+        "name": "Zesty Zapus",
+        "label": "17.04"
+      },
+      {
+        "name": "Artful Aardvark",
+        "label": "17.10"
+      },
+      {
+        "name": "Bionic Beaver",
+        "label": "18.04 LTS"
+      },
+      {
+        "name": "Jammy Jellyfish",
+        "label": "22.04 LTS"
+      },
+      {
+        "name": "Noble Numbat",
+        "label": "24.04 LTS"
+      },
+      {
+        "name": "Resolute Raccoon",
+        "label": "26.04 LTS"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ubuntu version history - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ubuntu_version_history"
+      },
+      {
+        "title": "Releases - Ubuntu Wiki",
+        "url": "https://wiki.ubuntu.com/Releases"
+      }
+    ]
+  },
+  {
+    "slug": "debian-toy-story",
+    "name": "Debian Toy Story codenames",
+    "owner": "Debian Project",
+    "logo": "debian",
+    "period": "1996–",
+    "status": "active",
+    "en": {
+      "title": "Debian's Toy Story characters",
+      "rule": "Every release is codenamed after a character from Pixar's Toy Story films, and the permanent unstable branch is always \"sid\".",
+      "story": "The choice was made by Bruce Perens, then Debian Project Leader, who also worked at Pixar. The names are not alphabetical; they simply come from the films. The unstable distribution, where most packages are first uploaded and which is never released, is named sid after the neighbour kid who destroys toys."
+    },
+    "ja": {
+      "title": "Debian の Toy Story キャラクター",
+      "rule": "各リリースには Pixar の映画 Toy Story の登場キャラクター名を付け、常設の unstable ブランチは必ず「sid」と呼ぶ。",
+      "story": "名付けを決めたのは当時の Debian Project Leader で、Pixar でも働いていた Bruce Perens である。アルファベット順ではなく、映画のキャラクターから選ぶだけだ。パッケージが最初にアップロードされ、決してリリースされない unstable は、おもちゃを壊す隣の少年にちなんで sid と名付けられている。"
+    },
+    "examples": [
+      {
+        "name": "buzz",
+        "label": "1.1"
+      },
+      {
+        "name": "rex",
+        "label": "1.2"
+      },
+      {
+        "name": "bo",
+        "label": "1.3"
+      },
+      {
+        "name": "hamm",
+        "label": "2.0"
+      },
+      {
+        "name": "slink",
+        "label": "2.1"
+      },
+      {
+        "name": "potato",
+        "label": "2.2"
+      },
+      {
+        "name": "woody",
+        "label": "3.0"
+      },
+      {
+        "name": "sarge",
+        "label": "3.1"
+      },
+      {
+        "name": "etch",
+        "label": "4.0"
+      },
+      {
+        "name": "lenny",
+        "label": "5.0"
+      },
+      {
+        "name": "squeeze",
+        "label": "6.0"
+      },
+      {
+        "name": "wheezy",
+        "label": "7"
+      },
+      {
+        "name": "jessie",
+        "label": "8"
+      },
+      {
+        "name": "buster",
+        "label": "10"
+      },
+      {
+        "name": "bookworm",
+        "label": "12"
+      },
+      {
+        "name": "trixie",
+        "label": "13"
+      },
+      {
+        "name": "sid",
+        "label": "unstable (never released)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Debian GNU/Linux FAQ - The Debian FTP archives",
+        "url": "https://www.debian.org/doc/manuals/debian-faq/ftparchives.en.html"
+      }
+    ]
+  },
+  {
+    "slug": "docker-container-names",
+    "name": "Docker random container names",
+    "owner": "Docker / Moby project",
+    "logo": "docker",
+    "period": "2013–",
+    "status": "active",
+    "en": {
+      "title": "Docker's random container names",
+      "rule": "An unnamed container gets \"adjective_surname\": a random adjective joined to the surname of a notable scientist or hacker, rerolled if it comes out as boring_wozniak.",
+      "story": "The source comment says Docker has generated names from notable scientists and hackers since 0.7.x, and asks contributors who add an amazing man to also add an amazing woman. Every surname carries a comment with a one-line biography. The generator hard-codes one exception: if the result is \"boring_wozniak\" it starts over, because \"Steve Wozniak is not boring\"."
+    },
+    "ja": {
+      "title": "Docker のランダムなコンテナ名",
+      "rule": "名前のないコンテナには「形容詞_姓」を付ける。形容詞はランダム、姓は著名な科学者やハッカーのもので、boring_wozniak になったら引き直す。",
+      "story": "ソースのコメントによれば、Docker は 0.7.x から著名な科学者とハッカーの名前で名前を生成しており、男性を足すなら同じくらいすごい女性も足すよう求めている。姓の一つ一つに、その人物の 1 行の紹介がコメントで付いている。例外は 1 つだけハードコードされていて、結果が「boring_wozniak」なら「Steve Wozniak is not boring」として引き直す。"
+    },
+    "examples": [
+      {
+        "name": "agnesi",
+        "label": "Maria Gaetana Agnesi (first in the list)"
+      },
+      {
+        "name": "curie",
+        "label": "Marie Curie"
+      },
+      {
+        "name": "hamilton",
+        "label": "Margaret Hamilton"
+      },
+      {
+        "name": "hopper",
+        "label": "Grace Hopper"
+      },
+      {
+        "name": "lovelace",
+        "label": "Ada Lovelace"
+      },
+      {
+        "name": "torvalds",
+        "label": "Linus Torvalds"
+      },
+      {
+        "name": "turing",
+        "label": "Alan Turing"
+      },
+      {
+        "name": "wozniak",
+        "label": "Steve Wozniak (never boring)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "moby/moby internal/namesgenerator/legacy/names-generator.go",
+        "url": "https://github.com/moby/moby/blob/master/internal/namesgenerator/legacy/names-generator.go"
+      }
+    ]
+  },
+  {
+    "slug": "nvidia-scientists",
+    "name": "NVIDIA GPU architectures named after scientists",
+    "owner": "NVIDIA",
+    "logo": "nvidia",
+    "period": "1998–",
+    "status": "active",
+    "en": {
+      "title": "NVIDIA's scientist architectures",
+      "rule": "Each GPU microarchitecture is named after a scientist or mathematician.",
+      "story": "The early generations honoured the people behind temperature scales (Fahrenheit, Celsius, Kelvin, Rankine) before moving on to Curie and Tesla. Since then the line has run through physicists, astronomers and computer scientists. NVIDIA's Blackwell announcement said the name honours David Harold Blackwell, a game theorist and statistician and the first Black scholar inducted into the National Academy of Sciences; Rubin, its successor, is named after astronomer Vera Rubin."
+    },
+    "ja": {
+      "title": "NVIDIA の科学者アーキテクチャ",
+      "rule": "GPU のマイクロアーキテクチャには、科学者や数学者の名前を付ける。",
+      "story": "初期の世代は温度の単位に名を残した人物 (Fahrenheit、Celsius、Kelvin、Rankine) を使い、そこから Curie、Tesla へ進んだ。以後は物理学者、天文学者、計算機科学者が続いている。NVIDIA は Blackwell の発表で、ゲーム理論と統計学の研究者で、National Academy of Sciences に初めて選ばれた黒人学者 David Harold Blackwell に敬意を表した名だと説明した。後継の Rubin は天文学者 Vera Rubin にちなむ。"
+    },
+    "examples": [
+      {
+        "name": "Fahrenheit",
+        "label": "1998"
+      },
+      {
+        "name": "Celsius",
+        "label": "1999"
+      },
+      {
+        "name": "Kelvin",
+        "label": "2001"
+      },
+      {
+        "name": "Rankine",
+        "label": "2003"
+      },
+      {
+        "name": "Curie",
+        "label": "2004"
+      },
+      {
+        "name": "Tesla",
+        "label": "2006"
+      },
+      {
+        "name": "Fermi",
+        "label": "2010"
+      },
+      {
+        "name": "Kepler",
+        "label": "2012"
+      },
+      {
+        "name": "Maxwell",
+        "label": "2014"
+      },
+      {
+        "name": "Pascal",
+        "label": "2016"
+      },
+      {
+        "name": "Volta",
+        "label": "2017"
+      },
+      {
+        "name": "Turing",
+        "label": "2018"
+      },
+      {
+        "name": "Ampere",
+        "label": "2020"
+      },
+      {
+        "name": "Hopper",
+        "label": "2022"
+      },
+      {
+        "name": "Ada Lovelace",
+        "label": "2022"
+      },
+      {
+        "name": "Blackwell",
+        "label": "2024"
+      },
+      {
+        "name": "Rubin",
+        "label": "2026"
+      }
+    ],
+    "sources": [
+      {
+        "title": "List of eponyms of Nvidia GPU microarchitectures - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_eponyms_of_Nvidia_GPU_microarchitectures"
+      },
+      {
+        "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing - NVIDIA Newsroom",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing"
+      }
+    ]
+  },
+  {
+    "slug": "intel-geographic-codenames",
+    "name": "Intel geographic codenames",
+    "owner": "Intel",
+    "logo": "intel",
+    "period": "1990s–",
+    "status": "active",
+    "en": {
+      "title": "Intel's map codenames",
+      "rule": "Chip projects are codenamed after real places such as towns, rivers, lakes and mountains, most of them findable on a map of the United States; recent Core generations are almost all \"... Lake\".",
+      "story": "Nehalem is a river in Oregon, Haswell a town in Colorado and Broadwell a city in Illinois; Kaby Lake is short for Kabinakagami Lake in Ontario, so not every name is American. Sandy Bridge was first called Gesher and renamed to fit the map rule. Since Skylake, almost every client generation has been a lake."
+    },
+    "ja": {
+      "title": "Intel の地名コードネーム",
+      "rule": "チップの開発プロジェクトには町・川・湖・山など実在の地名を付け、多くは米国の地図で見つかる。最近の Core 世代はほぼ「... Lake」だ。",
+      "story": "Nehalem は Oregon の川、Haswell は Colorado の町、Broadwell は Illinois の市である。Kaby Lake は Ontario の Kabinakagami Lake を縮めた名前で、すべてが米国の地名というわけではない。Sandy Bridge は最初 Gesher と呼ばれていたが、地図のルールに合わせて改名された。Skylake 以降、クライアント向けの世代はほとんどが湖の名前だ。"
+    },
+    "examples": [
+      {
+        "name": "Nehalem",
+        "label": "2008"
+      },
+      {
+        "name": "Sandy Bridge",
+        "label": "2011"
+      },
+      {
+        "name": "Ivy Bridge",
+        "label": "2012"
+      },
+      {
+        "name": "Haswell",
+        "label": "2013"
+      },
+      {
+        "name": "Broadwell",
+        "label": "2014"
+      },
+      {
+        "name": "Skylake",
+        "label": "2015"
+      },
+      {
+        "name": "Kaby Lake",
+        "label": "2016"
+      },
+      {
+        "name": "Coffee Lake",
+        "label": "2017"
+      },
+      {
+        "name": "Ice Lake",
+        "label": "2019"
+      },
+      {
+        "name": "Tiger Lake",
+        "label": "2020"
+      },
+      {
+        "name": "Alder Lake",
+        "label": "2021"
+      },
+      {
+        "name": "Raptor Lake",
+        "label": "2022"
+      },
+      {
+        "name": "Meteor Lake",
+        "label": "2023"
+      },
+      {
+        "name": "Lunar Lake",
+        "label": "2024"
+      },
+      {
+        "name": "Arrow Lake",
+        "label": "2024"
+      },
+      {
+        "name": "Panther Lake",
+        "label": "2026"
+      }
+    ],
+    "sources": [
+      {
+        "title": "List of Intel codenames - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Intel_codenames"
+      },
+      {
+        "title": "List of Intel CPU microarchitectures - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures"
+      }
+    ]
+  },
+  {
+    "slug": "windows-codenames",
+    "name": "Windows place-name codenames",
+    "owner": "Microsoft",
+    "logo": "windows",
+    "period": "1992–2006",
+    "status": "retired",
+    "en": {
+      "title": "Windows place-name codenames",
+      "rule": "Windows projects were codenamed after places: cities in the Windows 95 era, then spots at the Whistler Blackcomb ski resort in British Columbia for XP and its planned successors.",
+      "story": "Windows 95 was Chicago, Windows 98 was Memphis and Windows NT 3.5 was Daytona. XP took the name Whistler, where Microsoft held design retreats, and the release after it was to be Blackcomb, the next mountain over. When Blackcomb grew too big, an interim release was carved out and named Longhorn after a bar between the two mountains; Longhorn shipped as Vista, and Blackcomb was renamed Vienna and later cancelled. Windows 7 was simply codenamed Windows 7, and later codenames (Threshold, Redstone) came from games, not maps."
+    },
+    "ja": {
+      "title": "Windows の地名コードネーム",
+      "rule": "Windows の開発プロジェクトには地名を付けた。Windows 95 の頃は都市名、XP とその後継予定には British Columbia の Whistler Blackcomb スキーリゾートの地名を使った。",
+      "story": "Windows 95 は Chicago、Windows 98 は Memphis、Windows NT 3.5 は Daytona だった。XP は Microsoft がデザイン合宿を開いた Whistler の名を取り、その次は隣の山 Blackcomb になる予定だった。Blackcomb の計画が膨らみすぎたため、一部を切り出した中間リリースが作られ、2 つの山の間にあるバーの名から Longhorn と呼ばれた。Longhorn は Vista として出荷され、Blackcomb は Vienna に改名されたあと中止になった。Windows 7 のコードネームはそのまま Windows 7 で、後の Threshold や Redstone は地図ではなくゲームから取られている。"
+    },
+    "examples": [
+      {
+        "name": "Chicago",
+        "label": "Windows 95"
+      },
+      {
+        "name": "Memphis",
+        "label": "Windows 98"
+      },
+      {
+        "name": "Daytona",
+        "label": "Windows NT 3.5"
+      },
+      {
+        "name": "Whistler",
+        "label": "Windows XP"
+      },
+      {
+        "name": "Longhorn",
+        "label": "Windows Vista"
+      },
+      {
+        "name": "Blackcomb",
+        "label": "cancelled (renamed Vienna)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "What was the code name for Windows 7? - The Old New Thing",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20190722-00/?p=102724"
+      },
+      {
+        "title": "List of Microsoft codenames - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Microsoft_codenames"
+      },
+      {
+        "title": "Development of Windows Vista - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Development_of_Windows_Vista"
+      }
+    ]
+  },
+  {
+    "slug": "linux-kernel-names",
+    "name": "Linux kernel NAME strings",
+    "owner": "Linux kernel (Linus Torvalds)",
+    "logo": "linux",
+    "period": "1990s–",
+    "status": "active",
+    "en": {
+      "title": "The Linux kernel's joke names",
+      "rule": "The kernel's top-level Makefile carries a NAME string, a whimsical phrase that is changed only now and then, so one name often covers many releases.",
+      "story": "The name has no effect on the build and follows no theme or order. Some are jokes with a target: 3.11 was \"Linux for Workgroups\", a nod to Windows for Workgroups 3.11. Others stay for years: \"Baby Opossum Posse\" has been the name since the 6.x series and is still there in the 7.x Makefile."
+    },
+    "ja": {
+      "title": "Linux カーネルの冗談ネーム",
+      "rule": "カーネルのトップレベルの Makefile には NAME という文字列があり、ふざけた言葉が入る。変更はときどきなので、1 つの名前が多くのリリースにまたがることが多い。",
+      "story": "この名前はビルドには何の影響もなく、テーマも順番もない。狙いのある冗談もあり、3.11 は Windows for Workgroups 3.11 をもじった「Linux for Workgroups」だった。何年も変わらないものもあり、「Baby Opossum Posse」は 6.x 系から使われ、7.x の Makefile にも残っている。"
+    },
+    "examples": [
+      {
+        "name": "Man-Eating Seals of Antiquity",
+        "label": "2.6.30"
+      },
+      {
+        "name": "Sneaky Weasel",
+        "label": "3.0"
+      },
+      {
+        "name": "Linux for Workgroups",
+        "label": "3.11"
+      },
+      {
+        "name": "Hurr durr I'ma sheep",
+        "label": "4.0"
+      },
+      {
+        "name": "Fearless Coyote",
+        "label": "4.10"
+      },
+      {
+        "name": "Shy Crocodile",
+        "label": "5.0"
+      },
+      {
+        "name": "Kleptomaniac Octopus",
+        "label": "5.4–5.10"
+      },
+      {
+        "name": "Trick or Treat",
+        "label": "5.15"
+      },
+      {
+        "name": "Hurr durr I'ma ninja sloth",
+        "label": "6.0–6.6"
+      },
+      {
+        "name": "Baby Opossum Posse",
+        "label": "6.12–7.x"
+      }
+    ],
+    "sources": [
+      {
+        "title": "torvalds/linux Makefile",
+        "url": "https://github.com/torvalds/linux/blob/master/Makefile"
+      }
+    ]
+  },
+  {
+    "slug": "openstack-releases",
+    "name": "OpenStack alphabetical release names",
+    "owner": "OpenStack / OpenInfra Foundation",
+    "logo": "openstack",
+    "period": "2010–",
+    "status": "active",
+    "en": {
+      "title": "OpenStack's alphabetical releases",
+      "rule": "Release names go through the alphabet one letter per release; for a long stretch each name also had to be a place in the region hosting that cycle's OpenStack Summit.",
+      "story": "The series began with Austin in 2010 and reached Zed in 2022. The governance page says releases M through V had to refer to the physical or human geography around the Summit location (Mitaka for Tokyo, for example); from W onward any community-proposed name starting with the right letter was allowed. After Zed the alphabet restarted with Antelope, releases also got year-based numbers such as 2023.1, and the name was kept mainly for marketing."
+    },
+    "ja": {
+      "title": "OpenStack のアルファベット順リリース",
+      "rule": "リリース名は 1 リリースにつき 1 文字ずつアルファベットを進め、長い期間、その回の OpenStack Summit 開催地周辺の地名であることも条件だった。",
+      "story": "2010 年の Austin から始まり、2022 年の Zed で Z に到達した。ガバナンスの文書によると、M から V までは Summit 開催地域の地理にちなむ名前に限られ (Tokyo なら Mitaka など)、W 以降はコミュニティが提案した、その文字で始まる名前なら何でもよくなった。Zed のあとは Antelope から A に戻り、2023.1 のような西暦ベースの番号も振られ、名前は主にマーケティング用になった。"
+    },
+    "examples": [
+      {
+        "name": "Austin",
+        "label": "2010"
+      },
+      {
+        "name": "Bexar",
+        "label": "2011"
+      },
+      {
+        "name": "Cactus",
+        "label": "2011"
+      },
+      {
+        "name": "Diablo",
+        "label": "2011"
+      },
+      {
+        "name": "Essex",
+        "label": "2012"
+      },
+      {
+        "name": "Grizzly",
+        "label": "2013"
+      },
+      {
+        "name": "Icehouse",
+        "label": "2014"
+      },
+      {
+        "name": "Kilo",
+        "label": "2015"
+      },
+      {
+        "name": "Mitaka",
+        "label": "2016 (Tokyo Summit)"
+      },
+      {
+        "name": "Queens",
+        "label": "2018"
+      },
+      {
+        "name": "Ussuri",
+        "label": "2020"
+      },
+      {
+        "name": "Wallaby",
+        "label": "2021"
+      },
+      {
+        "name": "Zed",
+        "label": "2022"
+      },
+      {
+        "name": "Antelope",
+        "label": "2023.1"
+      },
+      {
+        "name": "Epoxy",
+        "label": "2025.1"
+      },
+      {
+        "name": "Hibiscus",
+        "label": "2026.2"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Release Naming Process - OpenStack Technical Committee Governance Documents",
+        "url": "https://governance.openstack.org/tc/reference/release-naming.html"
+      },
+      {
+        "title": "OpenStack Releases",
+        "url": "https://releases.openstack.org/"
+      }
+    ]
+  },
+  {
+    "slug": "spring-cloud-tube-stations",
+    "name": "Spring Cloud release trains named after London Underground stations",
+    "owner": "Spring (VMware / Broadcom)",
+    "logo": "spring",
+    "period": "2015–",
+    "status": "active",
+    "en": {
+      "title": "Spring Cloud's Tube stations",
+      "rule": "Each release train is codenamed after a London Underground station, in alphabetical order.",
+      "story": "The trains were given names instead of versions to avoid confusion with the version numbers of the sub-projects, and alphabetical order made them sort chronologically: Angel first, Brixton second, and so on. In 2020 Spring Cloud switched to calendar versioning (2020.0.0), but kept Tube station names as codenames, no longer used in published Maven versions."
+    },
+    "ja": {
+      "title": "Spring Cloud の London 地下鉄駅",
+      "rule": "リリーストレインごとに London Underground の駅名をアルファベット順に付ける。",
+      "story": "サブプロジェクトのバージョン番号と混同しないよう、リリーストレインには番号ではなく名前を付け、アルファベット順にして時系列で並べられるようにした。最初が Angel、2 番目が Brixton だ。2020 年に calendar versioning (2020.0.0) へ移行したが、駅名はコードネームとして残り、Maven に公開するバージョンには使われなくなった。"
+    },
+    "examples": [
+      {
+        "name": "Angel",
+        "label": "1st"
+      },
+      {
+        "name": "Brixton",
+        "label": "2nd"
+      },
+      {
+        "name": "Camden",
+        "label": "3rd"
+      },
+      {
+        "name": "Dalston",
+        "label": "4th"
+      },
+      {
+        "name": "Edgware",
+        "label": "5th"
+      },
+      {
+        "name": "Finchley",
+        "label": "6th"
+      },
+      {
+        "name": "Greenwich",
+        "label": "7th"
+      },
+      {
+        "name": "Hoxton",
+        "label": "last name-only train"
+      },
+      {
+        "name": "Ilford",
+        "label": "2020.0"
+      },
+      {
+        "name": "Jubilee",
+        "label": "2021.0"
+      },
+      {
+        "name": "Kilburn",
+        "label": "2022.0"
+      },
+      {
+        "name": "Leyton",
+        "label": "2023.0"
+      },
+      {
+        "name": "Moorgate",
+        "label": "2024.0"
+      },
+      {
+        "name": "Northfields",
+        "label": "2025.0"
+      },
+      {
+        "name": "Oakwood",
+        "label": "2025.1"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Release Train Naming Convention - spring-cloud-release Wiki",
+        "url": "https://github.com/spring-cloud/spring-cloud-release/wiki/Release-Train-Naming-Convention"
+      },
+      {
+        "title": "Spring Cloud 2020.0.0-M1 Released",
+        "url": "https://spring.io/blog/2020/04/17/spring-cloud-2020-0-0-m1-released/"
+      },
+      {
+        "title": "Supported Versions - spring-cloud-release Wiki",
+        "url": "https://github.com/spring-cloud/spring-cloud-release/wiki/Supported-Versions"
+      }
+    ]
+  },
+  {
+    "slug": "claude-literary-tiers",
+    "name": "Claude model tiers named after literary forms",
+    "owner": "Anthropic",
+    "logo": "anthropic",
+    "period": "2024–",
+    "status": "active",
+    "en": {
+      "title": "Claude's literary tiers",
+      "rule": "Model sizes are named after literary forms, ordered by length: Haiku (short poem) for the smallest, Sonnet in the middle, Opus (a large work) for the largest.",
+      "story": "The scheme arrived with Claude 3 in March 2024, announced \"in ascending order of capability: Claude 3 Haiku, Claude 3 Sonnet, and Claude 3 Opus\". Dario Amodei later explained it on Lex Fridman's podcast: a haiku is a really short poem, a sonnet a medium-sized one, and an opus, like a magnum opus, a large work. In 2026 Anthropic added a Mythos class above Opus and released Claude Fable, a Mythos-class model; it says Fable comes from the Latin fabula, \"that which is told\", akin to the Greek mythos, so the new names follow story genres rather than length."
+    },
+    "ja": {
+      "title": "Claude の文学形式ティア",
+      "rule": "モデルの大きさを文学形式の長さで表し、最小が Haiku (短い詩)、中間が Sonnet、最大が Opus (大作) である。",
+      "story": "この体系は 2024 年 3 月の Claude 3 で始まり、発表では「能力の低い順に Claude 3 Haiku、Claude 3 Sonnet、Claude 3 Opus」と紹介された。Dario Amodei は Lex Fridman のポッドキャストで、haiku はとても短い詩、sonnet は中くらいの詩、opus は magnum opus のような大作だと説明している。2026 年には Opus の上に Mythos クラスが加わり、Mythos クラスのモデル Claude Fable が公開された。Anthropic によれば Fable はラテン語 fabula (語られるもの) に由来し、ギリシャ語の mythos に近い。新しい名前は長さではなく物語の種類から取られている。"
+    },
+    "examples": [
+      {
+        "name": "Haiku",
+        "label": "smallest (Claude 3, 2024)"
+      },
+      {
+        "name": "Sonnet",
+        "label": "middle (Claude 3, 2024)"
+      },
+      {
+        "name": "Opus",
+        "label": "largest (Claude 3, 2024)"
+      },
+      {
+        "name": "Mythos",
+        "label": "class above Opus (2026)"
+      },
+      {
+        "name": "Fable",
+        "label": "Mythos-class, generally available (2026)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Introducing the next generation of Claude - Anthropic",
+        "url": "https://www.anthropic.com/news/claude-3-family"
+      },
+      {
+        "title": "Transcript for Dario Amodei: Anthropic CEO - Lex Fridman Podcast",
+        "url": "https://lexfridman.com/dario-amodei-transcript/"
+      },
+      {
+        "title": "Claude Fable 5 and Claude Mythos 5 - Anthropic",
+        "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+      }
+    ]
+  },
+  {
+    "slug": "nodejs-lts-elements",
+    "name": "Node.js LTS codenames from the periodic table",
+    "owner": "Node.js (OpenJS Foundation)",
+    "logo": "nodejs",
+    "period": "2015–",
+    "status": "active",
+    "en": {
+      "title": "Node.js LTS elements",
+      "rule": "Every LTS release line gets the name of a chemical element, with initials in alphabetical order.",
+      "story": "The first LTS line, 4.x in 2015, was Argon, followed by Boron, Carbon and Dubnium. Only the even-numbered release lines became LTS, so only they got element names. Starting with Node.js 27, a new line is cut once a year and every line is promoted to LTS, so the planned names now run Lithium (26), Magnesium (27), Neon (28), Oxygen (29), Platinum (30)."
+    },
+    "ja": {
+      "title": "Node.js LTS の元素名",
+      "rule": "LTS のリリースラインに化学元素の名前を付け、頭文字はアルファベット順に進む。",
+      "story": "最初の LTS ラインである 2015 年の 4.x が Argon で、Boron、Carbon、Dubnium と続いた。これまで LTS になるのは偶数番号のラインだけだったので、元素名が付くのもそのラインだけだった。Node.js 27 からはリリースラインを年 1 回切り、すべてを LTS にするため、予定名は Lithium (26)、Magnesium (27)、Neon (28)、Oxygen (29)、Platinum (30) と並ぶ。"
+    },
+    "examples": [
+      {
+        "name": "Argon",
+        "label": "4.x (2015)"
+      },
+      {
+        "name": "Boron",
+        "label": "6.x"
+      },
+      {
+        "name": "Carbon",
+        "label": "8.x"
+      },
+      {
+        "name": "Dubnium",
+        "label": "10.x"
+      },
+      {
+        "name": "Erbium",
+        "label": "12.x"
+      },
+      {
+        "name": "Fermium",
+        "label": "14.x"
+      },
+      {
+        "name": "Gallium",
+        "label": "16.x"
+      },
+      {
+        "name": "Hydrogen",
+        "label": "18.x"
+      },
+      {
+        "name": "Iron",
+        "label": "20.x"
+      },
+      {
+        "name": "Jod",
+        "label": "22.x"
+      },
+      {
+        "name": "Krypton",
+        "label": "24.x"
+      },
+      {
+        "name": "Lithium",
+        "label": "26.x"
+      },
+      {
+        "name": "Magnesium",
+        "label": "27.x (planned)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "nodejs/Release CODENAMES.md",
+        "url": "https://github.com/nodejs/Release/blob/main/CODENAMES.md"
+      },
+      {
+        "title": "nodejs/Release README",
+        "url": "https://github.com/nodejs/Release/blob/main/README.md"
+      }
+    ]
+  },
+  {
+    "slug": "linux-mint-names",
+    "name": "Linux Mint feminine codenames",
+    "owner": "Linux Mint",
+    "logo": "linuxmint",
+    "period": "2006–",
+    "status": "active",
+    "en": {
+      "title": "Linux Mint's names",
+      "rule": "Through version 22.3, each codename was a feminine first name, nearly always ending in \"a\", with the initial letter moving forward through the alphabet.",
+      "story": "The run started with Ada (1.0) and reached Zena (22.3). Up to 17 each major version took a new letter; after that, point releases often shared it (Rebecca, Rafaela and Rosa were 17.1–17.3; Sarah to Sylvia covered 18.x), and Y was skipped. With the alphabet used up, the project switched: from version 27 the codenames are masculine names, beginning with Adrien."
+    },
+    "ja": {
+      "title": "Linux Mint の女性名",
+      "rule": "22.3 までは女性の名前を使い、ほぼすべてが「a」で終わり、頭文字がアルファベット順に進んだ。",
+      "story": "Ada (1.0) から始まり、Zena (22.3) まで来た。17 まではメジャーバージョンごとに新しい文字を使い、その後はポイントリリースが同じ文字を共有することが多かった (17.1〜17.3 が Rebecca、Rafaela、Rosa、18.x が Sarah〜Sylvia)。Y は飛ばされている。アルファベットを使い切ったところで方針が変わり、バージョン 27 からは男性の名前になって、最初は Adrien である。"
+    },
+    "examples": [
+      {
+        "name": "Ada",
+        "label": "1.0"
+      },
+      {
+        "name": "Barbara",
+        "label": "2.0"
+      },
+      {
+        "name": "Cassandra",
+        "label": "3.0"
+      },
+      {
+        "name": "Gloria",
+        "label": "7"
+      },
+      {
+        "name": "Julia",
+        "label": "10"
+      },
+      {
+        "name": "Maya",
+        "label": "13"
+      },
+      {
+        "name": "Qiana",
+        "label": "17"
+      },
+      {
+        "name": "Sarah",
+        "label": "18 (no final \"a\")"
+      },
+      {
+        "name": "Tara",
+        "label": "19"
+      },
+      {
+        "name": "Ulyana",
+        "label": "20"
+      },
+      {
+        "name": "Vanessa",
+        "label": "21"
+      },
+      {
+        "name": "Wilma",
+        "label": "22"
+      },
+      {
+        "name": "Xia",
+        "label": "22.1"
+      },
+      {
+        "name": "Zara",
+        "label": "22.2"
+      },
+      {
+        "name": "Zena",
+        "label": "22.3"
+      },
+      {
+        "name": "Adrien",
+        "label": "27 (first masculine name)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Linux Mint version history - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linux_Mint_version_history"
+      },
+      {
+        "title": "All versions - Linux Mint",
+        "url": "https://www.linuxmint.com/download_all.php"
+      }
+    ]
+  },
+  {
+    "slug": "eclipse-release-trains",
+    "name": "Eclipse simultaneous release names",
+    "owner": "Eclipse Foundation",
+    "logo": "eclipse",
+    "period": "2006–2018",
+    "status": "retired",
+    "en": {
+      "title": "Eclipse's astronomical release trains",
+      "rule": "The yearly simultaneous release got an alphabetical codename, first moons of Jupiter, then astronomy, then chemical elements.",
+      "story": "Callisto, Europa and Ganymede were moons of Jupiter, after which the names drifted to the sun and astronomy (Helios, Kepler, Luna, Mars) and then to elements (Neon, Oxygen). Photon in 2018 was the last; with version 4.9 the alphabetic scheme was abandoned and releases are named by date, starting with 2018-09."
+    },
+    "ja": {
+      "title": "Eclipse の天文系リリース名",
+      "rule": "毎年の同時リリースにアルファベット順のコードネームを付け、最初は木星の衛星、次に天文、さらに化学元素へ移った。",
+      "story": "Callisto、Europa、Ganymede は木星の衛星で、その後は太陽や天文 (Helios、Kepler、Luna、Mars)、さらに元素 (Neon、Oxygen) へと移った。2018 年の Photon が最後で、バージョン 4.9 からはアルファベット方式をやめ、2018-09 のような日付で呼ぶようになった。"
+    },
+    "examples": [
+      {
+        "name": "Callisto",
+        "label": "2006"
+      },
+      {
+        "name": "Europa",
+        "label": "2007"
+      },
+      {
+        "name": "Ganymede",
+        "label": "2008"
+      },
+      {
+        "name": "Galileo",
+        "label": "2009"
+      },
+      {
+        "name": "Helios",
+        "label": "2010"
+      },
+      {
+        "name": "Indigo",
+        "label": "2011"
+      },
+      {
+        "name": "Juno",
+        "label": "2012"
+      },
+      {
+        "name": "Kepler",
+        "label": "2013"
+      },
+      {
+        "name": "Luna",
+        "label": "2014"
+      },
+      {
+        "name": "Mars",
+        "label": "2015"
+      },
+      {
+        "name": "Neon",
+        "label": "2016"
+      },
+      {
+        "name": "Oxygen",
+        "label": "2017"
+      },
+      {
+        "name": "Photon",
+        "label": "2018"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Eclipse (software) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eclipse_(software)"
+      }
+    ]
+  }
+]
