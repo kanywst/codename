@@ -35,7 +35,8 @@ const navItems = [
 const pal = [
   ...entries.map((e) => ({
     k: e.slug, h: href(lang, `/names/${e.slug}/`), n: e.name, m: e[lang].meaning,
-    t: [e.name, e.formerly ?? "", e.en.meaning, e.ja.meaning].join(" ").toLowerCase(),
+    // The start of the Japanese origin carries the katakana reading (ソニー, グーグル).
+    t: [e.name, e.formerly ?? "", e.en.meaning, e.ja.meaning, e.ja.origin.slice(0, 120)].join(" ").toLowerCase(),
   })),
   ...rules.map((r) => ({
     k: `rule:${r.slug}`, h: href(lang, `/rules/${r.slug}/`), n: r[lang].title, m: r[lang].rule,
@@ -123,7 +124,7 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
       </div>
       <ul class="pal-list" id="pal-list" role="listbox"></ul>
       <p class="pal-empty" id="pal-empty" hidden>{s.nothingShort}</p>
-      <div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> {s.kMove}</span><span><kbd>↵</kbd> {s.kOpen}</span><span><kbd>r</kbd> {s.kRandom}</span></div>
+      <div class="pal-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> {s.kMove}</span><span><kbd>↵</kbd> {s.kOpen}</span><span><kbd>esc</kbd> {s.close}</span></div>
       <template id="pal-logos">
         {palLogos.map(([k, id, n]) => <span data-k={k}><Logo id={id} name={n} size="2rem" brand /></span>)}
       </template>
@@ -224,7 +225,7 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
       dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 
       document.addEventListener("keydown", (e) => {
-        const typing = e.target.closest("input, textarea, select, [contenteditable]");
+        const typing = e.target.closest?.("input, textarea, select, [contenteditable]");
         if (e.key === "k" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); dlg.open ? dlg.close() : openPal(); return; }
         if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
         if (e.key === "/") {
