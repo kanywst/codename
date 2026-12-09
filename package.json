@@ -1,4 +1,20 @@
 {
+  "name": "codename",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Where famous company, product and open-source names come from, and the naming rules behind release codenames.",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "validate": "node scripts/validate.mjs",
+    "logos": "node scripts/logos.mjs"
+  },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
