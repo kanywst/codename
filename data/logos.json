@@ -742,6 +742,11 @@
     "source": "simple-icons",
     "hex": "#800000"
   },
+  "wordpress": {
+    "file": "wordpress.svg",
+    "source": "simple-icons",
+    "hex": "#21759B"
+  },
   "xerox": {
     "file": "xerox.svg",
     "source": "thebirthofwebsites"

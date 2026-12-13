@@ -1172,6 +1172,100 @@
     ]
   },
   {
+    "slug": "wordpress-jazz-musicians",
+    "name": "WordPress releases named after jazz musicians",
+    "owner": "WordPress",
+    "logo": "wordpress",
+    "period": "2004–",
+    "status": "active",
+    "en": {
+      "title": "WordPress jazz musicians",
+      "rule": "Every major release is named after a jazz musician, usually by first name or surname alone.",
+      "story": "WordPress 1.0 in January 2004 was Davis, after Miles Davis, and 1.2 that May was Mingus. The release posts have kept the habit ever since: 1.5 Strayhorn honored Billy Strayhorn, \"the pianist and sublime composer who worked closely with Duke Ellington\", and 2.0 was Duke itself. Later picks reach beyond American swing and bebop, such as the Cuban pianist Bebo Valdés (5.0) and Arturo O'Farrill (6.0). The December 2026 post for 7.2 Vince says it plainly: \"WordPress releases are named after jazz musicians who left a lasting mark on music.\""
+    },
+    "ja": {
+      "title": "WordPress のジャズミュージシャン",
+      "rule": "メジャーリリースごとにジャズミュージシャンの名前を付ける。名か姓のどちらか一方だけを使うことが多い。",
+      "story": "2004 年 1 月の WordPress 1.0 は Miles Davis にちなむ Davis、同年 5 月の 1.2 は Mingus だった。リリース記事はその後も同じ習慣を続けている。1.5 Strayhorn は Duke Ellington と組んだピアニストで作曲家の Billy Strayhorn に捧げられ、2.0 は Duke そのものだった。選ばれる人はアメリカのスウィングやビバップの外にも広がり、キューバのピアニスト Bebo Valdés (5.0) や Arturo O'Farrill (6.0) も入っている。2026 年 12 月の 7.2 Vince の記事は「WordPress のリリースは、音楽に足跡を残したジャズミュージシャンにちなんで名付けている」とはっきり書いている。"
+    },
+    "examples": [
+      {
+        "name": "Davis",
+        "label": "1.0 (Miles Davis, 2004)"
+      },
+      {
+        "name": "Mingus",
+        "label": "1.2 (Charles Mingus)"
+      },
+      {
+        "name": "Strayhorn",
+        "label": "1.5 (Billy Strayhorn)"
+      },
+      {
+        "name": "Duke",
+        "label": "2.0 (Duke Ellington)"
+      },
+      {
+        "name": "Thelonious",
+        "label": "3.0 (Thelonious Monk)"
+      },
+      {
+        "name": "Benny",
+        "label": "4.0 (Benny Goodman)"
+      },
+      {
+        "name": "Bebo",
+        "label": "5.0 (Bebo Valdés)"
+      },
+      {
+        "name": "Arturo",
+        "label": "6.0 (Arturo O'Farrill)"
+      },
+      {
+        "name": "Armstrong",
+        "label": "7.0 (Louis Armstrong)"
+      },
+      {
+        "name": "Mary Lou",
+        "label": "7.1 (Mary Lou Williams)"
+      },
+      {
+        "name": "Vince",
+        "label": "7.2 (Vince Guaraldi, 2026)"
+      }
+    ],
+    "sources": [
+      {
+        "title": "WordPress 7.2 “Vince” - WordPress.org",
+        "url": "https://wordpress.org/news/2026/12/vince/"
+      },
+      {
+        "title": "WordPress 1.2 - WordPress.org",
+        "url": "https://wordpress.org/news/2004/05/heres-the-beef/"
+      },
+      {
+        "title": "Announcing WordPress 1.5 - WordPress.org",
+        "url": "https://wordpress.org/news/2005/02/strayhorn/"
+      },
+      {
+        "title": "WordPress 2 - WordPress.org",
+        "url": "https://wordpress.org/news/2005/12/wp2/"
+      },
+      {
+        "title": "WordPress 5.0 “Bebo” - WordPress.org",
+        "url": "https://wordpress.org/news/2018/12/bebo/"
+      },
+      {
+        "title": "WordPress 6.0 “Arturo” - WordPress.org",
+        "url": "https://wordpress.org/news/2022/05/arturo/"
+      },
+      {
+        "title": "WordPress - Wikipedia (release history)",
+        "url": "https://en.wikipedia.org/wiki/WordPress"
+      }
+    ]
+  },
+  {
     "slug": "eclipse-release-trains",
     "name": "Eclipse simultaneous release names",
     "owner": "Eclipse Foundation",
