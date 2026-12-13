@@ -25,10 +25,18 @@ async function check(url) {
   }
 }
 
+// A timeout or reset is often one slow answer, not a dead site: try once more before calling it broken.
+async function checkTwice(url) {
+  const first = await check(url);
+  if (typeof first === "number") return first;
+  await new Promise((r) => setTimeout(r, 5000));
+  return check(url);
+}
+
 const list = [...urls];
 const results = [];
 for (let i = 0; i < list.length; i += 10) {
-  results.push(...(await Promise.all(list.slice(i, i + 10).map(async (u) => [u, await check(u)]))));
+  results.push(...(await Promise.all(list.slice(i, i + 10).map(async (u) => [u, await checkTwice(u)]))));
 }
 const soft = results.filter(([u, s]) => [401, 403, 429].includes(s) || (typeof s !== "number" && BLOCKS_RUNNERS.has(new URL(u).host)));
 const hard = results.filter(([, s]) => !(typeof s === "number" && s < 400));
