@@ -16,7 +16,7 @@ async function check(url) {
       const res = await fetch(url, { method, redirect: "follow", headers: { "user-agent": UA }, signal: AbortSignal.timeout(20000) });
       if (res.ok || method === "GET") return res.status;
     } catch (err) {
-      if (method === "GET") return err.name;
+      if (method === "GET") return err.cause?.code ? `${err.name} (${err.cause.code})` : err.name;
     }
   }
 }
