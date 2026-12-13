@@ -9,6 +9,10 @@ for (const f of ["data/names.json", "data/rules.json"]) {
   for (const e of JSON.parse(readFileSync(join(root, f), "utf8"))) for (const s of e.sources) urls.add(s.url);
 }
 
+// Hosts that drop connections from GitHub-hosted runners but answer normal visitors.
+// Their network errors count as "refused" instead of broken.
+const BLOCKS_RUNNERS = new Set(["www.jwz.org"]);
+
 const UA = "Mozilla/5.0 (compatible; codename-link-check; +https://github.com/kanywst/codename)";
 async function check(url) {
   for (const method of ["HEAD", "GET"]) {
@@ -26,7 +30,7 @@ const results = [];
 for (let i = 0; i < list.length; i += 10) {
   results.push(...(await Promise.all(list.slice(i, i + 10).map(async (u) => [u, await check(u)]))));
 }
-const soft = results.filter(([, s]) => [401, 403, 429].includes(s));
+const soft = results.filter(([u, s]) => [401, 403, 429].includes(s) || (typeof s !== "number" && BLOCKS_RUNNERS.has(new URL(u).host)));
 const hard = results.filter(([, s]) => !(typeof s === "number" && s < 400));
 const broken = hard.filter(([u]) => !soft.some(([v]) => v === u));
 for (const [u, s] of soft) console.log(`refused ${s} ${u}`);

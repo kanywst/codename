@@ -27,7 +27,7 @@ jobs:
       - id: check
         run: |
           set -o pipefail
-          node scripts/check-links.mjs 2>&1 | tee links.log
+          node --max-http-header-size=65536 scripts/check-links.mjs 2>&1 | tee links.log
       - name: Open or update the link-rot issue
         if: failure() && steps.check.outcome == 'failure'
         env:
