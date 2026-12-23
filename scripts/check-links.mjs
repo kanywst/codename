@@ -25,10 +25,10 @@ async function check(url) {
   }
 }
 
-// A timeout or reset is often one slow answer, not a dead site: try once more before calling it broken.
+// A timeout, reset or 5xx is often one bad moment, not a dead site: try once more before calling it broken.
 async function checkTwice(url) {
   const first = await check(url);
-  if (typeof first === "number") return first;
+  if (typeof first === "number" && first < 500) return first;
   await new Promise((r) => setTimeout(r, 5000));
   return check(url);
 }
