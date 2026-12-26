@@ -93,7 +93,7 @@ const palLogos = [...entries.map((e) => [e.slug, e.slug, e.name] as const), ...r
     <a class="visually-hidden" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap">
-        <a class="wordmark" href={href(lang, "/")} aria-label="Codename"><span class="bar" aria-hidden="true"></span>Codename</a>
+        <a class="wordmark" href={href(lang, "/")} aria-label="Codename"><img src={asset("/logo.svg")} alt="" width="40" height="40" />Codename</a>
         <nav class="nav" aria-label="Primary">
           {navItems.map(([key, p, label]) => (
             <a href={href(lang, p)} aria-current={nav === key ? "page" : undefined}>{label}</a>

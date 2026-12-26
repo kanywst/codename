@@ -87,8 +87,6 @@ kbd {
 .site-header { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; align-items: center; gap: 2rem; min-height: 3.75rem; }
 .wordmark { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font: 700 1.2rem/1 var(--display); letter-spacing: -0.035em; letter-spacing: -0.02em; view-transition-name: wordmark; }
-.wordmark .bar { width: 1.6rem; height: 0.62em; background: var(--ink); display: inline-block; transition: width 0.25s ease, background-color 0.25s ease; }
-.wordmark:hover .bar { width: 0.5rem; background: var(--accent); }
 .nav { display: flex; gap: 1.5rem; font-size: 0.9rem; }
 .nav a { text-decoration: none; color: var(--ink-2); white-space: nowrap; }
 .nav a:hover { color: var(--ink); }

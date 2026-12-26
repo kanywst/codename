@@ -1,3 +1,5 @@
+<img src="public/logo.svg" alt="" width="140">
+
 # Codename
 
 [![CI](https://github.com/kanywst/codename/actions/workflows/ci.yml/badge.svg)](https://github.com/kanywst/codename/actions/workflows/ci.yml)
