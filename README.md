@@ -1,4 +1,4 @@
-<img src="public/logo.svg" alt="" width="140">
+![A black cat in a trench coat with an orange censor bar over its eyes](public/logo.svg)
 
 # Codename
 
