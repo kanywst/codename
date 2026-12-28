@@ -15,6 +15,10 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      # Patch updates merge by themselves, so they get their own pull request.
+      patch:
+        patterns: ["*"]
+        update-types: [patch]
       astro:
         patterns: ["astro", "@astrojs/*"]
       fonts:
